@@ -1,0 +1,19 @@
+//
+//  ViewControllerResultados.swift
+//  FantasyParaguay
+//
+//  Created by Alan Benitez on 2023-03-30.
+//
+
+import UIKit
+
+class ViewControllerResultados: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        print("hola")
+        // Do any additional setup after loading the view.
+    }
+    
+
+}

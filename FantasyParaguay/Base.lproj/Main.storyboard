@@ -48,10 +48,10 @@
             </objects>
             <point key="canvasLocation" x="-4051" y="587"/>
         </scene>
-        <!--View Controller-->
+        <!--View Controller Resultados-->
         <scene sceneID="Ras-Rq-mmq">
             <objects>
-                <viewController id="Ux5-rU-quW" customClass="ViewController" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="Ux5-rU-quW" customClass="ViewControllerResultados" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="O3U-pe-Jey">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -125,10 +125,10 @@
             </objects>
             <point key="canvasLocation" x="-2057" y="599"/>
         </scene>
-        <!--View Controller-->
+        <!--View Controller Perfil-->
         <scene sceneID="fUn-DK-0PU">
             <objects>
-                <viewController id="1Cj-CP-36g" sceneMemberID="viewController">
+                <viewController id="1Cj-CP-36g" customClass="ViewControllerPerfil" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Dbs-67-VAF">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -143,7 +143,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="Image" width="318" height="200"/>
+        <image name="Image" width="2102" height="2973"/>
         <image name="figure.soccer" catalog="system" width="126" height="128"/>
         <image name="person.fill" catalog="system" width="128" height="120"/>
         <image name="soccerball" catalog="system" width="128" height="123"/>

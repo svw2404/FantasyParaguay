@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */; };
+		0B205E5829D6275100FBBA49 /* ResultadosModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5729D6275100FBBA49 /* ResultadosModel.swift */; };
+		0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5929D6276B00FBBA49 /* PerfilModel.swift */; };
+		0B205E5D29D6289900FBBA49 /* ViewControllerPerfil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */; };
 		0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9329D5E72500C51385 /* AppDelegate.swift */; };
 		0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9529D5E72500C51385 /* SceneDelegate.swift */; };
 		0B813E9829D5E72500C51385 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9729D5E72500C51385 /* ViewController.swift */; };
@@ -37,6 +41,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerResultados.swift; sourceTree = "<group>"; };
+		0B205E5729D6275100FBBA49 /* ResultadosModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultadosModel.swift; sourceTree = "<group>"; };
+		0B205E5929D6276B00FBBA49 /* PerfilModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerfilModel.swift; sourceTree = "<group>"; };
+		0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPerfil.swift; sourceTree = "<group>"; };
 		0B813E9029D5E72500C51385 /* FantasyParaguay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FantasyParaguay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0B813E9329D5E72500C51385 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		0B813E9529D5E72500C51385 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -78,6 +86,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0B205E5B29D6281200FBBA49 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				0B205E5929D6276B00FBBA49 /* PerfilModel.swift */,
+				0B205E5729D6275100FBBA49 /* ResultadosModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
 		0B813E8729D5E72500C51385 = {
 			isa = PBXGroup;
 			children = (
@@ -101,10 +118,13 @@
 		0B813E9229D5E72500C51385 /* FantasyParaguay */ = {
 			isa = PBXGroup;
 			children = (
+				0B205E5B29D6281200FBBA49 /* Model */,
 				0B813E9329D5E72500C51385 /* AppDelegate.swift */,
 				0B813E9529D5E72500C51385 /* SceneDelegate.swift */,
 				0B813E9729D5E72500C51385 /* ViewController.swift */,
 				0B813E9929D5E72500C51385 /* Main.storyboard */,
+				0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */,
+				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
@@ -264,7 +284,11 @@
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
+				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
+				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,
 				0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */,
+				0B205E5D29D6289900FBBA49 /* ViewControllerPerfil.swift in Sources */,
+				0B205E5829D6275100FBBA49 /* ResultadosModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
