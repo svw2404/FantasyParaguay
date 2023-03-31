@@ -20,6 +20,8 @@
 		0B813EAB29D5E72600C51385 /* FantasyParaguayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EAA29D5E72600C51385 /* FantasyParaguayTests.swift */; };
 		0B813EB529D5E72600C51385 /* FantasyParaguayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EB429D5E72600C51385 /* FantasyParaguayUITests.swift */; };
 		0B813EB729D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */; };
+		0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */; };
+		0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
 /* End PBXBuildFile section */
 
@@ -58,6 +60,8 @@
 		0B813EB029D5E72600C51385 /* FantasyParaguayUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FantasyParaguayUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0B813EB429D5E72600C51385 /* FantasyParaguayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FantasyParaguayUITests.swift; sourceTree = "<group>"; };
 		0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FantasyParaguayUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerAreaPersonal.swift; sourceTree = "<group>"; };
+		0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerLogin.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -129,6 +133,8 @@
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
 				0B813EA129D5E72600C51385 /* Info.plist */,
+				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
+				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -281,9 +287,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */,
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
+				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
 				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,
 				0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */,

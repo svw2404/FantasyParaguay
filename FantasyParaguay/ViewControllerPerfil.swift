@@ -9,13 +9,12 @@ import UIKit
 
 class ViewControllerPerfil: UIViewController {
 
+    @IBOutlet weak var btnRegistrarse: UIButton!
+    @IBOutlet weak var btnLogin: UIButton!
     override func viewDidLoad() {
         super.viewDidLoad()
-        print("hola3")
         // Do any additional setup after loading the view.
     }
-    
 
-    
 
 }
