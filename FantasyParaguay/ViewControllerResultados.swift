@@ -14,6 +14,7 @@ class ViewControllerResultados: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        tableResultados.dataSource = self
         tableResultados.register(UINib(nibName: "TableViewCellResultados", bundle: nil), forCellReuseIdentifier: "item")
         let header = [
             "X-RapidAPI-Key": "e1c42450b7mshfccc731f01303b8p1c67fcjsn808c5f34eae9",
