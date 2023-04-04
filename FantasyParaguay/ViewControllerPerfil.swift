@@ -13,8 +13,17 @@ class ViewControllerPerfil: UIViewController {
     @IBOutlet weak var btnLogin: UIButton!
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
+        
     }
-
-
+    
+    @IBAction func actionBtnRegistrarse(_ sender: Any) {
+        
+    }
+    
+    @IBAction func actionBtnLogin(_ sender: Any) {
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
+        self.navigationController?.pushViewController(storyboard, animated: true)
+//        self.performSegue(withIdentifier: ViewControllerLogin, sender: self)
+    }
+    
 }

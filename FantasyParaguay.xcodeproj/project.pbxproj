@@ -22,6 +22,7 @@
 		0B813EB729D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */; };
 		0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */; };
 		0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */; };
+		0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
 /* End PBXBuildFile section */
 
@@ -62,6 +63,7 @@
 		0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FantasyParaguayUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerAreaPersonal.swift; sourceTree = "<group>"; };
 		0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerLogin.swift; sourceTree = "<group>"; };
+		0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRecuperarContra.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -135,6 +137,7 @@
 				0B813EA129D5E72600C51385 /* Info.plist */,
 				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
 				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
+				0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -290,6 +293,7 @@
 				0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */,
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
+				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,

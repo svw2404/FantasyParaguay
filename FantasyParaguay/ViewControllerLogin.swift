@@ -15,38 +15,137 @@ class ViewControllerLogin: UIViewController {
 
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
+    @IBOutlet weak var labelCorreoInvalido: UILabel!
+    @IBOutlet weak var labelContraInvalida: UILabel!
+    @IBOutlet weak var btnLogin: UIButton!
+    @IBOutlet weak var btnOlvidasteContra: UIButton!
     
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        loginContra.isSecureTextEntry = true
-        iconito.image = UIImage(named: "ojitocerrado")
+        resetCampos()
+        checkFormaValida()
         
-        let contentView = UIView()
-        contentView.addSubview(iconito)
-        contentView.frame = CGRect(x: 0, y: 0, width: UIImage(named: "ojitocerrado")!.size.width, height: UIImage(named: "ojitocerrado")!.size.height)
-        iconito.frame = CGRect(x: -10, y: 0, width: UIImage(named: "ojitocerrado")!.size.width, height: UIImage(named: "ojitocerrado")!.size.height)
-        loginContra.rightView = contentView
-        loginContra.rightViewMode = .always
-        
-        let tapGestureRecognizer = UITapGestureRecognizer(target: self, action: #selector(imageTapped(tapGestureRecognizer:)))
-        loginContra.isUserInteractionEnabled = true
-        loginContra.addGestureRecognizer(tapGestureRecognizer)
+//        INICIO OJITOS CERRADOS Y ABIERTOS CONTRASENA
+//        loginContra.isSecureTextEntry = true
+//        iconito.image = UIImage(named: "ojitocerrado")
+//
+//        let contentView = UIView()
+//        contentView.addSubview(iconito)
+//        contentView.frame = CGRect(x: 0, y: 0, width: UIImage(named: "ojitocerrado")!.size.width, height: UIImage(named: "ojitocerrado")!.size.height)
+//        iconito.frame = CGRect(x: -10, y: 0, width: UIImage(named: "ojitocerrado")!.size.width, height: UIImage(named: "ojitocerrado")!.size.height)
+//        loginContra.rightView = contentView
+//        loginContra.rightViewMode = .always
+//
+//        let tapGestureRecognizer = UITapGestureRecognizer(target: self, action: #selector(imageTapped(tapGestureRecognizer:)))
+//        loginContra.isUserInteractionEnabled = true
+//        loginContra.addGestureRecognizer(tapGestureRecognizer)
     }
     
-    @objc func imageTapped(tapGestureRecognizer: UITapGestureRecognizer){
-        let tappedImage = tapGestureRecognizer.view as! UIImageView
-        if iconClick{
-            iconClick = false
-            tappedImage.image = UIImage(named: "ojitoabierto")
-            loginContra.isSecureTextEntry = false
-        }else {
-            iconClick = true
-            tappedImage.image = UIImage(named: "ojitocerrado")
-            loginContra.isSecureTextEntry = true
-        }
+//    @objc func imageTapped(tapGestureRecognizer: UITapGestureRecognizer){
+//        let tappedImage = tapGestureRecognizer.view as! UIImageView
+//        if iconClick{
+//            iconClick = false
+//            tappedImage.image = UIImage(named: "ojitoabierto")
+//            loginContra.isSecureTextEntry = false
+//        }else {
+//            iconClick = true
+//            tappedImage.image = UIImage(named: "ojitocerrado")
+//            loginContra.isSecureTextEntry = true
+//        }
+//
+//    }
+    //FIN OJITOS CERRADOS Y ABIERTOS CONTRASENA
 
+    //INICIO VALIDACION CAMPOS
+    func resetCampos(){
+        btnLogin.isEnabled = false
+
+        labelCorreoInvalido.isHidden = true
+        labelContraInvalida.isHidden = true
+
+        labelCorreoInvalido.text = "Requerido"
+        labelContraInvalida.text = "Requerido"
+
+        loginCorreo.text = ""
+        loginContra.text = ""
     }
 
+    @IBAction func actionBtnLogin(_ sender: Any) {
+        resetCampos()
+        checkFormaValida()
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+        self.navigationController?.pushViewController(storyboard, animated: true)
+    }
+
+    @IBAction func actionCorreo(_ sender: Any) {
+        if let email = loginCorreo.text{
+            if let mensajeError = emailInvalido(email){
+                labelCorreoInvalido.text = mensajeError
+                labelCorreoInvalido.isHidden = false
+            }
+            else{
+                labelCorreoInvalido.isHidden = true
+            }
+        }
+       checkFormaValida()
+    }
+    
+
+    func emailInvalido(_ value: String) -> String?{
+//        let mailRegex = "(.)@([A-z])[.]([A-z]{1,4}|([A-z]{1,4}).([A-z]{1,4}))"
+        let mailRegex = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", mailRegex)
+        if !predicate.evaluate(with: value){
+            return "Correo Inválido"
+        }
+        return nil
+    }
+
+    func checkFormaValida(){
+        if labelCorreoInvalido.isHidden && labelContraInvalida.isHidden{
+            btnLogin.isEnabled = true
+        }
+        else{
+            btnLogin.isEnabled = false
+        }
+    }
+
+    @IBAction func actionContra(_ sender: Any) {
+        if let contra = loginContra.text{
+            if let mensajeError = contraInvalida(contra){
+                labelContraInvalida.text = mensajeError
+                labelContraInvalida.isHidden = false
+            }
+            else{
+                labelContraInvalida.isHidden = true
+            }
+        }
+       checkFormaValida()
+    }
+    
+
+    func contraInvalida(_ value: String) -> String?{
+        if value.count < 4{
+            return "Contraseña muy corta"
+        }
+        if contieneDigitos(value){
+            return "Debe contener por lo menos un numero"
+        }
+        return nil
+    }
+
+    func contieneDigitos(_ value: String) -> Bool{
+        let contraRegex = ".*[0-9]+.*"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", contraRegex)
+        return !predicate.evaluate(with: value)
+    }
+    //FIN VALIDACION CAMPOS
+    
+    @IBAction func btnActionOlvidasteContra(_ sender: Any) {
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerRecuperarContra") as! ViewControllerRecuperarContra
+        self.navigationController?.pushViewController(storyboard, animated: true)
+    }
+    
 
 }
