@@ -17,7 +17,8 @@
                         <autoresizingMask key="autoresizingMask"/>
                         <color key="backgroundColor" systemColor="systemGreenColor"/>
                         <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                        <color key="barTintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="barTintColor" systemColor="systemGreenColor"/>
+                        <color key="selectedImageTintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </tabBar>
                     <connections>
                         <segue destination="Xgh-i9-nqd" kind="relationship" relationship="viewControllers" id="kgb-nk-2EK"/>
@@ -34,7 +35,7 @@
             <objects>
                 <navigationController id="Xgh-i9-nqd" sceneMemberID="viewController">
                     <tabBarItem key="tabBarItem" title="Resultados" image="soccerball" catalog="system" id="kQH-O0-f6P">
-                        <color key="badgeColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="badgeColor" systemColor="systemGreenColor"/>
                     </tabBarItem>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="qGn-rK-IsH">
                         <rect key="frame" x="0.0" y="59" width="393" height="44"/>
@@ -64,7 +65,7 @@
             </objects>
             <point key="canvasLocation" x="-4051" y="1389"/>
         </scene>
-        <!--View Controller Plantilla-->
+        <!--Plantilla-->
         <scene sceneID="i45-jr-QF9">
             <objects>
                 <viewController id="rbm-AT-PdM" customClass="ViewControllerPlantilla" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
@@ -73,16 +74,29 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="UkR-xz-D0W" propertyAccessControl="none">
-                                <rect key="frame" x="37" y="326" width="318" height="200"/>
+                                <rect key="frame" x="0.0" y="149" width="393" height="554"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3O8-bV-q1Z">
+                                <rect key="frame" x="343" y="103" width="50" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="info.circle" catalog="system">
+                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="PantallaInfo:" destination="rbm-AT-PdM" eventType="touchUpInside" id="DBC-pp-ELP"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="hLT-qE-KEc"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
-                    <navigationItem key="navigationItem" id="4D8-QC-uoq"/>
+                    <navigationItem key="navigationItem" title="Plantilla" id="4D8-QC-uoq"/>
                     <connections>
                         <outlet property="fondo" destination="UkR-xz-D0W" id="PGY-cL-hEG"/>
+                        <outlet property="moreInfo" destination="3O8-bV-q1Z" id="VzH-V6-gFl"/>
+                        <segue destination="rai-Yr-WqX" kind="show" identifier="info" id="3lc-kr-jqb"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6n3-Xm-eUH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -94,7 +108,7 @@
             <objects>
                 <navigationController id="EO7-z1-RMN" sceneMemberID="viewController">
                     <tabBarItem key="tabBarItem" title="Plantilla" image="figure.soccer" catalog="system" id="hec-j8-e71">
-                        <color key="badgeColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="badgeColor" systemColor="systemGreenColor"/>
                     </tabBarItem>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="W3C-fA-Htp">
                         <rect key="frame" x="0.0" y="59" width="393" height="44"/>
@@ -112,7 +126,9 @@
         <scene sceneID="QLP-Kv-pJH">
             <objects>
                 <navigationController id="L5k-Ql-cW9" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Perfil" image="person.fill" catalog="system" id="oIk-T6-QeU"/>
+                    <tabBarItem key="tabBarItem" title="Perfil" image="person.fill" catalog="system" id="oIk-T6-QeU">
+                        <color key="badgeColor" systemColor="systemGreenColor"/>
+                    </tabBarItem>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="Q4s-Lm-Xbx">
                         <rect key="frame" x="0.0" y="59" width="393" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
@@ -125,6 +141,227 @@
             </objects>
             <point key="canvasLocation" x="-2057" y="599"/>
         </scene>
+        <!--Info del Juego-->
+        <scene sceneID="vVo-dR-DXL">
+            <objects>
+                <viewController storyboardIdentifier="info" id="rai-Yr-WqX" customClass="ViewControllerInfoJuego" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fhM-J6-Mqw">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="2900"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KmX-vk-efW">
+                                <rect key="frame" x="0.0" y="103" width="393" height="2714"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Zhv-rh-smM">
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="2600"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fantasy Paraguay, como funciona?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cqO-As-8s9">
+                                                <rect key="frame" x="0.0" y="0.0" width="325.33333333333331" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Eligiendo tu Equipo Inicial" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kn9-5Z-hbm">
+                                                <rect key="frame" x="0.0" y="32" width="193" height="19.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jk4-dy-o6T">
+                                                <rect key="frame" x="0.0" y="59.333333333333343" width="371.66666666666669" height="172"/>
+                                                <string key="text">El tamaño del equipo: Para jugar, debes crear tu propio equipo fantasy de 15 jugadores, compuesto por:
+
+2 porteros
+5 defensores
+5 centrocampistas
+3 delanteros
+Presupuesto a utilizar: El valor total de su escuadrón inicial no debe exceder 100 millones de $.
+
+Jugadores por equipo: Puedes seleccionar hasta un máximo de 3 jugadores de un solo equipo.</string>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gestionando tu Equipo" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RcR-AS-Aol">
+                                                <rect key="frame" x="0.0" y="239.33333333333331" width="171.66666666666666" height="19.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kWr-W9-WrB">
+                                                <rect key="frame" x="0.0" y="266.66666666666669" width="375" height="601.66666666666652"/>
+                                                <string key="text">Elige tu 11 inicial: Entre los 15 jugadores de tu equipo, selecciona 11 jugadores antes de la fecha límite de cada Jornada para formar tu equipo.
+
+Estos 11 jugadores serán los que sumen puntos para la Jornada de juego, sin embargo, si uno o más no juegan, pueden ser sustituidos automáticamente.
+
+Su equipo puede jugar en cualquier formación siempre que se seleccione 1 portero, al menos 3 defensores y al menos 1 delantero.
+
+Seleccionando un Capitán y un ViceCapitán: En los 11 elegidos, elegirás a un capitán y un vicecapitán. Los puntos obtenidos por tu capitán se duplicarán.
+
+Si su capitán juega 0 minutos en la Jornada, el capitán cambiará al vicecapitán.
+
+Si tanto el capitán como el vicecapitán juegan 0 minutos en la Jornada, ningún jugador duplicará su puntuación.
+
+Priorizar el banquillo para sustituciones automáticas: Sus sustitutos del banquillo brindan cobertura para solucionar cualquier imprevisto como lesiones y aplazamientos al reemplazar automáticamente a los jugadores titulares que no jueguen en la Jornada.
+
+Se considera participar en una Jornada jugar al menos al menos 1 minuto o recibir una tarjeta amarilla / roja (desde el banquillo, por ejemplo).
+
+Según las prioridades que asigne, las sustituciones automáticas se procesan al final de la jornada de la siguiente manera:
+
+Si su Portero titular no juega en la Jornada, será reemplazado por su Portero del banquillo, si este sí jugó.
+Si alguno de sus jugadores de campo no juega en la Jornada, será sustituido por el sustituto de campo de mayor prioridad que sí jugó en la Jornada y no infringe las reglas de formación (por ejemplo, si su equipo inicial tiene 3 defensores, un defensor solo puede ser reemplazado por otro defensor).</string>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fichajes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kW5-YE-cFY">
+                                                <rect key="frame" x="0.0" y="876.33333333333337" width="62.333333333333336" height="19.333333333333371"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4vU-2N-nBr">
+                                                <rect key="frame" x="0.0" y="903.66666666666663" width="375" height="358.33333333333337"/>
+                                                <mutableString key="text">Después de seleccionar tu equipo, puedes comprar y vender jugadores en el mercado de fichajes. Se pueden realizar transferencias ilimitadas sin costo hasta la primera fecha límite de la competición.
+
+Después de su primera fecha límite, recibirá 1 transferencia gratuita cada jornada que dure el juego. Cada transferencia adicional que realice en la misma semana se deducirán 4 puntos de su puntuación total al comienzo de la próxima semana de juego.
+
+Si no utiliza su fichaje gratuito, puede realizar una fichaje gratuito adicional la siguiente Jornada de juego. Si no utiliza este fichaje gratuito guardada en la siguiente semana de juego, se transferirá hasta que lo haga. Nunca puede tener más de 1 fichaje guardada.
+
+
+Precios de los jugadores: Los precios de los jugadores cambian durante la temporada dependiendo de la popularidad del jugador en el mercado de fichajes.
+
+El precio que se muestra en su página de fichajes es el precio de venta de un jugador. Este precio de venta puede ser menor que el precio de compra actual del jugador, ya que se aplicará una tarifa de venta del 50% sobre las ganancias obtenidas en ese jugador.</mutableString>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fecha Límite de la Jornada" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zVf-JB-NcP">
+                                                <rect key="frame" x="0.0" y="1270" width="202" height="19.333333333333258"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QnM-F5-bF9">
+                                                <rect key="frame" x="0.0" y="1297.3333333333333" width="375" height="100.33333333333326"/>
+                                                <string key="text">Todos los cambios en su equipo (equipo titular, fichajes, cambios de capitán y orden en las sustituciones) deben realizarse antes de la fecha límite de la Jornada para que tengan efecto en ese conjunto de partidos.
+
+Esta fecha límite está sujeta a cambios y será 1 hora antes de la hora de inicio del primer partido de la Jornada.</string>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntuación" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dyB-Hy-DLJ">
+                                                <rect key="frame" x="0.0" y="1405.6666666666667" width="85.666666666666671" height="19.333333333333258"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PgB-LC-Tvk">
+                                                <rect key="frame" x="0.0" y="1433" width="375" height="859.33333333333348"/>
+                                                <mutableString key="text">Durante la temporada, sus jugadores de Fantasy Paraguay recibirán puntos según su desempeño en la Premier League.
+
+Por jugar hasta 60 minutos 1
+Por jugar 60 minutos o más (excluyendo el tiempo si el partido se detuvo) 2
+Por cada gol marcado por un portero o defensor 6
+Por cada gol marcado por un centrocampista 5
+Por cada gol marcado por un delantero 4
+Por cada asistencia de gol 3
+Por cada portería a 0 de un portero o defensor 4
+Por cada portería a 0 de un centrocampista 1
+Por cada 3 disparos salvados por un portero 1
+Por cada penalti parado 5
+Por cada penalti fallado -2
+Puntos de bonus para los mejores jugadores en un partido 1-3
+Por cada 2 goles recibidos por un portero o defensor -1
+Por cada tarjeta amarilla -1
+Por cada tarjeta roja -3
+Por cada gol en propia portería -2
+Portería a 0: Se otorgan los puntos por no conceder un gol mientras el jugador está en el campo y como mínimo juega al menos 60 minutos.
+
+Si un jugador ha sido sustituido cuando se concede un gol, esto no afectará en los puntos por Portería a 0.
+
+Tarjetas rojas: Si un jugador recibe una tarjeta roja, continuará siendo penalizado por los goles concedidos por su equipo.
+
+Las deducciones de la tarjeta roja también incluyen los puntos deducidos por las tarjetas amarillas.
+
+Asistencias: Las asistencias se otorgan a quien realiza el pase final antes de que se marque un gol. Se otorga una asistencia si el pase fue intencional o no intencional.
+
+Si un jugador contrario toca la pelota después del pase final antes de que se marque un gol, alterando significativamente el destino previsto de la pelota, entonces no se otorga asistencia. Si el goleador pierde el balón y luego recupera la posesión, no se otorga asistencia.
+
+Rebotes: Si un jugador de la oposición bloquea un disparo a portería, un portero lo salva o golpea la madera, y se marca un gol desde el rebote, se otorga una asistencia.
+
+Goles en propia portería: Si un jugador tira o pasa la pelota y obliga a un jugador contrario a poner la pelota en su propia portería, entonces se otorga una asistencia.
+
+Penaltys y Faltas: En el caso de un penalty una falta, el jugador que los provoca recibe una asistencia si se marca un gol directamente, pero no si lo hace él mismo, en cuyo caso no se brinda asistencia.
+
+Para evitar dudas, los puntos otorgados en el juego están sujetos a cambios hasta una hora después del pitido final del último partido de la Jornada. Una vez que se hayan actualizado todos los puntos, no se realizarán más ajustes a los puntos.</mutableString>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ligas" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6DE-Li-89Q">
+                                                <rect key="frame" x="0.0" y="2300.3333333333335" width="40.333333333333336" height="19.333333333333485"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="M51-zf-4U9">
+                                                <rect key="frame" x="0.0" y="2327.6666666666665" width="374.66666666666669" height="272.33333333333348"/>
+                                                <string key="text">Después de confirmar a tu equipo, puedes unirte y crear ligas para competir con amigos y otros jugadores.
+
+Tipos de liga:
+
+Ligas privadas: Las ligas privadas son el corazón y el alma del juego, donde compites contra tus amigos. Simplemente cree una liga y luego envíe el código único para permitir que sus amigos se unan, ¡fácil!
+
+Ligas globales: Usted ingresa automáticamente en las siguientes ligas globales:
+
+La liga general con todos los equipos registrados
+Una liga para compañeros de tu país
+Una liga para los seguidores de tu equipo favorito de la Premier League
+Una liga para los que comienzan la misma semana de juego que tú.</string>
+                                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="cqO-As-8s9" firstAttribute="top" secondItem="Zhv-rh-smM" secondAttribute="top" constant="20" id="3aP-bH-0he"/>
+                                            <constraint firstAttribute="width" constant="375" id="Gtk-S6-YxA"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="Zhv-rh-smM" secondAttribute="trailing" id="26A-ft-4cN"/>
+                                    <constraint firstAttribute="bottom" secondItem="Zhv-rh-smM" secondAttribute="bottom" id="O6M-9z-M74"/>
+                                    <constraint firstItem="Zhv-rh-smM" firstAttribute="leading" secondItem="KmX-vk-efW" secondAttribute="leading" id="kgv-9x-KJl"/>
+                                    <constraint firstItem="Zhv-rh-smM" firstAttribute="top" secondItem="KmX-vk-efW" secondAttribute="firstBaseline" id="wf6-XD-lOu"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="HsO-XU-bls"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="vHd-4V-qzl"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="k67-5i-jQa"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="k67-5i-jQa" firstAttribute="bottom" secondItem="KmX-vk-efW" secondAttribute="bottom" id="2jO-MT-l1k"/>
+                            <constraint firstItem="KmX-vk-efW" firstAttribute="trailing" secondItem="k67-5i-jQa" secondAttribute="trailing" id="M0J-IE-KWc"/>
+                            <constraint firstItem="KmX-vk-efW" firstAttribute="leading" secondItem="k67-5i-jQa" secondAttribute="leading" id="Tma-Gg-YoW"/>
+                            <constraint firstItem="KmX-vk-efW" firstAttribute="topMargin" secondItem="k67-5i-jQa" secondAttribute="top" constant="8" id="rrn-y4-CZg"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Info del Juego" id="jlE-a8-4dk"/>
+                    <size key="freeformSize" width="393" height="2900"/>
+                    <connections>
+                        <outlet property="stackViewInformacion" destination="Zhv-rh-smM" id="aMs-OC-ce2"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="wt3-ce-Ktf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3063.3587786259541" y="2750"/>
+        </scene>
         <!--View Controller Perfil-->
         <scene sceneID="fUn-DK-0PU">
             <objects>
@@ -133,7 +370,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <viewLayoutGuide key="safeArea" id="hlP-j6-R1p"/>
-                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </view>
                     <navigationItem key="navigationItem" id="nXF-rf-gkp"/>
                 </viewController>
@@ -145,10 +383,14 @@
     <resources>
         <image name="Image" width="2102" height="2973"/>
         <image name="figure.soccer" catalog="system" width="126" height="128"/>
+        <image name="info.circle" catalog="system" width="128" height="123"/>
         <image name="person.fill" catalog="system" width="128" height="120"/>
         <image name="soccerball" catalog="system" width="128" height="123"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemGreenColor">
             <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>

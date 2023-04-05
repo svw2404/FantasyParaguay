@@ -21,6 +21,7 @@
 		0B813EB529D5E72600C51385 /* FantasyParaguayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EB429D5E72600C51385 /* FantasyParaguayUITests.swift */; };
 		0B813EB729D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
+		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -59,6 +60,7 @@
 		0B813EB429D5E72600C51385 /* FantasyParaguayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FantasyParaguayUITests.swift; sourceTree = "<group>"; };
 		0B813EB629D5E72600C51385 /* FantasyParaguayUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FantasyParaguayUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
+		F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoJuego.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -125,6 +127,7 @@
 				0B813E9929D5E72500C51385 /* Main.storyboard */,
 				0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */,
 				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
+				F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
@@ -282,6 +285,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
+				F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
