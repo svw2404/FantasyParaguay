@@ -15,9 +15,28 @@ class ViewControllerRecuperarContra: UIViewController {
     @IBOutlet weak var labelContraIncorrecta: UILabel!
     @IBOutlet weak var textFieldConfirContra: UITextField!
     @IBOutlet weak var labelConfirIncorrecta: UILabel!
+    @IBOutlet weak var btnConfirmar: UIButton!
     override func viewDidLoad() {
         super.viewDidLoad()
+        
+        resetCampos()
+        checkFormaValida()
 
+    }
+    func resetCampos(){
+        btnConfirmar.isEnabled = false
+
+        labelCelIncorrecto.isHidden = false
+        labelContraIncorrecta.isHidden = false
+        labelConfirIncorrecta.isHidden = false
+
+        labelCelIncorrecto.text = " "
+        labelContraIncorrecta.text = " "
+        labelConfirIncorrecta.text = " "
+
+        textFieldCel.text = ""
+        textFieldContraNueva.text = ""
+        textFieldConfirContra.text = ""
     }
 
     @IBAction func actionBtnConfirmar(_ sender: Any) {
@@ -31,9 +50,11 @@ class ViewControllerRecuperarContra: UIViewController {
                 labelCelIncorrecto.text = mensajeError
                 labelCelIncorrecto.isHidden = false
             }
-        }else{
-            labelCelIncorrecto.isHidden = true
+            else{
+                labelCelIncorrecto.isHidden = true
+            }
         }
+        checkFormaValida()
     }
     
     func nroCelInvalido(_ value: String) -> String?{
@@ -42,16 +63,66 @@ class ViewControllerRecuperarContra: UIViewController {
             return "Debe contener solo números"
         }
         
-        if value.count != 10{
+        if value.count < 10{
             return "Debe contener por lo menos 10 números"
+        }
+        
+        if value.count > 10{
+            return "Número Inválido"
         }
         return nil
     }
     
-    @IBAction func actionContraNueva(_ sender: Any) {
+    @IBAction func actionNuevaContra(_ sender: Any) {
+        if let contra = textFieldContraNueva.text{
+            if let mensajeError = contraInvalida(contra){
+                labelContraIncorrecta.text = mensajeError
+                labelContraIncorrecta.isHidden = false
+            }
+            else{
+                labelContraIncorrecta.isHidden = true
+            }
+        }
+       checkFormaValida()
     }
     
+    
     @IBAction func actionConfirContra(_ sender: Any) {
+        if let contra = textFieldConfirContra.text{
+            if let mensajeError = contraInvalida(contra){
+                labelConfirIncorrecta.text = mensajeError
+                labelConfirIncorrecta.isHidden = false
+            }
+            else{
+                labelConfirIncorrecta.isHidden = true
+            }
+        }
+       checkFormaValida()
+    }
+    
+    func contraInvalida(_ value: String) -> String?{
+        if value.count < 4{
+            return "Contraseña muy corta"
+        }
+        if contieneDigitos(value){
+            return "Debe contener por lo menos un numero"
+        }
+        return nil
+    }
+    
+    func contieneDigitos(_ value: String) -> Bool{
+        let contraRegex = ".*[0-9]+.*"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", contraRegex)
+        return !predicate.evaluate(with: value)
+    }
+    
+    func checkFormaValida(){
+        if labelCelIncorrecto.isHidden && labelContraIncorrecta.isHidden && labelConfirIncorrecta.isHidden{
+            btnConfirmar.isEnabled = true
+        }
+        else{
+            btnConfirmar.isEnabled = false 
+        }
     }
     
 }

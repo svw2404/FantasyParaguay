@@ -9,8 +9,8 @@ import UIKit
 
 class ViewControllerLogin: UIViewController {
     
-    var iconito = UIImageView()
-    var iconClick: Bool = false
+//    var iconito = UIImageView()
+//    var iconClick: Bool = false
 
 
     @IBOutlet weak var loginCorreo: UITextField!
@@ -61,11 +61,11 @@ class ViewControllerLogin: UIViewController {
     func resetCampos(){
         btnLogin.isEnabled = false
 
-        labelCorreoInvalido.isHidden = true
-        labelContraInvalida.isHidden = true
+        labelCorreoInvalido.isHidden = false
+        labelContraInvalida.isHidden = false
 
-        labelCorreoInvalido.text = "Requerido"
-        labelContraInvalida.text = "Requerido"
+        labelCorreoInvalido.text = " "
+        labelContraInvalida.text = " "
 
         loginCorreo.text = ""
         loginContra.text = ""
@@ -94,7 +94,7 @@ class ViewControllerLogin: UIViewController {
 
     func emailInvalido(_ value: String) -> String?{
 //        let mailRegex = "(.)@([A-z])[.]([A-z]{1,4}|([A-z]{1,4}).([A-z]{1,4}))"
-        let mailRegex = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}"
+        let mailRegex = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{3,64}"
         let predicate = NSPredicate(format: "SELF MATCHES %@", mailRegex)
         if !predicate.evaluate(with: value){
             return "Correo Inválido"
