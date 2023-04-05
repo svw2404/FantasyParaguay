@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="N0s-rX-DaV">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
@@ -37,7 +37,7 @@
                         <color key="badgeColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </tabBarItem>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="qGn-rK-IsH">
-                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <connections>
@@ -53,7 +53,7 @@
             <objects>
                 <viewController id="Ux5-rU-quW" customClass="ViewControllerResultados" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="O3U-pe-Jey">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <viewLayoutGuide key="safeArea" id="LLC-Xg-Z9v"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -69,25 +69,707 @@
             <objects>
                 <viewController id="rbm-AT-PdM" customClass="ViewControllerPlantilla" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="CiZ-b2-L1h">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="UkR-xz-D0W" propertyAccessControl="none">
-                                <rect key="frame" x="37" y="326" width="318" height="200"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" adjustsImageSizeForAccessibilityContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="UkR-xz-D0W" propertyAccessControl="none">
+                                <rect key="frame" x="1" y="26" width="375" height="527"/>
+                                <gestureRecognizers/>
                             </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="71" translatesAutoresizingMaskIntoConstraints="NO" id="re9-8M-TX4">
+                                <rect key="frame" x="1" y="553" width="373" height="65"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="91Q-OZ-WVm">
+                                        <rect key="frame" x="0.0" y="0.0" width="40" height="65"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="1al-Sc-wua">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="40" id="Uko-BZ-vnm"/>
+                                                    <constraint firstAttribute="height" constant="48" id="sNk-p8-zXl"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="bWR-V2-P3b" appends="YES" id="4od-ZL-aQN"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VrV-6A-wg3">
+                                                <rect key="frame" x="0.0" y="48" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eKV-wg-t2A">
+                                                <rect key="frame" x="0.0" y="56.5" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="V5e-bV-9R3">
+                                        <rect key="frame" x="111" y="0.0" width="40" height="65"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="KLd-kA-RxB">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="40" id="Z8H-BP-Czr"/>
+                                                    <constraint firstAttribute="height" constant="48" id="eQ2-bG-nwS"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="7Ht-F0-LFg" appends="YES" id="25O-IX-Gsv"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Lo-5u-ucl">
+                                                <rect key="frame" x="0.0" y="48" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nln-00-Kd0">
+                                                <rect key="frame" x="0.0" y="56.5" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="KON-UX-gN3">
+                                        <rect key="frame" x="222" y="0.0" width="40" height="65"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="N5Y-wY-lB7">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="40" id="4Mv-zs-bL3"/>
+                                                    <constraint firstAttribute="height" constant="48" id="R9m-Wm-hhQ"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="VGp-y1-7d2" appends="YES" id="BEo-RM-hsH"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gzy-oG-Pmq">
+                                                <rect key="frame" x="0.0" y="48" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HFg-aZ-G75">
+                                                <rect key="frame" x="0.0" y="56.5" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="cWL-9t-Dyn">
+                                        <rect key="frame" x="333" y="0.0" width="40" height="65"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="RfF-AZ-1Gu">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="iAg-bA-XjB"/>
+                                                    <constraint firstAttribute="width" constant="40" id="j7f-qQ-nGa"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="4Tj-Ry-pfg" appends="YES" id="uUw-2P-aBJ"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="x2D-g0-v5r">
+                                                <rect key="frame" x="0.0" y="48" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hs5-Yo-Qfc">
+                                                <rect key="frame" x="0.0" y="56.5" width="40" height="8.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="7"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="29" translatesAutoresizingMaskIntoConstraints="NO" id="06w-T1-bZE">
+                                <rect key="frame" x="46" y="138" width="287" height="78"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="rPN-3B-Khs">
+                                        <rect key="frame" x="0.0" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="tN9-5f-tTC">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="XVt-vh-8Dx"/>
+                                                    <constraint firstAttribute="height" constant="48" id="h46-Uu-WSG"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="Eed-mC-ZxU" appends="YES" id="Nfj-AU-4Qw"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="e2z-qP-zAo">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="B01-CR-0ks"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VB9-QQ-Plm">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="RNv-ts-cMy"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="KbA-iy-X3h">
+                                        <rect key="frame" x="79" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RPg-B5-kVJ">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="0.0"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="grU-bS-af0">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="X8q-XW-KWy"/>
+                                                    <constraint firstAttribute="width" constant="50" id="iqm-bg-cIx"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="OCa-Wz-G1q" appends="YES" id="Nvq-59-ljz"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d9d-MQ-LQp">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="eEf-NV-43x"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wD3-aI-dS2">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="Y0C-t7-rHz"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="4Fz-Ts-EEE">
+                                        <rect key="frame" x="158" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9ps-HV-Vye">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="0.0"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="zsA-dd-9NM">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="ZjN-iv-jUu"/>
+                                                    <constraint firstAttribute="width" constant="50" id="beF-02-b6r"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="HJz-zE-aJ8" appends="YES" id="nNO-Ss-QsK"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ipU-u9-fx4">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="qf8-hh-KhA"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="95B-Oo-qn5">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="npF-3e-NGC"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="lWN-qs-ibu">
+                                        <rect key="frame" x="237" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fyW-6N-mZ2">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="0.0"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="b6r-8e-Y6B">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="Cp3-xI-Igx"/>
+                                                    <constraint firstAttribute="height" constant="48" id="M7C-be-N3W"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="q3d-mU-9Wb" appends="YES" id="R1q-Np-Q4i"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="z6F-0x-CUu">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="S0U-oo-umn"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gjV-N2-2Xg">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="VrH-eV-iGN"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="9I5-4F-mSf">
+                                <rect key="frame" x="164" y="60" width="50" height="78"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="iiu-3O-F2r">
+                                        <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                        <gestureRecognizers/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="48" id="TlJ-de-IrH"/>
+                                            <constraint firstAttribute="width" constant="50" id="rSb-IX-UJK"/>
+                                        </constraints>
+                                        <connections>
+                                            <outletCollection property="gestureRecognizers" destination="kXp-bL-qmp" appends="YES" id="Kkg-Yf-io7"/>
+                                        </connections>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="32R-Rw-VOL">
+                                        <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="15" id="qVk-a6-fMl"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uP8-kN-2v2">
+                                        <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="15" id="Afg-KY-yJ9"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="58" translatesAutoresizingMaskIntoConstraints="NO" id="P2p-SD-RMJ">
+                                <rect key="frame" x="56" y="294" width="266" height="78"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="f5f-G1-lzW">
+                                        <rect key="frame" x="0.0" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="XzY-bB-cSi">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="T8o-6n-W8f"/>
+                                                    <constraint firstAttribute="height" constant="48" id="nXh-eo-zGg"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="hqM-QL-9hi" appends="YES" id="CpK-9O-k3x"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="j2Z-zX-wbX">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="A8w-0b-2Cx"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1xE-mU-lb0">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="z21-GR-FLK"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="NSR-jB-bbA">
+                                        <rect key="frame" x="108" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="oTc-Vy-Fg2">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="UDY-xw-Dcx"/>
+                                                    <constraint firstAttribute="height" constant="48" id="v0U-Js-Xlb"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="GNk-KO-Phr" appends="YES" id="aBY-VV-73B"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ymv-eV-5vo">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="L7A-01-2rm"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b4k-oz-HpN">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="cld-WB-G9b"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="0ye-Yl-oof">
+                                        <rect key="frame" x="216" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="Lt8-QD-4z9">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="4T2-zz-vNP"/>
+                                                    <constraint firstAttribute="width" constant="50" id="HQy-rc-1i1"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="3Qi-gc-tWA" appends="YES" id="zvw-Pc-hqS"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RjU-T8-7AG">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="c1x-ni-164"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="x83-UT-KBJ">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="VLO-dy-7Qw"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="63" translatesAutoresizingMaskIntoConstraints="NO" id="bOR-U3-Srk">
+                                <rect key="frame" x="51" y="429" width="276" height="78"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="A3B-F9-IAW">
+                                        <rect key="frame" x="0.0" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="JZR-oV-gWh">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="48" id="AQx-yw-vrS"/>
+                                                    <constraint firstAttribute="width" constant="50" id="oa3-TD-CA4"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="4mZ-Zq-PtY" appends="YES" id="7Vz-Vh-cfH"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xea-b2-uXS">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="H7N-JQ-Ecf"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kmd-B9-m26">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="pnq-9w-8Km"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="jvb-co-VUE">
+                                        <rect key="frame" x="113" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="HLI-f1-DaA">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="2h9-0b-ebH"/>
+                                                    <constraint firstAttribute="height" constant="48" id="4eq-zk-8Uc"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="v9p-O0-yqD" appends="YES" id="5Jw-RH-VPB"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bAu-bC-twk">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="jmz-an-oyu"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="v3t-hT-Kbz">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="1XI-jd-0FZ"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="sc2-Js-SUs">
+                                        <rect key="frame" x="226" y="0.0" width="50" height="78"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jugador" translatesAutoresizingMaskIntoConstraints="NO" id="rzx-EZ-GLe">
+                                                <rect key="frame" x="0.0" y="0.0" width="50" height="48"/>
+                                                <gestureRecognizers/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="50" id="KDA-9D-XbT"/>
+                                                    <constraint firstAttribute="height" constant="48" id="xKN-Qm-bmO"/>
+                                                </constraints>
+                                                <connections>
+                                                    <outletCollection property="gestureRecognizers" destination="vdc-k5-iJk" appends="YES" id="hwG-3B-ZYC"/>
+                                                </connections>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MVs-tQ-axj">
+                                                <rect key="frame" x="0.0" y="48" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="vt5-mS-ZMx"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IHm-4U-NWQ">
+                                                <rect key="frame" x="0.0" y="63" width="50" height="15"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="15" id="qhI-Po-RkV"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wmx-DV-cuj">
+                                <rect key="frame" x="69" y="200" width="240" height="221"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XTu-DD-ZOb">
+                                        <rect key="frame" x="77" y="69" width="87" height="35"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Sustituir"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jBD-Zd-z4p">
+                                        <rect key="frame" x="73" y="119" width="97" height="35"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Transferir"/>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TXO-wl-7SI">
+                                        <rect key="frame" x="75" y="171" width="92" height="35"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <accessibility key="accessibilityConfiguration" label="Cancel"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Cancelar"/>
+                                        <connections>
+                                            <action selector="cancel:" destination="rbm-AT-PdM" eventType="touchUpInside" id="bTb-hH-6tj"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Nombre" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Sf-vr-dun">
+                                        <rect key="frame" x="89" y="28" width="62" height="21"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="hLT-qE-KEc"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="06w-T1-bZE" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="46" id="1NK-tX-FWd"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="wmx-DV-cuj" secondAttribute="trailing" constant="66" id="5VI-t1-cOL"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="P2p-SD-RMJ" secondAttribute="trailing" constant="53" id="5fY-Fo-bEu"/>
+                            <constraint firstItem="wmx-DV-cuj" firstAttribute="top" secondItem="9I5-4F-mSf" secondAttribute="bottom" constant="62" id="5zu-Hn-1uc"/>
+                            <constraint firstItem="P2p-SD-RMJ" firstAttribute="top" secondItem="06w-T1-bZE" secondAttribute="bottom" constant="78" id="95T-Pn-JBT"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="06w-T1-bZE" secondAttribute="trailing" constant="42" id="E2d-Mb-75t"/>
+                            <constraint firstItem="06w-T1-bZE" firstAttribute="top" secondItem="9I5-4F-mSf" secondAttribute="bottom" id="Gqt-a8-4sy"/>
+                            <constraint firstAttribute="bottom" secondItem="re9-8M-TX4" secondAttribute="bottom" constant="49" id="L8o-pS-mIC"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="re9-8M-TX4" secondAttribute="trailing" constant="1" id="WPt-Yb-WrV"/>
+                            <constraint firstItem="P2p-SD-RMJ" firstAttribute="top" secondItem="06w-T1-bZE" secondAttribute="bottom" constant="78" id="WQl-gy-Q0T"/>
+                            <constraint firstItem="9I5-4F-mSf" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="164" id="bCX-r3-cem"/>
+                            <constraint firstItem="re9-8M-TX4" firstAttribute="top" secondItem="UkR-xz-D0W" secondAttribute="bottom" id="bYx-LB-PBs"/>
+                            <constraint firstItem="P2p-SD-RMJ" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="56" id="cPT-F2-QbP"/>
+                            <constraint firstItem="06w-T1-bZE" firstAttribute="top" secondItem="9I5-4F-mSf" secondAttribute="bottom" id="d4n-JL-eMg"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="re9-8M-TX4" secondAttribute="trailing" constant="1" id="g0H-hQ-JEw"/>
+                            <constraint firstAttribute="bottom" secondItem="re9-8M-TX4" secondAttribute="bottom" constant="49" id="luI-i6-87f"/>
+                            <constraint firstItem="wmx-DV-cuj" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="69" id="mWM-RK-Iaj"/>
+                            <constraint firstItem="re9-8M-TX4" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="1" id="oPM-Sc-5Rr"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="9I5-4F-mSf" secondAttribute="trailing" constant="161" id="omD-w1-BAD"/>
+                            <constraint firstItem="bOR-U3-Srk" firstAttribute="top" secondItem="P2p-SD-RMJ" secondAttribute="bottom" constant="57" id="shf-BB-Awc"/>
+                            <constraint firstItem="bOR-U3-Srk" firstAttribute="top" secondItem="wmx-DV-cuj" secondAttribute="bottom" constant="8" symbolic="YES" id="urq-SX-Eke"/>
+                            <constraint firstItem="hLT-qE-KEc" firstAttribute="trailing" secondItem="bOR-U3-Srk" secondAttribute="trailing" constant="48" id="vNk-vI-BAR"/>
+                            <constraint firstItem="bOR-U3-Srk" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="51" id="vgp-o9-c4M"/>
+                            <constraint firstItem="bOR-U3-Srk" firstAttribute="top" secondItem="P2p-SD-RMJ" secondAttribute="bottom" constant="57" id="wR3-W4-Cow"/>
+                            <constraint firstItem="9I5-4F-mSf" firstAttribute="top" secondItem="hLT-qE-KEc" secondAttribute="top" constant="16" id="xib-zc-7Rf"/>
+                            <constraint firstItem="re9-8M-TX4" firstAttribute="leading" secondItem="hLT-qE-KEc" secondAttribute="leading" constant="1" id="zkP-Y3-em8"/>
+                        </constraints>
                     </view>
+                    <toolbarItems/>
                     <navigationItem key="navigationItem" id="4D8-QC-uoq"/>
+                    <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
                     <connections>
+                        <outlet property="defense1" destination="Eed-mC-ZxU" id="IEx-me-rFB"/>
+                        <outlet property="defense2" destination="OCa-Wz-G1q" id="qpN-l4-UM1"/>
+                        <outlet property="defense3" destination="HJz-zE-aJ8" id="CTe-72-Mr7"/>
+                        <outlet property="defense4" destination="q3d-mU-9Wb" id="l76-WL-4yj"/>
+                        <outlet property="defense5" destination="7Ht-F0-LFg" id="WO8-Y4-9Y6"/>
                         <outlet property="fondo" destination="UkR-xz-D0W" id="PGY-cL-hEG"/>
+                        <outlet property="goalkeeper" destination="kXp-bL-qmp" id="Kpq-oM-hnp"/>
+                        <outlet property="goalkeeper2" destination="bWR-V2-P3b" id="mcR-Gl-Wp1"/>
+                        <outlet property="midfielder1" destination="hqM-QL-9hi" id="yza-ye-RIl"/>
+                        <outlet property="midfielder2" destination="GNk-KO-Phr" id="uIq-bL-w87"/>
+                        <outlet property="midfielder3" destination="3Qi-gc-tWA" id="cRX-eP-JZa"/>
+                        <outlet property="midfielder4" destination="VGp-y1-7d2" id="Dlm-kU-Ho9"/>
+                        <outlet property="midfielder5" destination="4Tj-Ry-pfg" id="6I0-O0-RQc"/>
+                        <outlet property="popUpView" destination="wmx-DV-cuj" id="Gft-YL-EWT"/>
+                        <outlet property="striker1" destination="4mZ-Zq-PtY" id="0K3-Qu-DG4"/>
+                        <outlet property="striker2" destination="v9p-O0-yqD" id="Ovn-Qc-bbg"/>
+                        <outlet property="striker3" destination="vdc-k5-iJk" id="Nel-pb-2Yy"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6n3-Xm-eUH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <tapGestureRecognizer id="kXp-bL-qmp">
+                    <connections>
+                        <action selector="goalkeeper:" destination="rbm-AT-PdM" id="0vc-Dn-Krd"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="Eed-mC-ZxU">
+                    <connections>
+                        <action selector="defense1:" destination="rbm-AT-PdM" id="Vfu-42-lYg"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="OCa-Wz-G1q">
+                    <connections>
+                        <action selector="defense2:" destination="rbm-AT-PdM" id="Fpc-X3-HtF"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="HJz-zE-aJ8">
+                    <connections>
+                        <action selector="defense3:" destination="rbm-AT-PdM" id="DwX-lm-vaq"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="q3d-mU-9Wb">
+                    <connections>
+                        <action selector="defense4:" destination="rbm-AT-PdM" id="kDW-cF-itc"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="hqM-QL-9hi">
+                    <connections>
+                        <action selector="midfielder1:" destination="rbm-AT-PdM" id="4Wm-Ke-dkL"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="GNk-KO-Phr">
+                    <connections>
+                        <action selector="midfielder2:" destination="rbm-AT-PdM" id="GO0-69-ccX"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="3Qi-gc-tWA">
+                    <connections>
+                        <action selector="midfielder3:" destination="rbm-AT-PdM" id="brJ-Hw-qah"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="4mZ-Zq-PtY">
+                    <connections>
+                        <action selector="striker1:" destination="rbm-AT-PdM" id="afO-8r-td1"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="v9p-O0-yqD">
+                    <connections>
+                        <action selector="striker2:" destination="rbm-AT-PdM" id="mTv-pB-q0L"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="vdc-k5-iJk">
+                    <connections>
+                        <action selector="striker3:" destination="rbm-AT-PdM" id="dkq-MJ-ei4"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="bWR-V2-P3b">
+                    <connections>
+                        <action selector="goalkeeper2:" destination="rbm-AT-PdM" id="WSs-Iq-IbI"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="7Ht-F0-LFg">
+                    <connections>
+                        <action selector="defense5:" destination="rbm-AT-PdM" id="WS1-Xc-RcV"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="aIM-73-OGJ"/>
+                <tapGestureRecognizer id="4Tj-Ry-pfg">
+                    <connections>
+                        <action selector="midfielder5:" destination="rbm-AT-PdM" id="at4-If-KdS"/>
+                    </connections>
+                </tapGestureRecognizer>
+                <tapGestureRecognizer id="VGp-y1-7d2">
+                    <connections>
+                        <action selector="midfielder4:" destination="rbm-AT-PdM" id="Yei-Fc-pe1"/>
+                    </connections>
+                </tapGestureRecognizer>
             </objects>
-            <point key="canvasLocation" x="-3063.3587786259541" y="1388.7323943661972"/>
+            <point key="canvasLocation" x="-3064.8000000000002" y="1388.4557721139431"/>
         </scene>
         <!--Plantilla-->
         <scene sceneID="XFe-yi-GUr">
@@ -97,7 +779,7 @@
                         <color key="badgeColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </tabBarItem>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="W3C-fA-Htp">
-                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <connections>
@@ -114,7 +796,7 @@
                 <navigationController id="L5k-Ql-cW9" sceneMemberID="viewController">
                     <tabBarItem key="tabBarItem" title="Perfil" image="person.fill" catalog="system" id="oIk-T6-QeU"/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="Q4s-Lm-Xbx">
-                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <connections>
@@ -130,7 +812,7 @@
             <objects>
                 <viewController id="1Cj-CP-36g" customClass="ViewControllerPerfil" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Dbs-67-VAF">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <viewLayoutGuide key="safeArea" id="hlP-j6-R1p"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -142,9 +824,11 @@
             <point key="canvasLocation" x="-2057" y="1389"/>
         </scene>
     </scenes>
+    <color key="tintColor" systemColor="systemGreenColor"/>
     <resources>
         <image name="Image" width="2102" height="2973"/>
         <image name="figure.soccer" catalog="system" width="126" height="128"/>
+        <image name="jugador" width="512" height="512"/>
         <image name="person.fill" catalog="system" width="128" height="120"/>
         <image name="soccerball" catalog="system" width="128" height="123"/>
         <systemColor name="systemBackgroundColor">
