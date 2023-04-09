@@ -12,9 +12,14 @@ class TableViewCellResultados: UITableViewCell {
     @IBOutlet weak var item: UIView!
     
     
-    @IBOutlet weak var equipos: UILabel!
-    
     @IBOutlet weak var resultado: UILabel!
+    
+    @IBOutlet weak var equipo2: UILabel!
+    
+    
+
+    @IBOutlet weak var equipo1: UILabel!
+    
     
     override func awakeFromNib() {
         super.awakeFromNib()

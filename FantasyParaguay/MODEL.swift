@@ -15,6 +15,8 @@ struct ToDo: Decodable {
 struct Matches: Decodable {
     let goals: Stats
     let teams: Names
+    let fixture: Date
+    let league: Round
 }
 
 struct Stats: Decodable {
@@ -25,6 +27,16 @@ struct Stats: Decodable {
 struct Names: Decodable {
     let home: Team1
     let away: Team2
+}
+
+struct Date: Decodable {
+    let date: String
+    //2023-01-28T21:00:00+00:00
+}
+
+struct Round: Decodable {
+    let round: String
+    //Apertura - 1
 }
 
 struct Team1: Decodable {
