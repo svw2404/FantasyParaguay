@@ -36,6 +36,7 @@ class ViewControllerRegistro: UIViewController {
     @IBOutlet weak var registrarseBoton: UIButton!
     @IBOutlet weak var generoTextField: UITextField!
     @IBOutlet weak var fechaTextField: UITextField!
+    @IBOutlet weak var toggleVista: UIButton!
     let sexo = ["Masculino","Femenino","No especificar"]
     var pickerView = UIPickerView()
     override func viewDidLoad() {
@@ -316,7 +317,18 @@ class ViewControllerRegistro: UIViewController {
             
 //            resetForm()
         }
+    
+    @IBAction func toggleVistaAction(_ sender: UIButton) {
+        if contraTextField.isSecureTextEntry{
+            contraTextField.isSecureTextEntry = false
+            sender.setTitle("Ocultar", for: .normal)
+        }
+        else{
+            contraTextField.isSecureTextEntry = true
+            sender.setTitle("Mostrar", for: .normal)
+        }
     }
+}
     
     extension ViewControllerRegistro: UIPickerViewDelegate, UIPickerViewDataSource{
         func numberOfComponents(in pickerView: UIPickerView) -> Int {
