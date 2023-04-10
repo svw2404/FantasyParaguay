@@ -20,6 +20,7 @@ class ViewControllerLogin: UIViewController {
     @IBOutlet weak var labelContraInvalida: UILabel!
     @IBOutlet weak var btnLogin: UIButton!
     @IBOutlet weak var btnOlvidasteContra: UIButton!
+    @IBOutlet weak var toggleContraOutlet: UIButton!
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -150,5 +151,14 @@ class ViewControllerLogin: UIViewController {
         self.navigationController?.pushViewController(storyboard, animated: true)
     }
     
-
+    @IBAction func toggleContra(_ sender: UIButton) {
+        if loginContra.isSecureTextEntry {
+            loginContra.isSecureTextEntry = false
+            sender.setTitle("Ocultar", for: .normal)
+        } else {
+            loginContra.isSecureTextEntry = true
+            sender.setTitle("Mostrar", for: .normal)
+        }
+    }
+    
 }

@@ -449,10 +449,10 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="eeR-4K-jLM">
-                                <rect key="frame" x="16" y="66" width="343" height="178.5"/>
+                                <rect key="frame" x="16" y="66" width="343" height="179"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="ICx-Hy-0uy">
-                                        <rect key="frame" x="0.0" y="0.0" width="343" height="178.5"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="343" height="179"/>
                                         <subviews>
                                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="cZO-eG-0Xj">
                                                 <rect key="frame" x="0.0" y="0.0" width="343" height="86"/>
@@ -489,32 +489,40 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Sbr-Uu-4Dh">
-                                                <rect key="frame" x="0.0" y="120" width="343" height="34"/>
+                                                <rect key="frame" x="0.0" y="120" width="343" height="34.5"/>
                                                 <subviews>
-                                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese una contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="8RX-51-nbu">
-                                                        <rect key="frame" x="0.0" y="0.0" width="290" height="34"/>
-                                                        <constraints>
-                                                            <constraint firstAttribute="width" constant="290" id="yX4-ul-fCY"/>
-                                                        </constraints>
-                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
-                                                        <connections>
-                                                            <action selector="actionContra:" destination="tPT-uc-eQg" eventType="editingChanged" id="wLR-Aw-OEg"/>
-                                                        </connections>
-                                                    </textField>
-                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="U4Y-Bo-ZW8">
-                                                        <rect key="frame" x="290" y="0.0" width="53" height="34"/>
-                                                        <constraints>
-                                                            <constraint firstAttribute="width" constant="53" id="gOe-kQ-ntn"/>
-                                                        </constraints>
-                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                        <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                                        <nil key="highlightedColor"/>
-                                                    </label>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="r9h-ss-Jhs">
+                                                        <rect key="frame" x="0.0" y="0.0" width="343" height="34.5"/>
+                                                        <subviews>
+                                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese una contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="8RX-51-nbu">
+                                                                <rect key="frame" x="0.0" y="0.0" width="251.5" height="34.5"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                                                <connections>
+                                                                    <action selector="actionContra:" destination="tPT-uc-eQg" eventType="editingChanged" id="wLR-Aw-OEg"/>
+                                                                </connections>
+                                                            </textField>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7E4-sG-JNg">
+                                                                <rect key="frame" x="259.5" y="0.0" width="83.5" height="34.5"/>
+                                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" constant="83.5" id="94y-Y3-yao"/>
+                                                                </constraints>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="Mostrar">
+                                                                    <backgroundConfiguration key="background" cornerRadius="10"/>
+                                                                    <color key="baseForegroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                </buttonConfiguration>
+                                                                <connections>
+                                                                    <action selector="toggleContra:" destination="tPT-uc-eQg" eventType="touchUpInside" id="jSS-fE-8Vx"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </stackView>
                                                 </subviews>
                                             </stackView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FPQ-Ya-5ap">
-                                                <rect key="frame" x="0.0" y="159" width="343" height="19.5"/>
+                                                <rect key="frame" x="0.0" y="159.5" width="343" height="19.5"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                                 <color key="textColor" red="1" green="0.039765733839999998" blue="0.0" alpha="0.84705882349999995" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
@@ -524,7 +532,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="G1P-f3-Q72">
-                                <rect key="frame" x="75" y="349" width="225" height="34.5"/>
+                                <rect key="frame" x="75" y="349.5" width="225" height="34.5"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="¿Olvidaste tu contraseña?">
                                     <color key="baseForegroundColor" systemColor="tintColor"/>
@@ -534,7 +542,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jOd-Xn-1Qa">
-                                <rect key="frame" x="85" y="281" width="200" height="55"/>
+                                <rect key="frame" x="85" y="281.5" width="200" height="55"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="55" id="gxf-OH-pY9"/>
                                 </constraints>
@@ -571,6 +579,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <outlet property="labelCorreoInvalido" destination="Vlb-vm-IDR" id="VV2-8w-eIS"/>
                         <outlet property="loginContra" destination="8RX-51-nbu" id="fNw-qf-XfT"/>
                         <outlet property="loginCorreo" destination="VOI-Hv-PI3" id="Uru-Qn-lCc"/>
+                        <outlet property="toggleContraOutlet" destination="7E4-sG-JNg" id="AxN-yZ-uvj"/>
                         <segue destination="OeD-Os-75I" kind="show" id="1pd-Ti-cfr"/>
                         <segue destination="2HB-oB-o6o" kind="show" id="hdB-oT-HB9"/>
                     </connections>
@@ -730,30 +739,31 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="sdd-tO-8TU">
-                                <rect key="frame" x="16" y="66" width="343" height="268"/>
+                                <rect key="frame" x="16" y="66" width="343" height="265.5"/>
                                 <subviews>
-                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="AXb-5C-Ole">
-                                        <rect key="frame" x="0.0" y="0.0" width="343" height="86"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="UEG-gm-H5I">
+                                        <rect key="frame" x="0.0" y="0.0" width="343" height="82.5"/>
                                         <subviews>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingrese su número de celular" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HSX-HC-Yem">
-                                                <rect key="frame" x="0.0" y="0.0" width="252" height="24"/>
-                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingrese número de teléfono" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NqW-qk-a8y">
+                                                <rect key="frame" x="0.0" y="0.0" width="209" height="20.5"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese su número" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ogV-ly-kc9">
-                                                <rect key="frame" x="0.0" y="29" width="343" height="34"/>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese su número" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="L7j-ri-jf8">
+                                                <rect key="frame" x="0.0" y="25.5" width="343" height="34"/>
                                                 <constraints>
-                                                    <constraint firstAttribute="width" constant="343" id="xnd-dz-ayW"/>
+                                                    <constraint firstAttribute="width" constant="343" id="qGP-3q-csP"/>
                                                 </constraints>
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                <textInputTraits key="textInputTraits" keyboardType="phonePad"/>
+                                                <textInputTraits key="textInputTraits"/>
                                                 <connections>
-                                                    <action selector="actionNumCel:" destination="2HB-oB-o6o" eventType="editingChanged" id="bHi-RP-CSI"/>
+                                                    <action selector="actionNumCel:" destination="2HB-oB-o6o" eventType="editingDidEnd" id="GHw-f1-wH8"/>
+                                                    <action selector="actionNumCel:" destination="2HB-oB-o6o" eventType="editingChanged" id="PoO-bM-cy8"/>
                                                 </connections>
                                             </textField>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Men-Yk-iVI">
-                                                <rect key="frame" x="0.0" y="68" width="37.5" height="18"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GyN-OS-sJA">
+                                                <rect key="frame" x="0.0" y="64.5" width="37.5" height="18"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                 <color key="textColor" red="1" green="0.039765733839999998" blue="0.0" alpha="0.84705882349999995" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
@@ -761,7 +771,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                         </subviews>
                                     </stackView>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="FRa-ns-Ulf">
-                                        <rect key="frame" x="0.0" y="91" width="343" height="86"/>
+                                        <rect key="frame" x="0.0" y="87.5" width="343" height="86.5"/>
                                         <subviews>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingrese contraseña nueva" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YV1-dv-B9c">
                                                 <rect key="frame" x="0.0" y="0.0" width="343" height="24"/>
@@ -769,19 +779,36 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                                 <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese una contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="huD-Ra-ozq">
-                                                <rect key="frame" x="0.0" y="29" width="343" height="34"/>
-                                                <constraints>
-                                                    <constraint firstAttribute="width" constant="343" id="kVe-Nr-5IJ"/>
-                                                </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
-                                                <connections>
-                                                    <action selector="actionNuevaContra:" destination="2HB-oB-o6o" eventType="editingChanged" id="rJM-A8-ZpT"/>
-                                                </connections>
-                                            </textField>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="aRa-VB-hgm">
+                                                <rect key="frame" x="0.0" y="29" width="343" height="34.5"/>
+                                                <subviews>
+                                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese una contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="huD-Ra-ozq">
+                                                        <rect key="frame" x="0.0" y="0.0" width="251.5" height="34.5"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                                        <connections>
+                                                            <action selector="actionNuevaContra:" destination="2HB-oB-o6o" eventType="editingChanged" id="rJM-A8-ZpT"/>
+                                                        </connections>
+                                                    </textField>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WDj-0m-F1v">
+                                                        <rect key="frame" x="259.5" y="0.0" width="83.5" height="34.5"/>
+                                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="83.5" id="kIH-ck-XNL"/>
+                                                        </constraints>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title="Mostrar">
+                                                            <backgroundConfiguration key="background" cornerRadius="10"/>
+                                                            <color key="baseForegroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        </buttonConfiguration>
+                                                        <connections>
+                                                            <action selector="ToggleVistaNuevaContra:" destination="2HB-oB-o6o" eventType="touchUpInside" id="P2j-tU-LVh"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Mq-6V-d5a">
-                                                <rect key="frame" x="0.0" y="68" width="343" height="18"/>
+                                                <rect key="frame" x="0.0" y="68.5" width="343" height="18"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                 <color key="textColor" red="1" green="0.039765733839999998" blue="0.0" alpha="0.84705882349999995" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
@@ -791,41 +818,59 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                             <constraint firstItem="YV1-dv-B9c" firstAttribute="top" secondItem="FRa-ns-Ulf" secondAttribute="top" id="KnQ-qY-vb7"/>
                                         </constraints>
                                     </stackView>
-                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="BHT-3r-YLa">
-                                        <rect key="frame" x="0.0" y="182" width="343" height="86"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="E2B-zM-trh">
+                                        <rect key="frame" x="0.0" y="179" width="343" height="86.5"/>
                                         <subviews>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Confirme su contraseña" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6wM-o6-U5P">
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Confirme su contraseña" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="W8W-RO-voo">
                                                 <rect key="frame" x="0.0" y="0.0" width="343" height="24"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="20"/>
                                                 <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Confirme su contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="vYw-aY-PYk">
-                                                <rect key="frame" x="0.0" y="29" width="343" height="34"/>
-                                                <constraints>
-                                                    <constraint firstAttribute="width" constant="343" id="CRg-pR-VNP"/>
-                                                </constraints>
-                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
-                                                <connections>
-                                                    <action selector="actionConfirContra:" destination="2HB-oB-o6o" eventType="editingChanged" id="BAs-Uo-0Xj"/>
-                                                </connections>
-                                            </textField>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GWZ-rY-8yt">
-                                                <rect key="frame" x="0.0" y="68" width="343" height="18"/>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="mhr-Dx-JWa">
+                                                <rect key="frame" x="0.0" y="29" width="343" height="34.5"/>
+                                                <subviews>
+                                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ingrese una contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ISD-RO-iC2">
+                                                        <rect key="frame" x="0.0" y="0.0" width="251.5" height="34.5"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                                                        <connections>
+                                                            <action selector="actionConfirContra:" destination="2HB-oB-o6o" eventType="editingDidEnd" id="2hr-EW-VU2"/>
+                                                            <action selector="actionNuevaContra:" destination="2HB-oB-o6o" eventType="editingChanged" id="7IJ-wf-5kX"/>
+                                                        </connections>
+                                                    </textField>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="T1I-b7-C9O">
+                                                        <rect key="frame" x="259.5" y="0.0" width="83.5" height="34.5"/>
+                                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="83.5" id="ca3-cG-ilE"/>
+                                                        </constraints>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" title="Mostrar">
+                                                            <backgroundConfiguration key="background" cornerRadius="10"/>
+                                                            <color key="baseForegroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        </buttonConfiguration>
+                                                        <connections>
+                                                            <action selector="ToggleVistaNuevaContra:" destination="2HB-oB-o6o" eventType="touchUpInside" id="qDX-Iz-afh"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aN9-CW-6yQ">
+                                                <rect key="frame" x="0.0" y="68.5" width="343" height="18"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                                 <color key="textColor" red="1" green="0.039765733839999998" blue="0.0" alpha="0.84705882349999995" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                         </subviews>
                                         <constraints>
-                                            <constraint firstItem="6wM-o6-U5P" firstAttribute="top" secondItem="BHT-3r-YLa" secondAttribute="top" id="Uhi-Ya-Q6c"/>
+                                            <constraint firstItem="W8W-RO-voo" firstAttribute="top" secondItem="E2B-zM-trh" secondAttribute="top" id="bKL-S6-Agv"/>
                                         </constraints>
                                     </stackView>
                                 </subviews>
                             </stackView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wSA-KW-Uxz">
-                                <rect key="frame" x="87" y="370.5" width="200" height="55"/>
+                                <rect key="frame" x="87" y="368" width="200" height="55"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="55" id="hnx-wC-sld"/>
                                 </constraints>
@@ -854,11 +899,11 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                     <navigationItem key="navigationItem" title="Recuperar contraseña" id="dwW-xe-dFb"/>
                     <connections>
                         <outlet property="btnConfirmar" destination="wSA-KW-Uxz" id="PHp-ZD-gdR"/>
-                        <outlet property="labelCelIncorrecto" destination="Men-Yk-iVI" id="XLZ-8x-MIX"/>
-                        <outlet property="labelConfirIncorrecta" destination="GWZ-rY-8yt" id="CeO-yy-gMF"/>
+                        <outlet property="labelCelIncorrecto" destination="GyN-OS-sJA" id="FIm-5y-ROE"/>
+                        <outlet property="labelConfirIncorrecta" destination="aN9-CW-6yQ" id="ZC1-hL-LVd"/>
                         <outlet property="labelContraIncorrecta" destination="1Mq-6V-d5a" id="tm7-IY-0pE"/>
-                        <outlet property="textFieldCel" destination="ogV-ly-kc9" id="03n-N9-3oI"/>
-                        <outlet property="textFieldConfirContra" destination="vYw-aY-PYk" id="EbW-be-56Y"/>
+                        <outlet property="textFieldCel" destination="L7j-ri-jf8" id="hYN-Ul-XFR"/>
+                        <outlet property="textFieldConfirContra" destination="ISD-RO-iC2" id="t8e-mm-nwf"/>
                         <outlet property="textFieldContraNueva" destination="huD-Ra-ozq" id="IDg-0q-s5R"/>
                     </connections>
                 </viewController>
