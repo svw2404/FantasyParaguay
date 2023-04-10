@@ -82,15 +82,14 @@ func fetchingApiData(URL url:String, headers: HTTPHeaders?, completion: @escapin
 extension ViewControllerResultados: UITableViewDataSource {
     
     func numberOfSections(in tableView: UITableView) -> Int {
-        print()
         return data?.response.count ?? 0
     }
-    
-    func tableView(_ tableView: UITableView, numberOfRowsInSection row: Int) -> Int {
-        return data?.response.count ?? 0
+
+    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+        let rowCount = (data?.response.count ?? 0) / 4 + ((data?.response.count ?? 0) % 4 > section ? 1 : 0)
+        return rowCount
     }
-    
-    
+
 
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
@@ -101,34 +100,13 @@ extension ViewControllerResultados: UITableViewDataSource {
         
         
         
-        let condition = (fecha(String(data?.response[indexPath.row-1].league.round ?? "Apertura - 1")) != fecha(String(data?.response[indexPath.row].league.round ?? "Apertura - 1")))
-        repeat {
-            
-            // statements to be executed
-            if condition {
-                // do something
-                break // exit loop
-            }
-        } while condition == false
-        else {
-            lista_partidos.append(matches.init(fecha:fecha(String(data?.response[indexPath.row-1].league.round ?? "Apertura - 1")), partidos:dict_partidos))
-        
-            counter = 0
-            dict_partidos = [Any]()
-        }
-        
-        
-        if (indexPath.row > 0 && index.row < 22){
+        if (indexPath.row > 0){
             if (fecha(String(data?.response[indexPath.row-1].league.round ?? "Apertura - 1")) != fecha(String(data?.response[indexPath.row].league.round ?? "Apertura - 1"))){
                 lista_partidos.append(matches.init(fecha:fecha(String(data?.response[indexPath.row-1].league.round ?? "Apertura - 1")), partidos:dict_partidos))
                 
-            
                 counter = 0
                 dict_partidos = [Any]()
             }
-        }
-        else{
-            
         }
         
         dict_partidos.append([
@@ -174,9 +152,9 @@ extension ViewControllerResultados: UITableViewDataSource {
             //cell.equipo2.text = letras(String(data?.response[indexPath.row].teams.away.name ?? "000"))
             
             
+            
             let resultado = partidosArray[counter]["resultado"] as? String ?? ""
             cell.resultado.text = resultado
-            
             
             /*cell.fecha.text = fecha(String(data?.response[indexPath.row].league.round ?? "Apertura - 1"))
              
@@ -272,6 +250,7 @@ extension ViewControllerResultados: UITableViewDataSource {
         }
     
     
+    
 }
 extension ViewControllerResultados: UITableViewDelegate {
     func tableView(_ tableView: UITableView, viewForHeaderInSection row: Int) -> UIView? {
@@ -281,7 +260,10 @@ extension ViewControllerResultados: UITableViewDelegate {
             let lbl = UILabel(frame: CGRect(x: 15, y: 0, width: view.frame.width - 15, height: 40))
             lbl.font = UIFont.systemFont(ofSize: 20)
         
-            lbl.text = fecha(String(data?.response[row].league.round ?? "Apertura - 1"))
+        
+            lbl.text  =  lista_partidos[row]?.fecha
+        
+            //lbl.text = fecha(String(data?.response[row].league.round ?? "Apertura - 1"))
             
         
         
