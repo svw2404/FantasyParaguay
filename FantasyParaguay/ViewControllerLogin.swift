@@ -11,6 +11,7 @@ class ViewControllerLogin: UIViewController {
     
 //    var iconito = UIImageView()
 //    var iconClick: Bool = false
+    var isTextSecure = true
 
 
     @IBOutlet weak var loginCorreo: UITextField!
@@ -56,6 +57,8 @@ class ViewControllerLogin: UIViewController {
 //
 //    }
     //FIN OJITOS CERRADOS Y ABIERTOS CONTRASENA
+    
+    
 
     //INICIO VALIDACION CAMPOS
     func resetCampos(){

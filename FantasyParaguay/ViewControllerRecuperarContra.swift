@@ -59,6 +59,11 @@ class ViewControllerRecuperarContra: UIViewController {
     
     func nroCelInvalido(_ value: String) -> String?{
         let set = CharacterSet(charactersIn: value)
+        let celularPattern = #"09([6-9])([0-9]{7})"#
+        let predicate = NSPredicate(format: "SELF MATCHES %@", celularPattern)
+        if !predicate.evaluate(with: value){
+            return "Número de telefono invalido"
+        }
         if !CharacterSet.decimalDigits.isSuperset(of: set){
             return "Debe contener solo números"
         }
