@@ -23,6 +23,7 @@
 		0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */; };
 		0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */; };
 		0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */; };
+		54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
 /* End PBXBuildFile section */
 
@@ -64,6 +65,7 @@
 		0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerAreaPersonal.swift; sourceTree = "<group>"; };
 		0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerLogin.swift; sourceTree = "<group>"; };
 		0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRecuperarContra.swift; sourceTree = "<group>"; };
+		54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRegistro.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -135,9 +137,10 @@
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
 				0B813EA129D5E72600C51385 /* Info.plist */,
-				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
-				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
 				0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */,
+				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
+				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
+				54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -292,6 +295,7 @@
 			files = (
 				0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */,
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
+				54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
@@ -406,7 +410,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -460,7 +464,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
