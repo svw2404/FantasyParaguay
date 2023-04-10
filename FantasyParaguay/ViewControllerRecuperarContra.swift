@@ -57,6 +57,7 @@ class ViewControllerRecuperarContra: UIViewController {
         checkFormaValida()
     }
     
+    
     func nroCelInvalido(_ value: String) -> String?{
         let set = CharacterSet(charactersIn: value)
         let celularPattern = #"09([6-9])([0-9]{7})"#
@@ -130,4 +131,23 @@ class ViewControllerRecuperarContra: UIViewController {
         }
     }
     
+    @IBAction func ToggleVistaNuevaContra(_ sender: UIButton) {
+        if textFieldContraNueva.isSecureTextEntry{
+            textFieldContraNueva.isSecureTextEntry = false
+            sender.setTitle("Ocultar", for: .normal)
+        }
+        else{
+            sender.setTitle("Mostrar", for: .normal)
+        }
+    }
+    
+    @IBAction func ToggleVistaConfirContra(_ sender: UIButton) {
+        if textFieldConfirContra.isSecureTextEntry{
+            textFieldConfirContra.isSecureTextEntry = false
+            sender.setTitle("Ocultar", for: .normal)
+        }
+        else{
+            sender.setTitle("Mostrar", for: .normal)
+        }
+    }
 }
