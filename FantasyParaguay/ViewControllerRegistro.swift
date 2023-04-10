@@ -41,6 +41,8 @@ class ViewControllerRegistro: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         resetForm()
+        checkForValid()
+//        registrarseBoton.isEnabled = true
         
         pickerView.delegate = self
         pickerView.dataSource = self
@@ -155,7 +157,7 @@ class ViewControllerRegistro: UIViewController {
             }
             else{
                 generoError.isHidden = true
-                generoError.text = ""
+
             }
         }
         checkForValid()
@@ -178,7 +180,6 @@ class ViewControllerRegistro: UIViewController {
                 }
                 else{
                     fechaError.isHidden = true
-                    fechaError.text = ""
                 }
             }
             checkForValid()
@@ -211,7 +212,7 @@ class ViewControllerRegistro: UIViewController {
             return "La contraseña debe contener por lo menos 4 digitos"
         }
         if containDigit(value){
-            return "La contraseña debe contener por lo menos 1 digito"
+            return "La contraseña debe contener por lo menos 1 número"
         }
         if containLowerCase(value){
             return "La contraseña debe contener por lo menos una letra minuscula"
@@ -313,7 +314,7 @@ class ViewControllerRegistro: UIViewController {
         
         @IBAction func registrarseAccion(_ sender: Any) {
             
-            resetForm()
+//            resetForm()
         }
     }
     

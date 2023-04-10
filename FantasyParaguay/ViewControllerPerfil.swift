@@ -17,7 +17,8 @@ class ViewControllerPerfil: UIViewController {
     }
     
     @IBAction func actionBtnRegistrarse(_ sender: Any) {
-        
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerRegistro") as! ViewControllerRegistro
+        self.navigationController?.pushViewController(storyboard, animated: true)
     }
     
     @IBAction func actionBtnLogin(_ sender: Any) {
