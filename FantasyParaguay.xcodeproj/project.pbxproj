@@ -25,6 +25,7 @@
 		0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */; };
 		54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
+		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,6 +68,7 @@
 		0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRecuperarContra.swift; sourceTree = "<group>"; };
 		54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRegistro.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
+		F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoJuego.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,6 +135,7 @@
 				0B813E9929D5E72500C51385 /* Main.storyboard */,
 				0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */,
 				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
+				F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
@@ -296,6 +299,7 @@
 				0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */,
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
 				54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */,
+				F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
