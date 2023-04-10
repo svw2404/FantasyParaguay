@@ -281,6 +281,9 @@
                                                 </constraints>
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                                 <textInputTraits key="textInputTraits"/>
+                                                <connections>
+                                                    <action selector="generoChange:" destination="ew0-oA-hbQ" eventType="editingChanged" id="9Xa-cb-jrA"/>
+                                                </connections>
                                             </textField>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="*Obligatorio" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="10C-xa-Ar2">
                                                 <rect key="frame" x="0.0" y="58" width="68.5" height="14.5"/>
@@ -306,6 +309,9 @@
                                                 </constraints>
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                                 <textInputTraits key="textInputTraits"/>
+                                                <connections>
+                                                    <action selector="fechaChange:" destination="ew0-oA-hbQ" eventType="editingChanged" id="wVY-C4-3gV"/>
+                                                </connections>
                                             </textField>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="*Obligatorio" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L9T-5Y-znH">
                                                 <rect key="frame" x="0.0" y="58" width="68.5" height="14.5"/>
@@ -378,7 +384,7 @@
                         <outlet property="contraTextField" destination="IzQ-jF-4qN" id="hk5-WM-fgD"/>
                         <outlet property="emailTextField" destination="9UL-BA-EWf" id="Uvz-YM-4Tr"/>
                         <outlet property="fechaError" destination="L9T-5Y-znH" id="GGX-3C-iDP"/>
-                        <outlet property="fechaTextField" destination="cJB-Bv-dyc" id="xAy-4j-ub3"/>
+                        <outlet property="fechaTextField" destination="cJB-Bv-dyc" id="gZX-rl-Zib"/>
                         <outlet property="generoError" destination="10C-xa-Ar2" id="oFs-AR-sNt"/>
                         <outlet property="generoTextField" destination="mNy-6E-mt3" id="tNd-9j-Vqb"/>
                         <outlet property="mailError" destination="atP-2C-J2t" id="eGm-b8-8zw"/>
