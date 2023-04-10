@@ -8,7 +8,7 @@
 import UIKit
 
 class ViewControllerRegistro: UIViewController {
-
+    
     @IBOutlet weak var nombreTextField: UITextField!
     
     @IBOutlet weak var apellidosTextField: UITextField!
@@ -44,7 +44,6 @@ class ViewControllerRegistro: UIViewController {
         
         pickerView.delegate = self
         pickerView.dataSource = self
-        
         generoTextField.inputView = pickerView
         generoTextField.textAlignment = .left
         
@@ -60,7 +59,7 @@ class ViewControllerRegistro: UIViewController {
         apellidoError.isHidden = false
         nombreError.isHidden = false
         generoError.isHidden = false
-    
+        
         
         mailError.text = ""
         numeroError.text = ""
@@ -69,7 +68,7 @@ class ViewControllerRegistro: UIViewController {
         apellidoError.text = ""
         nombreError.text = ""
         generoError.text = ""
-
+        
         
         
         
@@ -79,9 +78,10 @@ class ViewControllerRegistro: UIViewController {
         nombreTextField.text = ""
         apellidosTextField.text = ""
         generoTextField.text = ""
+        fechaTextField.text = ""
         
         
-    
+        
     }
     
     @IBAction func emailChange(_ sender: Any) {
@@ -95,21 +95,27 @@ class ViewControllerRegistro: UIViewController {
             }
         }
         checkForValid()
-        }
+    }
     
     func NacDatePicker(){
         let datePicker = UIDatePicker()
+        _ = #"^(0?[1-9]|[12][0-9]|3[01])/(0?[1-9]|1[0-2])/(19|20)\d{2}$"#
+        datePicker.maximumDate = Date()
+        
         datePicker.datePickerMode = .date
         datePicker.addTarget(self, action: #selector(dateChangeDate(datePicker:)), for: UIControl.Event.valueChanged)
         datePicker.frame.size = CGSize(width: 0, height: 300)
         datePicker.preferredDatePickerStyle = .wheels
         
+        
         fechaTextField.inputView = datePicker
+        
         fechaTextField.text = ""
     }
     
     @objc func dateChangeDate(datePicker: UIDatePicker){
         fechaTextField.text = formatDate(date: datePicker.date)
+        fechaTextField.sendActions(for: .editingChanged)
     }
     
     func formatDate(date: Date) -> String{
@@ -118,114 +124,216 @@ class ViewControllerRegistro: UIViewController {
         return formatter.string(from: date)
     }
     
-    func mailInvalido(_ value: String) -> String?{
-        let regularExpresion = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{3,64}"
-        let predicate = NSPredicate(format: "SELF MATCHES %@", regularExpresion)
+    func fechaInvalida(_ value: String) -> String?{
+        let regexFecha = "^\\d{2}-\\d{2}-\\d{4}$"
+
+        let predicate = NSPredicate(format: "SELF MATCHES %@", regexFecha)
         if !predicate.evaluate(with: value){
-            return "Dirección de E-Mail invalido"
-        }
-        return nil
-    }
-    
-    @IBAction func contraChange(_ sender: Any) {
-        checkForValid()
-    }
-    @IBAction func numeroChange(_ sender: Any) {
-        if let numeroTelefono = numeroTextField.text{
-            if let mensajeError = numeroTelefonoInvalido(numeroTelefono){
-                numeroError.text = mensajeError
-                numeroError.isHidden = false
-            }
-            else{
-                numeroError.isHidden = true
-            }
-        }
-        checkForValid()
-    }
-    func numeroTelefonoInvalido(_ value: String) -> String? {
-        let celularPattern = #"09([6-9])([0-9]{7})"#
-        let predicate = NSPredicate(format: "SELF MATCHES %@", celularPattern)
-        if !predicate.evaluate(with: value){
-            return "Nummero de telefono invalido"
-        }
-        return nil
-    }
-    
-    func nombreInvalido(_ value: String) -> String? {
-        let nombre = #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
-        let predicate = NSPredicate(format: "SELF MATCHES %@", nombre)
-        if !predicate.evaluate(with: value){
-            return "El nombre que ingreso no es valido"
-        }
-        return nil
-    }
-    
-    @IBAction func nombreChanged(_ sender: UITextField) {
-        if let nombre = nombreTextField.text{
-            if let mensajeError = nombreInvalido(nombre){
-                nombreError.text = mensajeError
-                nombreError.isHidden = false
-            }
-            else{
-                nombreError.isHidden = true
-            }
-        }
-        checkForValid()
-    }
-    
-    func apellidoInvalido(_ value: String) -> String? {
-        let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
-        let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
-        if !predicate.evaluate(with: value){
-            return "El apellido que ingreso no es valido"
-        }
-        return nil
-    }
-    
-    @IBAction func apellidoChanged(_ sender: UITextField) {
-        if let apellido = apellidosTextField.text{
-            if let mensajeError = apellidoInvalido(apellido){
-                apellidoError.text = mensajeError
-                apellidoError.isHidden = false
-            }
-            else{
-                apellidoError.isHidden = true
-            }
-        }
-        checkForValid()
-    }
-    
-    func checkForValid(){
-        if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden{
-            registrarseBoton.isEnabled = true
+            return "La fecha ingresada es invalida."
         }
         else{
-            registrarseBoton.isEnabled = false
+            return nil
+        }
+    }
+    func generoInvalido(_ value: String) -> String?{
+        let regexGenero = "^(?!\\s*$).+"
+
+        let predicate = NSPredicate(format: "SELF MATCHES %@", regexGenero)
+        if let selectedOption = generoTextField.text, predicate.evaluate(with: selectedOption){
+            return "Seleccione una de las opciones."
+        }
+        else{
+            return nil
         }
     }
     
-    @IBAction func registrarseAccion(_ sender: Any) {
-   
-        resetForm()
+    @IBAction func generoChange(_ sender: Any) {
+        if let genero = generoTextField.text{
+            if let mensajeDeError = generoInvalido(genero){
+                generoError.text = mensajeDeError
+                generoError.isHidden = false
+            }
+            else{
+                generoError.isHidden = true
+                generoError.text = ""
+            }
+        }
+        checkForValid()
     }
-}
+    
+    
+    // Verifica que se haya seleccionado una opción del UIPickerView
+//    if let selectedOption = textField.text, predicate.evaluate(with: selectedOption) {
+//        // Se ha seleccionado una opción válida
+//    } else {
+//        // No se ha seleccionado una opción válida
+//    }
 
-extension ViewControllerRegistro: UIPickerViewDelegate, UIPickerViewDataSource{
-    func numberOfComponents(in pickerView: UIPickerView) -> Int {
-        return 1
-    }
-    
-    func pickerView(_ pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
-        return sexo.count
-    }
-    
-    func pickerView(_ pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
-        return sexo [row]
-    }
-    
-    func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
-        generoTextField.text = sexo[row]
-        generoTextField.resignFirstResponder()
+        @IBAction func fechaChange(_ sender: Any) {
+            
+            if let fecha = fechaTextField.text{
+                if let mensajeDeError = fechaInvalida(fecha){
+                    fechaError.text = mensajeDeError
+                    fechaError.isHidden = false
+                }
+                else{
+                    fechaError.isHidden = true
+                    fechaError.text = ""
+                }
+            }
+            checkForValid()
+        }
         
+        
+        func mailInvalido(_ value: String) -> String?{
+            let regularExpresion = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{3,64}"
+            let predicate = NSPredicate(format: "SELF MATCHES %@", regularExpresion)
+            if !predicate.evaluate(with: value){
+                return "Dirección de E-Mail invalido"
+            }
+            return nil
+        }
+        
+        @IBAction func contraChange(_ sender: Any) {
+            if let contraseña = contraTextField.text{
+                if let mensajeDeError = contraInvalida(contraseña){
+                    contraError.text = mensajeDeError
+                    contraError.isHidden = false
+                }
+                else{
+                    contraError.isHidden = true
+                }
+            }
+            checkForValid()
+        }
+    func contraInvalida(_ value: String) -> String?{
+        if value.count < 4{
+            return "La contraseña debe contener por lo menos 4 digitos"
+        }
+        if containDigit(value){
+            return "La contraseña debe contener por lo menos 1 digito"
+        }
+        if containLowerCase(value){
+            return "La contraseña debe contener por lo menos una letra minuscula"
+        }
+        if containUpperCase(value){
+            return "La contraseña debe contener por lo menos una letra mayuscula"
+        }
+        return nil
     }
-}
+    func containDigit(_ value: String )-> Bool{
+        let regularExpresion = ".*[0-9]+.*"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", regularExpresion)
+        return !predicate.evaluate(with: value)
+    }
+    func containLowerCase(_ value: String )-> Bool{
+        let regularExpresion = ".*[a-z]+.*"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", regularExpresion)
+        return !predicate.evaluate(with: value)
+    }
+    func containUpperCase(_ value: String )-> Bool{
+        let regularExpresion = ".*[A-Z]+.*"
+        let predicate = NSPredicate(format: "SELF MATCHES %@", regularExpresion)
+        return !predicate.evaluate(with: value)
+    }
+        @IBAction func numeroChange(_ sender: Any) {
+            if let numeroTelefono = numeroTextField.text{
+                if let mensajeError = numeroTelefonoInvalido(numeroTelefono){
+                    numeroError.text = mensajeError
+                    numeroError.isHidden = false
+                }
+                else{
+                    numeroError.isHidden = true
+                }
+            }
+            checkForValid()
+        }
+        func numeroTelefonoInvalido(_ value: String) -> String? {
+            let celularPattern = #"09([6-9])([0-9]{7})"#
+            let predicate = NSPredicate(format: "SELF MATCHES %@", celularPattern)
+            if !predicate.evaluate(with: value){
+                return "Nummero de telefono invalido"
+            }
+            return nil
+        }
+        
+        func nombreInvalido(_ value: String) -> String? {
+            let nombre = #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
+            let predicate = NSPredicate(format: "SELF MATCHES %@", nombre)
+            if !predicate.evaluate(with: value){
+                return "El nombre que ingreso no es valido"
+            }
+            return nil
+        }
+        
+        @IBAction func nombreChanged(_ sender: UITextField) {
+            if let nombre = nombreTextField.text{
+                if let mensajeError = nombreInvalido(nombre){
+                    nombreError.text = mensajeError
+                    nombreError.isHidden = false
+                }
+                else{
+                    nombreError.isHidden = true
+                }
+            }
+            checkForValid()
+        }
+        
+        func apellidoInvalido(_ value: String) -> String? {
+            let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
+            let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
+            if !predicate.evaluate(with: value){
+                return "El apellido que ingreso no es valido"
+            }
+            return nil
+        }
+        
+        @IBAction func apellidoChanged(_ sender: UITextField) {
+            if let apellido = apellidosTextField.text{
+                if let mensajeError = apellidoInvalido(apellido){
+                    apellidoError.text = mensajeError
+                    apellidoError.isHidden = false
+                }
+                else{
+                    apellidoError.isHidden = true
+                }
+            }
+            checkForValid()
+        }
+        
+        func checkForValid(){
+            if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&apellidoError.isHidden&&generoError.isHidden&&fechaError.isHidden
+            {
+                registrarseBoton.isEnabled = true
+            }
+            else{
+                registrarseBoton.isEnabled = false
+            }
+        }
+        
+        @IBAction func registrarseAccion(_ sender: Any) {
+            
+            resetForm()
+        }
+    }
+    
+    extension ViewControllerRegistro: UIPickerViewDelegate, UIPickerViewDataSource{
+        func numberOfComponents(in pickerView: UIPickerView) -> Int {
+            return 1
+        }
+        
+        func pickerView(_ pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
+            return sexo.count
+        }
+        
+        func pickerView(_ pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
+            return sexo [row]
+        }
+        
+        func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
+            generoTextField.text = sexo[row]
+            generoTextField.resignFirstResponder()
+            
+        }
+    }
+
