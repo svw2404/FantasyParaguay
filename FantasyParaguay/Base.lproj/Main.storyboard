@@ -415,6 +415,36 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
                             </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="JaZ-8b-Bsc">
+                                <rect key="frame" x="140" y="495" width="95" height="61"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Registrarse con" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ajK-wl-2kr">
+                                        <rect key="frame" x="0.0" y="0.0" width="95" height="16"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="R4s-5u-ac5">
+                                        <rect key="frame" x="30" y="26" width="35" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="35" id="PHS-iS-ZFm"/>
+                                            <constraint firstAttribute="height" constant="35" id="rSa-ww-ccP"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="1"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" backgroundImage="facebook-logo-13"/>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="R4s-5u-ac5" firstAttribute="leading" secondItem="JaZ-8b-Bsc" secondAttribute="leading" constant="30" id="66c-Ke-aD4"/>
+                                    <constraint firstItem="ajK-wl-2kr" firstAttribute="top" secondItem="JaZ-8b-Bsc" secondAttribute="top" id="DaM-ym-TRR"/>
+                                    <constraint firstItem="R4s-5u-ac5" firstAttribute="top" secondItem="ajK-wl-2kr" secondAttribute="bottom" constant="10" id="ELr-HJ-poi"/>
+                                    <constraint firstAttribute="trailing" secondItem="R4s-5u-ac5" secondAttribute="trailing" constant="30" id="Uj2-ij-C0X"/>
+                                    <constraint firstAttribute="trailing" secondItem="ajK-wl-2kr" secondAttribute="trailing" id="a79-oi-skQ"/>
+                                    <constraint firstItem="ajK-wl-2kr" firstAttribute="leading" secondItem="JaZ-8b-Bsc" secondAttribute="leading" id="r6M-rI-cLa"/>
+                                    <constraint firstAttribute="bottom" secondItem="R4s-5u-ac5" secondAttribute="bottom" id="vsA-Jd-c4b"/>
+                                </constraints>
+                            </stackView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="hlP-j6-R1p"/>
                         <color key="backgroundColor" systemColor="systemGray6Color"/>
@@ -424,10 +454,13 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                             <constraint firstItem="t3b-Al-3q8" firstAttribute="top" secondItem="hlP-j6-R1p" secondAttribute="top" constant="27" id="CXL-cJ-QnV"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="eiR-dq-6B0" secondAttribute="trailing" constant="69.5" id="Hdi-jg-eaQ"/>
                             <constraint firstItem="hgs-qb-pM0" firstAttribute="leading" secondItem="hlP-j6-R1p" secondAttribute="leading" constant="87" id="JhS-aV-xYP"/>
+                            <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="JaZ-8b-Bsc" secondAttribute="trailing" constant="140" id="QuF-Uv-wYf"/>
+                            <constraint firstItem="JaZ-8b-Bsc" firstAttribute="leading" secondItem="hlP-j6-R1p" secondAttribute="leading" constant="140" id="a7p-ic-fCX"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="bottom" secondItem="eiR-dq-6B0" secondAttribute="bottom" constant="327.5" id="dEu-9Y-d4u"/>
                             <constraint firstItem="t3b-Al-3q8" firstAttribute="leading" secondItem="hlP-j6-R1p" secondAttribute="leading" constant="49" id="fbA-Ui-UNj"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="bottom" secondItem="t3b-Al-3q8" secondAttribute="bottom" constant="356" id="g54-oZ-0aY"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="t3b-Al-3q8" secondAttribute="trailing" constant="50" id="phK-wY-Swh"/>
+                            <constraint firstItem="hlP-j6-R1p" firstAttribute="bottom" secondItem="JaZ-8b-Bsc" secondAttribute="bottom" constant="62" id="tr6-IK-Em1"/>
                             <constraint firstItem="eiR-dq-6B0" firstAttribute="leading" secondItem="hlP-j6-R1p" secondAttribute="leading" constant="69" id="zpr-uM-mGD"/>
                         </constraints>
                     </view>
@@ -1196,6 +1229,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
     <resources>
         <image name="FantasyParaguay" width="2676" height="3017"/>
         <image name="Image" width="2102" height="2973"/>
+        <image name="facebook-logo-13" width="1600" height="1600"/>
         <image name="figure.soccer" catalog="system" width="126" height="128"/>
         <image name="info.circle" catalog="system" width="128" height="123"/>
         <image name="person.fill" catalog="system" width="128" height="120"/>
