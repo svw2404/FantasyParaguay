@@ -22,7 +22,7 @@
                         <rect key="frame" x="24" y="19" width="356.33333333333331" height="136.66666666666666"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" alignment="center" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="FFn-j6-LFr">
-                                <rect key="frame" x="136.33333333333334" y="0.0" width="83.666666666666657" height="36.333333333333343"/>
+                                <rect key="frame" x="136.33333333333334" y="0.0" width="83.666666666666657" height="36.333333333333336"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Final" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vmv-sv-3g9">
                                         <rect key="frame" x="27.666666666666657" y="0.0" width="28.333333333333329" height="15.666666666666666"/>
@@ -110,6 +110,9 @@
                                 <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                 <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                 <state key="normal" title="Más Información"/>
+                                <connections>
+                                    <action selector="actionMasInfo:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="jyE-GE-a4N"/>
+                                </connections>
                             </button>
                         </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
@@ -128,10 +131,14 @@
                 <outlet property="buttonMasInfo" destination="fuu-Eu-Ngi" id="Ign-NK-tzQ"/>
                 <outlet property="labelFechaPartido" destination="tLu-8b-bKd" id="N7i-vt-n82"/>
                 <outlet property="labelFinal" destination="Vmv-sv-3g9" id="G0y-hH-qPD"/>
+                <outlet property="scoreTeam1" destination="AHx-Jj-7cm" id="MLx-iL-Aui"/>
+                <outlet property="stackGral" destination="DhP-Ak-mtN" id="QbH-R1-ch2"/>
+                <outlet property="stackfinal" destination="FFn-j6-LFr" id="ezw-eK-OTp"/>
                 <outlet property="team1" destination="z95-g2-yga" id="6lZ-1v-drQ"/>
                 <outlet property="team1Icon" destination="ppg-jx-U4f" id="MYU-n4-o20"/>
                 <outlet property="team2" destination="Ug1-Rj-O0m" id="0iQ-6G-9Q4"/>
                 <outlet property="team2Icon" destination="k9A-pq-ARK" id="64a-4h-SHo"/>
+                <outlet property="team2Score" destination="PSD-EG-wGr" id="l18-nG-ZQK"/>
             </connections>
             <point key="canvasLocation" x="-134" y="99"/>
         </tableViewCell>
