@@ -52,8 +52,8 @@ struct ApiServiceImplementation {
     }
     
     
-    func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
-        session.request(url+"login", method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
+    /*func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
+        session.request(baseUrl+"login", method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
             .validate()
             .responseDecodable(of: EmailResponse.self) { response in
                 switch response.result {
@@ -66,8 +66,7 @@ struct ApiServiceImplementation {
     }
     
     func enviarRegistro(registro: Registro, completion: @escaping (Result<RegistroResponse, Error>) -> Void) {
-        let url = baseUrl + "registro"
-        session.request(url, method: .post, parameters: registro, encoding: JSONEncoding.default, headers: headers)
+        session.request(baseUrl, method: .post, parameters: registro, encoding: JSONEncoding.default, headers: headers)
             .validate()
             .responseDecodable(of: RegistroResponse.self) { response in
                 switch response.result {
@@ -80,8 +79,7 @@ struct ApiServiceImplementation {
     }
     
     func enviarDatosLogin(login: Login, completion: @escaping (Result<LoginResponse, Error>) -> Void) {
-        let url = baseUrl + "login"
-        session.request(url, method: .post, parameters: login, encoding: JSONEncoding.default, headers: headers)
+        session.request(baseUrl, method: .post, parameters: login, encoding: JSONEncoding.default, headers: headers)
             .validate()
             .responseDecodable(of: LoginResponse.self) { response in
                 switch response.result {
@@ -91,7 +89,7 @@ struct ApiServiceImplementation {
                     completion(.failure(error))
                 }
             }
-    }
+    }*/
     
     /*func eliminarSolicitud(id: Int, authorization: String, completion: @escaping (Result<SolicitudesResponse, Error>) -> Void) {
         let url = baseUrl + "solicitudes/\(id)"
