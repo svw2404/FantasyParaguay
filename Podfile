@@ -6,6 +6,7 @@ target 'FantasyParaguay' do
   use_frameworks!
 
   # Pods for FantasyParaguay
+  pod 'Alamofire'
 
   target 'FantasyParaguayTests' do
     inherit! :search_paths

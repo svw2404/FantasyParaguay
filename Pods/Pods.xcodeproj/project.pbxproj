@@ -7,19 +7,73 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		344E048C6264190E42A853FFCFD49D33 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9769563C22C512F12276BA02A6ADD415 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3692F61E1BAB6C57717FFA146F1F468D /* Pods-FantasyParaguay-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 41223362B55DBBEFC5DE7C6281C9AF92 /* Pods-FantasyParaguay-dummy.m */; };
-		603F231DC2107113034557AB79EB07EB /* Pods-FantasyParaguayTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BF219BCE632852DEB24DA3F60E5CCE69 /* Pods-FantasyParaguayTests-dummy.m */; };
-		7867D1E6204D247E6BBB2BF488BA3271 /* Pods-FantasyParaguay-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 06BFEA5AB7FE4AE727DCF781FE29B7C3 /* Pods-FantasyParaguay-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		87D961D94583EC624551931D6C310EBB /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 7F4B33B95DCB06E5618B8EA3248B9A59 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */; };
-		B2D4DDAF463E39635837169B8B8ACBAE /* Pods-FantasyParaguayTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4533E15AB1A267BC6E02A28D52DD416E /* Pods-FantasyParaguayTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		C64ABCEBDC7353D35C5DCE16AE5123B6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
-		DC06B71F33D9D37FDAAF223C397D87B4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
-		E4392DB51500C78B2F4A1A469B751527 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		005B319B494ED2DAA239B9939A504DFC /* Alamofire-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 232AEA81993A782D036395A7E76B0791 /* Alamofire-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		045DE6EBF9B2F63F60F5BE60C1198E06 /* RedirectHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50AB1C24916D682028695FE189FB604A /* RedirectHandler.swift */; };
+		04A896288CE3A59B530250337A5F8362 /* Result+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E303F43B8A77B1098439AA7483C11E /* Result+Alamofire.swift */; };
+		0F4037DBF307AC8058BD0A3D35C7E7E9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		1976BB7D7E26A12E29283E71154B63B3 /* SessionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDEF86DB2F034B2435E33314C6B2D948 /* SessionDelegate.swift */; };
+		1D0B52D861722925EBB30096DF2429BE /* Pods-FantasyParaguay-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 365CFB276916AE63DCDF5E79FE1D32BE /* Pods-FantasyParaguay-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1EE44196E7BCE57AD96A2C751651EF40 /* AlamofireExtended.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDF1F67D4470AC46B80B387ACC74592E /* AlamofireExtended.swift */; };
+		2B405F4E220228FF1E5F2D6BED20A8E2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		2CBE3651CA006E19F5D64A2DE9B9A028 /* CachedResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDA57764A8E03532C6B4955E87CDD8F /* CachedResponseHandler.swift */; };
+		2CCD13099063CD560E3067BD132914FA /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1774BF767AC3195D750B0871A8FCDFD2 /* Notifications.swift */; };
+		33A7D0F2D03004CE256A75E03DF33C70 /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D19944393970C1F09CDC2904AD40A95 /* RetryPolicy.swift */; };
+		3C4059621E23842C19D4EB5D35B41989 /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02F0E367AD0EFC79467D657D126B9FBD /* Validation.swift */; };
+		46A64A43AFA057B6B63C8F0C12F509B4 /* Combine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D611F243BC3328826FE250D806EC26 /* Combine.swift */; };
+		4AAF5B01AA331923AEC8768D5F53343B /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A785EB462B8E9E597F630EFFE9639D33 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		55AABB1FB38F61A3369ACC555FF3046D /* Alamofire-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F537E69AFE9E127B99581572E13B3DB5 /* Alamofire-dummy.m */; };
+		5FC095FC3CE2999729A130A2472B872C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		603F231DC2107113034557AB79EB07EB /* Pods-FantasyParaguayTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 461070B6B61F744B667894E9AE50436E /* Pods-FantasyParaguayTests-dummy.m */; };
+		68FB2DCB4C77DBCAF9A6037E470F2BDE /* ParameterEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DD249F0D0A2E91B343CC78CFEEDBA5 /* ParameterEncoding.swift */; };
+		746C9EE0C7EEB2E5568796392D1544D5 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B9AEF50C39F5886A04D3EFA1FE37743 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */; };
+		7483E5327027263F7E4B94A2997191C4 /* AuthenticationInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15D0A888B6B006A1A7EEB01E95E4D87F /* AuthenticationInterceptor.swift */; };
+		75966A9262648D4647D764E3E76BC6AC /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8637848096C1E040096D350A02F8E944 /* Response.swift */; };
+		7930C94414B4C661867AC4FBE82E996C /* URLEncodedFormEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9AD930B7FD9D7787669151B33CC50A /* URLEncodedFormEncoder.swift */; };
+		7B068137A8925891446203B5D3D6A4ED /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */; };
+		7E02F5B62BE00E97847DF549FFED2490 /* HTTPHeaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182033E9A6905A038E4EBCEF9C9F45C0 /* HTTPHeaders.swift */; };
+		7F1BB526AAE3ECDCE90127D9D0E10261 /* StringEncoding+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9429E09ACA40025B318451DB5BBD5429 /* StringEncoding+Alamofire.swift */; };
+		7FE695DA8EE7FF1286556E06B692009B /* MultipartFormData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B9DC57828C893A0DBC04D18ECCE398 /* MultipartFormData.swift */; };
+		808C960C82D708FC1A42C581D6CB4940 /* URLSessionConfiguration+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE13171346B1A07721DCCA31970B8255 /* URLSessionConfiguration+Alamofire.swift */; };
+		81B8D2B7CEB25C2448B0BC9B33591A65 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D97FB483508422ACE73BA88223F05 /* Session.swift */; };
+		824D816B1EE404F2DD400EE678695CBE /* ResponseSerialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A35AA383B0322648386EF285798BBD0 /* ResponseSerialization.swift */; };
+		894884BF726A946850346DE00B5E1AE7 /* Pods-FantasyParaguay-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A7A5A36FED1417F29717ABA602C6F7B4 /* Pods-FantasyParaguay-dummy.m */; };
+		8D75FC8D7476C9674234F39F1A820D8C /* URLConvertible+URLRequestConvertible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3423DDAB27DA675FAD3F4CEFD00A0087 /* URLConvertible+URLRequestConvertible.swift */; };
+		99D058E53EFEE3AC4857CDE3DBA5C004 /* ParameterEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0F9CBC87264EB1B5B841925808649D /* ParameterEncoder.swift */; };
+		9C9030DEDB0DF955B16FE08C50892D57 /* Concurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = F55B19C6B7FFB66485714B5DE544E4FC /* Concurrency.swift */; };
+		A29100AA1876DDEFF6F54694A51FDB0E /* NetworkReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B41CCCDFCF0C04AF8C2DD34A7D594B /* NetworkReachabilityManager.swift */; };
+		A53BDE589BDD6483F3EEDCE5EA1DCCD3 /* Protected.swift in Sources */ = {isa = PBXBuildFile; fileRef = C317CAA4F2337FF0A55F807FA1B1D2A2 /* Protected.swift */; };
+		B2D4DDAF463E39635837169B8B8ACBAE /* Pods-FantasyParaguayTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 10A7C66F90B9F6F19ACE710D656EF2A5 /* Pods-FantasyParaguayTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B3658C29BBDE1033F6269A92E612CB30 /* Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B49B6E385714464DB6F39C69CDCF3AD /* Request.swift */; };
+		B704B198B9B520D449260877E300D821 /* ServerTrustEvaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717700B23478BFC9261269EEC9FABE6E /* ServerTrustEvaluation.swift */; };
+		BC0ECA8F22DEDE8886E189CD0EAA1197 /* URLRequest+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F89094F10FCB5CD6FAFD56DF1BE1D1 /* URLRequest+Alamofire.swift */; };
+		CEBFFEED65D877702B2F36102528CF6D /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0FEA7D0ABAF694A3F75736158344A91 /* EventMonitor.swift */; };
+		D0EA90FBF83350C49E6EF6C8A98D6F00 /* AFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91762C69C08629CBFD921AEBACE63AED /* AFError.swift */; };
+		D6B4751CED01D53E4A1B6A571AAA2F83 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = A22772149E6EB9A7609B1C3A69CA7B4F /* HTTPMethod.swift */; };
+		DA34899BEF0668D76CBCE8C4CE47B97B /* RequestTaskMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E761F63EACA04B9944E3B8D8CDAF64C /* RequestTaskMap.swift */; };
+		DC06B71F33D9D37FDAAF223C397D87B4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */; };
+		DD902FE8D6824681C929D028655AE121 /* RequestInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DF0A0974AB3647E46E265B59FAFE7DC /* RequestInterceptor.swift */; };
+		E54654D504A42C24F284A68F87F7671D /* OperationQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD27E56025A1A7F604285792B21A6B1 /* OperationQueue+Alamofire.swift */; };
+		E9B4C89E7EB3B27D46AFCA452C3D426F /* MultipartUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DFCB8FA58015D2F0126EFB683CD108 /* MultipartUpload.swift */; };
+		EEC150B66BCCD6C80FDA7E4D1975166B /* DispatchQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = E57628633C1D230EA7BE5C721583E4E7 /* DispatchQueue+Alamofire.swift */; };
+		F17A4CA4664CABB331D39FE902E06843 /* Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B5171E9945557BE43DD708B176B63C4 /* Alamofire.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		00EBB23BB06B8F66AA9A36BE11B2BA5B /* PBXContainerItemProxy */ = {
+		461F9964F644CD7A68F998E77F730E5A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAAA1AD3A8A1B59AB91319EE40752C6D;
+			remoteInfo = Alamofire;
+		};
+		4B3247369BA6175188F2F17CBC361B0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAAA1AD3A8A1B59AB91319EE40752C6D;
+			remoteInfo = Alamofire;
+		};
+		5202737F10086B55BF7D138980F37219 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -29,38 +83,102 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		06BFEA5AB7FE4AE727DCF781FE29B7C3 /* Pods-FantasyParaguay-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguay-umbrella.h"; sourceTree = "<group>"; };
-		0EDC3DF4E5B9793EEA90F578DC7BDCC5 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		1508E703B4064685752C81F9431BEAA9 /* Pods-FantasyParaguayTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguayTests.debug.xcconfig"; sourceTree = "<group>"; };
-		1593C27B77AA0DFB71FDFFC4C4CC5DB2 /* Pods-FantasyParaguay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay.release.xcconfig"; sourceTree = "<group>"; };
-		1A845606FA6558E875EE00DB56F8DAE3 /* Pods-FantasyParaguay-FantasyParaguayUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguay-FantasyParaguayUITests.modulemap"; sourceTree = "<group>"; };
-		227AAD05D07321B77965F7958C5BE8A7 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist"; sourceTree = "<group>"; };
-		41223362B55DBBEFC5DE7C6281C9AF92 /* Pods-FantasyParaguay-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguay-dummy.m"; sourceTree = "<group>"; };
-		4533E15AB1A267BC6E02A28D52DD416E /* Pods-FantasyParaguayTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguayTests-umbrella.h"; sourceTree = "<group>"; };
-		4CA3D3E60C2852610568B99ABD658811 /* Pods-FantasyParaguayTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguayTests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		72EF013EFF2CB487791C05055AA08833 /* Pods-FantasyParaguay-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguay-acknowledgements.markdown"; sourceTree = "<group>"; };
-		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		7F4B33B95DCB06E5618B8EA3248B9A59 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m"; sourceTree = "<group>"; };
-		846564496417485BF74C53C0C84E95D0 /* Pods-FantasyParaguayTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguayTests.modulemap"; sourceTree = "<group>"; };
-		960C43FB67530DDA64FB86BE3538C98E /* Pods-FantasyParaguayTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguayTests-Info.plist"; sourceTree = "<group>"; };
-		9769563C22C512F12276BA02A6ADD415 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h"; sourceTree = "<group>"; };
-		9D86B2DF2F7287B51F0042756683BD71 /* Pods-FantasyParaguayTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguayTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		02F0E367AD0EFC79467D657D126B9FBD /* Validation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Validation.swift; path = Source/Validation.swift; sourceTree = "<group>"; };
+		0A3EB6508561F9676FE95486B422B72D /* Alamofire-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-prefix.pch"; sourceTree = "<group>"; };
+		10A7C66F90B9F6F19ACE710D656EF2A5 /* Pods-FantasyParaguayTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguayTests-umbrella.h"; sourceTree = "<group>"; };
+		15D0A888B6B006A1A7EEB01E95E4D87F /* AuthenticationInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AuthenticationInterceptor.swift; path = Source/AuthenticationInterceptor.swift; sourceTree = "<group>"; };
+		1774BF767AC3195D750B0871A8FCDFD2 /* Notifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = Source/Notifications.swift; sourceTree = "<group>"; };
+		182033E9A6905A038E4EBCEF9C9F45C0 /* HTTPHeaders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPHeaders.swift; path = Source/HTTPHeaders.swift; sourceTree = "<group>"; };
+		19B9DC57828C893A0DBC04D18ECCE398 /* MultipartFormData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartFormData.swift; path = Source/MultipartFormData.swift; sourceTree = "<group>"; };
+		232AEA81993A782D036395A7E76B0791 /* Alamofire-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-umbrella.h"; sourceTree = "<group>"; };
+		247CE8C785C5304B2F87901139AC893A /* Pods-FantasyParaguayTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguayTests.debug.xcconfig"; sourceTree = "<group>"; };
+		2904F34C83B24623A218EC3A230E11B2 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		2A35AA383B0322648386EF285798BBD0 /* ResponseSerialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResponseSerialization.swift; path = Source/ResponseSerialization.swift; sourceTree = "<group>"; };
+		3423DDAB27DA675FAD3F4CEFD00A0087 /* URLConvertible+URLRequestConvertible.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLConvertible+URLRequestConvertible.swift"; path = "Source/URLConvertible+URLRequestConvertible.swift"; sourceTree = "<group>"; };
+		36402DB1A3FBBED8D8C32871CB1E26A5 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; sourceTree = "<group>"; };
+		365CFB276916AE63DCDF5E79FE1D32BE /* Pods-FantasyParaguay-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguay-umbrella.h"; sourceTree = "<group>"; };
+		3B0D97FB483508422ACE73BA88223F05 /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Session.swift; path = Source/Session.swift; sourceTree = "<group>"; };
+		3B9AEF50C39F5886A04D3EFA1FE37743 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m"; sourceTree = "<group>"; };
+		42D611F243BC3328826FE250D806EC26 /* Combine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Combine.swift; path = Source/Combine.swift; sourceTree = "<group>"; };
+		461070B6B61F744B667894E9AE50436E /* Pods-FantasyParaguayTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguayTests-dummy.m"; sourceTree = "<group>"; };
+		47DFCB8FA58015D2F0126EFB683CD108 /* MultipartUpload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartUpload.swift; path = Source/MultipartUpload.swift; sourceTree = "<group>"; };
+		48B79692219F0861002E9DD967BF0B26 /* Pods-FantasyParaguay.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguay.modulemap"; sourceTree = "<group>"; };
+		4A0F9CBC87264EB1B5B841925808649D /* ParameterEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoder.swift; path = Source/ParameterEncoder.swift; sourceTree = "<group>"; };
+		4DF48591EE60731F761C66253AF198C9 /* Pods-FantasyParaguay-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-acknowledgements.plist"; sourceTree = "<group>"; };
+		50AB1C24916D682028695FE189FB604A /* RedirectHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RedirectHandler.swift; path = Source/RedirectHandler.swift; sourceTree = "<group>"; };
+		53F89094F10FCB5CD6FAFD56DF1BE1D1 /* URLRequest+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLRequest+Alamofire.swift"; path = "Source/URLRequest+Alamofire.swift"; sourceTree = "<group>"; };
+		5B49B6E385714464DB6F39C69CDCF3AD /* Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Request.swift; path = Source/Request.swift; sourceTree = "<group>"; };
+		5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Alamofire; path = Alamofire.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5DF0A0974AB3647E46E265B59FAFE7DC /* RequestInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestInterceptor.swift; path = Source/RequestInterceptor.swift; sourceTree = "<group>"; };
+		5EF8D3FD29B142DA75A18E46408487FF /* Pods-FantasyParaguayTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguayTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		5F53AC8F7C99C8134FDF2A4C26F1DAFB /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		6237389B6296D389DAC531235F360D0E /* Pods-FantasyParaguay-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguay-acknowledgements.markdown"; sourceTree = "<group>"; };
+		69F47EAF98BF14B400C04374A17087A8 /* Pods-FantasyParaguay.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay.debug.xcconfig"; sourceTree = "<group>"; };
+		6B2C2606146FA3DAF5A6B753E62E4772 /* Pods-FantasyParaguay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay.release.xcconfig"; sourceTree = "<group>"; };
+		6D19944393970C1F09CDC2904AD40A95 /* RetryPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RetryPolicy.swift; path = Source/RetryPolicy.swift; sourceTree = "<group>"; };
+		6E761F63EACA04B9944E3B8D8CDAF64C /* RequestTaskMap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestTaskMap.swift; path = Source/RequestTaskMap.swift; sourceTree = "<group>"; };
+		717700B23478BFC9261269EEC9FABE6E /* ServerTrustEvaluation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerTrustEvaluation.swift; path = Source/ServerTrustEvaluation.swift; sourceTree = "<group>"; };
+		8637848096C1E040096D350A02F8E944 /* Response.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Response.swift; path = Source/Response.swift; sourceTree = "<group>"; };
+		868EA0B7A88DC6FC6B9AE0166EA1657F /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		8B5171E9945557BE43DD708B176B63C4 /* Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Alamofire.swift; path = Source/Alamofire.swift; sourceTree = "<group>"; };
+		8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		9004C2E27B7F9FA32BC9B07CD98CDCE0 /* Alamofire-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Alamofire-Info.plist"; sourceTree = "<group>"; };
+		91762C69C08629CBFD921AEBACE63AED /* AFError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AFError.swift; path = Source/AFError.swift; sourceTree = "<group>"; };
+		9429E09ACA40025B318451DB5BBD5429 /* StringEncoding+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "StringEncoding+Alamofire.swift"; path = "Source/StringEncoding+Alamofire.swift"; sourceTree = "<group>"; };
+		96622C77E87C80270AB2BB5492485F3C /* Pods-FantasyParaguayTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FantasyParaguayTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		9CD27E56025A1A7F604285792B21A6B1 /* OperationQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "OperationQueue+Alamofire.swift"; path = "Source/OperationQueue+Alamofire.swift"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A0FEA7D0ABAF694A3F75736158344A91 /* EventMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventMonitor.swift; path = Source/EventMonitor.swift; sourceTree = "<group>"; };
+		A22772149E6EB9A7609B1C3A69CA7B4F /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Source/HTTPMethod.swift; sourceTree = "<group>"; };
+		A4953B7FBF888C855983463F65AC3E14 /* Alamofire.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.debug.xcconfig; sourceTree = "<group>"; };
+		A785EB462B8E9E597F630EFFE9639D33 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h"; sourceTree = "<group>"; };
+		A7A5A36FED1417F29717ABA602C6F7B4 /* Pods-FantasyParaguay-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguay-dummy.m"; sourceTree = "<group>"; };
 		AAA0BC8728C6853FF7D5CBC4F2BFF452 /* Pods-FantasyParaguay */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FantasyParaguay"; path = Pods_FantasyParaguay.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD54F3C1BB88DB7297605E5E24A46AE5 /* Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist"; sourceTree = "<group>"; };
 		B06B4DBDDB71659A4E48F123137B8193 /* Pods-FantasyParaguayTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FantasyParaguayTests"; path = Pods_FantasyParaguayTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		B43AE993F0C03AD842CD9EC561AD0200 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; sourceTree = "<group>"; };
 		B696F22B6D9E93298B6DFDB7AEF780B6 /* Pods-FantasyParaguay-FantasyParaguayUITests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FantasyParaguay-FantasyParaguayUITests"; path = Pods_FantasyParaguay_FantasyParaguayUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		BAFE380D109C53B363FC3BF9CB226C03 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig"; sourceTree = "<group>"; };
-		BF219BCE632852DEB24DA3F60E5CCE69 /* Pods-FantasyParaguayTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FantasyParaguayTests-dummy.m"; sourceTree = "<group>"; };
-		C252E10ED848AE03FF564BEBDA7A8F84 /* Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist"; sourceTree = "<group>"; };
-		C771DF4B9482C20F8731E2ED80D8FBD9 /* Pods-FantasyParaguay-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-acknowledgements.plist"; sourceTree = "<group>"; };
-		CD11F05570C070ACC35606EC67EF359F /* Pods-FantasyParaguay.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguay.debug.xcconfig"; sourceTree = "<group>"; };
-		DDEF7BB661E2A4E213BF0794C777518C /* Pods-FantasyParaguayTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguayTests.release.xcconfig"; sourceTree = "<group>"; };
-		F0AF05955F7C5E01488281D360399D21 /* Pods-FantasyParaguay.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguay.modulemap"; sourceTree = "<group>"; };
-		F4F183FC50EC6F5AF8E44C959D3AC154 /* Pods-FantasyParaguay-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-Info.plist"; sourceTree = "<group>"; };
+		B81566A84578FADEE17FC78426A87B41 /* Pods-FantasyParaguay-FantasyParaguayUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguay-FantasyParaguayUITests.modulemap"; sourceTree = "<group>"; };
+		B9EC70D6B7F1776FA538BF21C49A0284 /* Pods-FantasyParaguay-FantasyParaguayUITests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-FantasyParaguay-FantasyParaguayUITests-frameworks.sh"; sourceTree = "<group>"; };
+		BDF1F67D4470AC46B80B387ACC74592E /* AlamofireExtended.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AlamofireExtended.swift; path = Source/AlamofireExtended.swift; sourceTree = "<group>"; };
+		C0F4458B86DE953435A58E19146A35BD /* Pods-FantasyParaguayTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FantasyParaguayTests.modulemap"; sourceTree = "<group>"; };
+		C317CAA4F2337FF0A55F807FA1B1D2A2 /* Protected.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Protected.swift; path = Source/Protected.swift; sourceTree = "<group>"; };
+		C997EEDEDCA2983619D0079361AFBAF9 /* Pods-FantasyParaguay-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-FantasyParaguay-frameworks.sh"; sourceTree = "<group>"; };
+		CCDA57764A8E03532C6B4955E87CDD8F /* CachedResponseHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CachedResponseHandler.swift; path = Source/CachedResponseHandler.swift; sourceTree = "<group>"; };
+		D0B41CCCDFCF0C04AF8C2DD34A7D594B /* NetworkReachabilityManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkReachabilityManager.swift; path = Source/NetworkReachabilityManager.swift; sourceTree = "<group>"; };
+		D0DD249F0D0A2E91B343CC78CFEEDBA5 /* ParameterEncoding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoding.swift; path = Source/ParameterEncoding.swift; sourceTree = "<group>"; };
+		DAB3F4DEC660EA4E0D1518B65C6A9A91 /* Alamofire.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.release.xcconfig; sourceTree = "<group>"; };
+		DC2BE0832515551449DACDAEB0069873 /* Pods-FantasyParaguay-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguay-Info.plist"; sourceTree = "<group>"; };
+		DDEF86DB2F034B2435E33314C6B2D948 /* SessionDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionDelegate.swift; path = Source/SessionDelegate.swift; sourceTree = "<group>"; };
+		DE9AD930B7FD9D7787669151B33CC50A /* URLEncodedFormEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = URLEncodedFormEncoder.swift; path = Source/URLEncodedFormEncoder.swift; sourceTree = "<group>"; };
+		E57628633C1D230EA7BE5C721583E4E7 /* DispatchQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DispatchQueue+Alamofire.swift"; path = "Source/DispatchQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		F21BD12E141D4F299D7705ACA25C43CF /* Pods-FantasyParaguayTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FantasyParaguayTests.release.xcconfig"; sourceTree = "<group>"; };
+		F3E303F43B8A77B1098439AA7483C11E /* Result+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Result+Alamofire.swift"; path = "Source/Result+Alamofire.swift"; sourceTree = "<group>"; };
+		F537E69AFE9E127B99581572E13B3DB5 /* Alamofire-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Alamofire-dummy.m"; sourceTree = "<group>"; };
+		F55B19C6B7FFB66485714B5DE544E4FC /* Concurrency.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Concurrency.swift; path = Source/Concurrency.swift; sourceTree = "<group>"; };
+		F6E488906230AA4559766D552149DD03 /* Pods-FantasyParaguayTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FantasyParaguayTests-Info.plist"; sourceTree = "<group>"; };
+		FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		FE13171346B1A07721DCCA31970B8255 /* URLSessionConfiguration+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLSessionConfiguration+Alamofire.swift"; path = "Source/URLSessionConfiguration+Alamofire.swift"; sourceTree = "<group>"; };
+		FF784AECAB1CF4D8E63DFB863F9B8E55 /* Alamofire.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Alamofire.modulemap; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		15DC142A7EE833251AA37FC8E2B8E01F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B068137A8925891446203B5D3D6A4ED /* CFNetwork.framework in Frameworks */,
+				0F4037DBF307AC8058BD0A3D35C7E7E9 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		439326599C667490C8B5A29521CC4123 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B405F4E220228FF1E5F2D6BED20A8E2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A59A885D462466BFEE14DA18CBB259C2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -69,117 +187,182 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CB54EB344A266B10E1946E78B6C0E58E /* Frameworks */ = {
+		F3CF8FF5B85C34A47E3A5D89514C07D9 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C64ABCEBDC7353D35C5DCE16AE5123B6 /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FE11416884F10B3DBBF067812D157B0E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				E4392DB51500C78B2F4A1A469B751527 /* Foundation.framework in Frameworks */,
+				5FC095FC3CE2999729A130A2472B872C /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		276C9F9D6B559628EAFA55F58BF7AEE0 /* Pods-FantasyParaguay */ = {
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				F0AF05955F7C5E01488281D360399D21 /* Pods-FantasyParaguay.modulemap */,
-				72EF013EFF2CB487791C05055AA08833 /* Pods-FantasyParaguay-acknowledgements.markdown */,
-				C771DF4B9482C20F8731E2ED80D8FBD9 /* Pods-FantasyParaguay-acknowledgements.plist */,
-				41223362B55DBBEFC5DE7C6281C9AF92 /* Pods-FantasyParaguay-dummy.m */,
-				F4F183FC50EC6F5AF8E44C959D3AC154 /* Pods-FantasyParaguay-Info.plist */,
-				06BFEA5AB7FE4AE727DCF781FE29B7C3 /* Pods-FantasyParaguay-umbrella.h */,
-				CD11F05570C070ACC35606EC67EF359F /* Pods-FantasyParaguay.debug.xcconfig */,
-				1593C27B77AA0DFB71FDFFC4C4CC5DB2 /* Pods-FantasyParaguay.release.xcconfig */,
+				61C8CC330A5CA84DA2F5F1D32AB07069 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2B0810928A6319057A946D6BCAD4DD5E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				FF784AECAB1CF4D8E63DFB863F9B8E55 /* Alamofire.modulemap */,
+				F537E69AFE9E127B99581572E13B3DB5 /* Alamofire-dummy.m */,
+				9004C2E27B7F9FA32BC9B07CD98CDCE0 /* Alamofire-Info.plist */,
+				0A3EB6508561F9676FE95486B422B72D /* Alamofire-prefix.pch */,
+				232AEA81993A782D036395A7E76B0791 /* Alamofire-umbrella.h */,
+				A4953B7FBF888C855983463F65AC3E14 /* Alamofire.debug.xcconfig */,
+				DAB3F4DEC660EA4E0D1518B65C6A9A91 /* Alamofire.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Alamofire";
+			sourceTree = "<group>";
+		};
+		35218823ADD90AF15C4A86CFFDA816D7 /* Pods-FantasyParaguay-FantasyParaguayUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B81566A84578FADEE17FC78426A87B41 /* Pods-FantasyParaguay-FantasyParaguayUITests.modulemap */,
+				2904F34C83B24623A218EC3A230E11B2 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown */,
+				5F53AC8F7C99C8134FDF2A4C26F1DAFB /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist */,
+				3B9AEF50C39F5886A04D3EFA1FE37743 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */,
+				B9EC70D6B7F1776FA538BF21C49A0284 /* Pods-FantasyParaguay-FantasyParaguayUITests-frameworks.sh */,
+				AD54F3C1BB88DB7297605E5E24A46AE5 /* Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist */,
+				A785EB462B8E9E597F630EFFE9639D33 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */,
+				868EA0B7A88DC6FC6B9AE0166EA1657F /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */,
+				36402DB1A3FBBED8D8C32871CB1E26A5 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */,
+			);
+			name = "Pods-FantasyParaguay-FantasyParaguayUITests";
+			path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests";
+			sourceTree = "<group>";
+		};
+		61C8CC330A5CA84DA2F5F1D32AB07069 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8D3D57353834825F7B52B816066B7789 /* CFNetwork.framework */,
+				FD0CE05D5D076B1B5190EE5DF97FD54E /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		88A7D59D9E94B22C57111316C53A6DC2 /* Pods-FantasyParaguay */ = {
+			isa = PBXGroup;
+			children = (
+				48B79692219F0861002E9DD967BF0B26 /* Pods-FantasyParaguay.modulemap */,
+				6237389B6296D389DAC531235F360D0E /* Pods-FantasyParaguay-acknowledgements.markdown */,
+				4DF48591EE60731F761C66253AF198C9 /* Pods-FantasyParaguay-acknowledgements.plist */,
+				A7A5A36FED1417F29717ABA602C6F7B4 /* Pods-FantasyParaguay-dummy.m */,
+				C997EEDEDCA2983619D0079361AFBAF9 /* Pods-FantasyParaguay-frameworks.sh */,
+				DC2BE0832515551449DACDAEB0069873 /* Pods-FantasyParaguay-Info.plist */,
+				365CFB276916AE63DCDF5E79FE1D32BE /* Pods-FantasyParaguay-umbrella.h */,
+				69F47EAF98BF14B400C04374A17087A8 /* Pods-FantasyParaguay.debug.xcconfig */,
+				6B2C2606146FA3DAF5A6B753E62E4772 /* Pods-FantasyParaguay.release.xcconfig */,
 			);
 			name = "Pods-FantasyParaguay";
 			path = "Target Support Files/Pods-FantasyParaguay";
 			sourceTree = "<group>";
 		};
-		28F5D79ADDF3F67961620DD11C7CF81C /* Pods-FantasyParaguayTests */ = {
+		8E167B633C802817B2BE74255F6EE178 /* Alamofire */ = {
 			isa = PBXGroup;
 			children = (
-				846564496417485BF74C53C0C84E95D0 /* Pods-FantasyParaguayTests.modulemap */,
-				4CA3D3E60C2852610568B99ABD658811 /* Pods-FantasyParaguayTests-acknowledgements.markdown */,
-				9D86B2DF2F7287B51F0042756683BD71 /* Pods-FantasyParaguayTests-acknowledgements.plist */,
-				BF219BCE632852DEB24DA3F60E5CCE69 /* Pods-FantasyParaguayTests-dummy.m */,
-				960C43FB67530DDA64FB86BE3538C98E /* Pods-FantasyParaguayTests-Info.plist */,
-				4533E15AB1A267BC6E02A28D52DD416E /* Pods-FantasyParaguayTests-umbrella.h */,
-				1508E703B4064685752C81F9431BEAA9 /* Pods-FantasyParaguayTests.debug.xcconfig */,
-				DDEF7BB661E2A4E213BF0794C777518C /* Pods-FantasyParaguayTests.release.xcconfig */,
+				91762C69C08629CBFD921AEBACE63AED /* AFError.swift */,
+				8B5171E9945557BE43DD708B176B63C4 /* Alamofire.swift */,
+				BDF1F67D4470AC46B80B387ACC74592E /* AlamofireExtended.swift */,
+				15D0A888B6B006A1A7EEB01E95E4D87F /* AuthenticationInterceptor.swift */,
+				CCDA57764A8E03532C6B4955E87CDD8F /* CachedResponseHandler.swift */,
+				42D611F243BC3328826FE250D806EC26 /* Combine.swift */,
+				F55B19C6B7FFB66485714B5DE544E4FC /* Concurrency.swift */,
+				E57628633C1D230EA7BE5C721583E4E7 /* DispatchQueue+Alamofire.swift */,
+				A0FEA7D0ABAF694A3F75736158344A91 /* EventMonitor.swift */,
+				182033E9A6905A038E4EBCEF9C9F45C0 /* HTTPHeaders.swift */,
+				A22772149E6EB9A7609B1C3A69CA7B4F /* HTTPMethod.swift */,
+				19B9DC57828C893A0DBC04D18ECCE398 /* MultipartFormData.swift */,
+				47DFCB8FA58015D2F0126EFB683CD108 /* MultipartUpload.swift */,
+				D0B41CCCDFCF0C04AF8C2DD34A7D594B /* NetworkReachabilityManager.swift */,
+				1774BF767AC3195D750B0871A8FCDFD2 /* Notifications.swift */,
+				9CD27E56025A1A7F604285792B21A6B1 /* OperationQueue+Alamofire.swift */,
+				4A0F9CBC87264EB1B5B841925808649D /* ParameterEncoder.swift */,
+				D0DD249F0D0A2E91B343CC78CFEEDBA5 /* ParameterEncoding.swift */,
+				C317CAA4F2337FF0A55F807FA1B1D2A2 /* Protected.swift */,
+				50AB1C24916D682028695FE189FB604A /* RedirectHandler.swift */,
+				5B49B6E385714464DB6F39C69CDCF3AD /* Request.swift */,
+				5DF0A0974AB3647E46E265B59FAFE7DC /* RequestInterceptor.swift */,
+				6E761F63EACA04B9944E3B8D8CDAF64C /* RequestTaskMap.swift */,
+				8637848096C1E040096D350A02F8E944 /* Response.swift */,
+				2A35AA383B0322648386EF285798BBD0 /* ResponseSerialization.swift */,
+				F3E303F43B8A77B1098439AA7483C11E /* Result+Alamofire.swift */,
+				6D19944393970C1F09CDC2904AD40A95 /* RetryPolicy.swift */,
+				717700B23478BFC9261269EEC9FABE6E /* ServerTrustEvaluation.swift */,
+				3B0D97FB483508422ACE73BA88223F05 /* Session.swift */,
+				DDEF86DB2F034B2435E33314C6B2D948 /* SessionDelegate.swift */,
+				9429E09ACA40025B318451DB5BBD5429 /* StringEncoding+Alamofire.swift */,
+				3423DDAB27DA675FAD3F4CEFD00A0087 /* URLConvertible+URLRequestConvertible.swift */,
+				DE9AD930B7FD9D7787669151B33CC50A /* URLEncodedFormEncoder.swift */,
+				53F89094F10FCB5CD6FAFD56DF1BE1D1 /* URLRequest+Alamofire.swift */,
+				FE13171346B1A07721DCCA31970B8255 /* URLSessionConfiguration+Alamofire.swift */,
+				02F0E367AD0EFC79467D657D126B9FBD /* Validation.swift */,
+				2B0810928A6319057A946D6BCAD4DD5E /* Support Files */,
 			);
-			name = "Pods-FantasyParaguayTests";
-			path = "Target Support Files/Pods-FantasyParaguayTests";
+			name = Alamofire;
+			path = Alamofire;
 			sourceTree = "<group>";
 		};
-		2ECEEF9F7C5676AD30624A0F2AD698EA /* Targets Support Files */ = {
+		9F4B67447122FC6BA6080EAA9B88A719 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				276C9F9D6B559628EAFA55F58BF7AEE0 /* Pods-FantasyParaguay */,
-				EC79513BBEAF7FB6622FED29B2B16A89 /* Pods-FantasyParaguay-FantasyParaguayUITests */,
-				28F5D79ADDF3F67961620DD11C7CF81C /* Pods-FantasyParaguayTests */,
+				8E167B633C802817B2BE74255F6EE178 /* Alamofire */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		AD6E36ABE54EADC35EC3164E92E21D35 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				88A7D59D9E94B22C57111316C53A6DC2 /* Pods-FantasyParaguay */,
+				35218823ADD90AF15C4A86CFFDA816D7 /* Pods-FantasyParaguay-FantasyParaguayUITests */,
+				AD761BFC85C2C5810459CDEF6B928D53 /* Pods-FantasyParaguayTests */,
 			);
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+		AD761BFC85C2C5810459CDEF6B928D53 /* Pods-FantasyParaguayTests */ = {
 			isa = PBXGroup;
 			children = (
-				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+				C0F4458B86DE953435A58E19146A35BD /* Pods-FantasyParaguayTests.modulemap */,
+				96622C77E87C80270AB2BB5492485F3C /* Pods-FantasyParaguayTests-acknowledgements.markdown */,
+				5EF8D3FD29B142DA75A18E46408487FF /* Pods-FantasyParaguayTests-acknowledgements.plist */,
+				461070B6B61F744B667894E9AE50436E /* Pods-FantasyParaguayTests-dummy.m */,
+				F6E488906230AA4559766D552149DD03 /* Pods-FantasyParaguayTests-Info.plist */,
+				10A7C66F90B9F6F19ACE710D656EF2A5 /* Pods-FantasyParaguayTests-umbrella.h */,
+				247CE8C785C5304B2F87901139AC893A /* Pods-FantasyParaguayTests.debug.xcconfig */,
+				F21BD12E141D4F299D7705ACA25C43CF /* Pods-FantasyParaguayTests.release.xcconfig */,
 			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		9BB8323FA1DC57CA96AA1A01A958E424 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				AAA0BC8728C6853FF7D5CBC4F2BFF452 /* Pods-FantasyParaguay */,
-				B696F22B6D9E93298B6DFDB7AEF780B6 /* Pods-FantasyParaguay-FantasyParaguayUITests */,
-				B06B4DBDDB71659A4E48F123137B8193 /* Pods-FantasyParaguayTests */,
-			);
-			name = Products;
+			name = "Pods-FantasyParaguayTests";
+			path = "Target Support Files/Pods-FantasyParaguayTests";
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				9BB8323FA1DC57CA96AA1A01A958E424 /* Products */,
-				2ECEEF9F7C5676AD30624A0F2AD698EA /* Targets Support Files */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
+				9F4B67447122FC6BA6080EAA9B88A719 /* Pods */,
+				EB4D2D7D30A97995FB3FA7401F6E20F0 /* Products */,
+				AD6E36ABE54EADC35EC3164E92E21D35 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+		EB4D2D7D30A97995FB3FA7401F6E20F0 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				578452D2E740E91742655AC8F1636D1F /* iOS */,
+				5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */,
+				AAA0BC8728C6853FF7D5CBC4F2BFF452 /* Pods-FantasyParaguay */,
+				B696F22B6D9E93298B6DFDB7AEF780B6 /* Pods-FantasyParaguay-FantasyParaguayUITests */,
+				B06B4DBDDB71659A4E48F123137B8193 /* Pods-FantasyParaguayTests */,
 			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		EC79513BBEAF7FB6622FED29B2B16A89 /* Pods-FantasyParaguay-FantasyParaguayUITests */ = {
-			isa = PBXGroup;
-			children = (
-				1A845606FA6558E875EE00DB56F8DAE3 /* Pods-FantasyParaguay-FantasyParaguayUITests.modulemap */,
-				0EDC3DF4E5B9793EEA90F578DC7BDCC5 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.markdown */,
-				227AAD05D07321B77965F7958C5BE8A7 /* Pods-FantasyParaguay-FantasyParaguayUITests-acknowledgements.plist */,
-				7F4B33B95DCB06E5618B8EA3248B9A59 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m */,
-				C252E10ED848AE03FF564BEBDA7A8F84 /* Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist */,
-				9769563C22C512F12276BA02A6ADD415 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h */,
-				BAFE380D109C53B363FC3BF9CB226C03 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */,
-				B43AE993F0C03AD842CD9EC561AD0200 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */,
-			);
-			name = "Pods-FantasyParaguay-FantasyParaguayUITests";
-			path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests";
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -193,19 +376,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		323035C4831E8F5E0436E92E96BE45B6 /* Headers */ = {
+		52E6F7B26483BE3BC9393C6C05D32424 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				344E048C6264190E42A853FFCFD49D33 /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h in Headers */,
+				005B319B494ED2DAA239B9939A504DFC /* Alamofire-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F8426435327B918742F40A37D9E83B8E /* Headers */ = {
+		BE3FC232C1CFCF5403CC44B83DAB25CF /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7867D1E6204D247E6BBB2BF488BA3271 /* Pods-FantasyParaguay-umbrella.h in Headers */,
+				4AAF5B01AA331923AEC8768D5F53343B /* Pods-FantasyParaguay-FantasyParaguayUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0E2D8844D5438607F2C07FFE9D2EAC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D0B52D861722925EBB30096DF2429BE /* Pods-FantasyParaguay-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -214,16 +405,17 @@
 /* Begin PBXNativeTarget section */
 		782047289F934EF4D0A0AC59134B1A72 /* Pods-FantasyParaguay-FantasyParaguayUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 09FD9790F2995AAEA573DB60AB953153 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay-FantasyParaguayUITests" */;
+			buildConfigurationList = 91DC41EAEAC893373C7275D41E2C67C0 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay-FantasyParaguayUITests" */;
 			buildPhases = (
-				323035C4831E8F5E0436E92E96BE45B6 /* Headers */,
-				CD56E34A80744550B8F9B833B1F28C7B /* Sources */,
-				FE11416884F10B3DBBF067812D157B0E /* Frameworks */,
-				2D1C7956EF74876359164D8399F14EDA /* Resources */,
+				BE3FC232C1CFCF5403CC44B83DAB25CF /* Headers */,
+				031F5FB34D6498B24F54A44A2B3B6B5A /* Sources */,
+				F3CF8FF5B85C34A47E3A5D89514C07D9 /* Frameworks */,
+				9BCC4B826CCB689416239F9F169AFC23 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				385716FDDC00AB4B30A1603CC778A270 /* PBXTargetDependency */,
 			);
 			name = "Pods-FantasyParaguay-FantasyParaguayUITests";
 			productName = Pods_FantasyParaguay_FantasyParaguayUITests;
@@ -242,7 +434,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				A2C1C97B163988490AFE2C13DFB3B717 /* PBXTargetDependency */,
+				00F527B402906D9FA67BF2807EC42205 /* PBXTargetDependency */,
 			);
 			name = "Pods-FantasyParaguayTests";
 			productName = Pods_FantasyParaguayTests;
@@ -251,20 +443,39 @@
 		};
 		E4FAD62E4965692456362C762782B674 /* Pods-FantasyParaguay */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 50C9535160205972AEBE7CFE35F5A3FE /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay" */;
+			buildConfigurationList = 8FED06D74833BDD1A8E21BC22941DC14 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay" */;
 			buildPhases = (
-				F8426435327B918742F40A37D9E83B8E /* Headers */,
-				61EDAFF65E6E425A466992547B0C2A04 /* Sources */,
-				CB54EB344A266B10E1946E78B6C0E58E /* Frameworks */,
-				830A5BCC042475DA46F1DA318551A97F /* Resources */,
+				CB0E2D8844D5438607F2C07FFE9D2EAC /* Headers */,
+				76840D550E93763F5D24836E981300C9 /* Sources */,
+				439326599C667490C8B5A29521CC4123 /* Frameworks */,
+				99087F4511A9B6E2349E33B0E3E2773A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				457CB52D6D64BF97853A25FC7A03A026 /* PBXTargetDependency */,
+			);
+			name = "Pods-FantasyParaguay";
+			productName = Pods_FantasyParaguay;
+			productReference = AAA0BC8728C6853FF7D5CBC4F2BFF452 /* Pods-FantasyParaguay */;
+			productType = "com.apple.product-type.framework";
+		};
+		EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A212264186B8822192F9C369D7DE4BB /* Build configuration list for PBXNativeTarget "Alamofire" */;
+			buildPhases = (
+				52E6F7B26483BE3BC9393C6C05D32424 /* Headers */,
+				F5D2A45FBA06D86A537CB441D5BF4FF4 /* Sources */,
+				15DC142A7EE833251AA37FC8E2B8E01F /* Frameworks */,
+				E9D4145FA41F60FFAB33A07796D9ED97 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = "Pods-FantasyParaguay";
-			productName = Pods_FantasyParaguay;
-			productReference = AAA0BC8728C6853FF7D5CBC4F2BFF452 /* Pods-FantasyParaguay */;
+			name = Alamofire;
+			productName = Alamofire;
+			productReference = 5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -285,10 +496,11 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			productRefGroup = 9BB8323FA1DC57CA96AA1A01A958E424 /* Products */;
+			productRefGroup = EB4D2D7D30A97995FB3FA7401F6E20F0 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */,
 				E4FAD62E4965692456362C762782B674 /* Pods-FantasyParaguay */,
 				782047289F934EF4D0A0AC59134B1A72 /* Pods-FantasyParaguay-FantasyParaguayUITests */,
 				B20150906386D1D972225A5DFFC4A3CB /* Pods-FantasyParaguayTests */,
@@ -297,14 +509,21 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2D1C7956EF74876359164D8399F14EDA /* Resources */ = {
+		99087F4511A9B6E2349E33B0E3E2773A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		830A5BCC042475DA46F1DA318551A97F /* Resources */ = {
+		9BCC4B826CCB689416239F9F169AFC23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9D4145FA41F60FFAB33A07796D9ED97 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -321,6 +540,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		031F5FB34D6498B24F54A44A2B3B6B5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				746C9EE0C7EEB2E5568796392D1544D5 /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		20D9868FF590DD60A099AD4BE73DB4AB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -329,75 +556,85 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		61EDAFF65E6E425A466992547B0C2A04 /* Sources */ = {
+		76840D550E93763F5D24836E981300C9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3692F61E1BAB6C57717FFA146F1F468D /* Pods-FantasyParaguay-dummy.m in Sources */,
+				894884BF726A946850346DE00B5E1AE7 /* Pods-FantasyParaguay-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CD56E34A80744550B8F9B833B1F28C7B /* Sources */ = {
+		F5D2A45FBA06D86A537CB441D5BF4FF4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				87D961D94583EC624551931D6C310EBB /* Pods-FantasyParaguay-FantasyParaguayUITests-dummy.m in Sources */,
+				D0EA90FBF83350C49E6EF6C8A98D6F00 /* AFError.swift in Sources */,
+				F17A4CA4664CABB331D39FE902E06843 /* Alamofire.swift in Sources */,
+				55AABB1FB38F61A3369ACC555FF3046D /* Alamofire-dummy.m in Sources */,
+				1EE44196E7BCE57AD96A2C751651EF40 /* AlamofireExtended.swift in Sources */,
+				7483E5327027263F7E4B94A2997191C4 /* AuthenticationInterceptor.swift in Sources */,
+				2CBE3651CA006E19F5D64A2DE9B9A028 /* CachedResponseHandler.swift in Sources */,
+				46A64A43AFA057B6B63C8F0C12F509B4 /* Combine.swift in Sources */,
+				9C9030DEDB0DF955B16FE08C50892D57 /* Concurrency.swift in Sources */,
+				EEC150B66BCCD6C80FDA7E4D1975166B /* DispatchQueue+Alamofire.swift in Sources */,
+				CEBFFEED65D877702B2F36102528CF6D /* EventMonitor.swift in Sources */,
+				7E02F5B62BE00E97847DF549FFED2490 /* HTTPHeaders.swift in Sources */,
+				D6B4751CED01D53E4A1B6A571AAA2F83 /* HTTPMethod.swift in Sources */,
+				7FE695DA8EE7FF1286556E06B692009B /* MultipartFormData.swift in Sources */,
+				E9B4C89E7EB3B27D46AFCA452C3D426F /* MultipartUpload.swift in Sources */,
+				A29100AA1876DDEFF6F54694A51FDB0E /* NetworkReachabilityManager.swift in Sources */,
+				2CCD13099063CD560E3067BD132914FA /* Notifications.swift in Sources */,
+				E54654D504A42C24F284A68F87F7671D /* OperationQueue+Alamofire.swift in Sources */,
+				99D058E53EFEE3AC4857CDE3DBA5C004 /* ParameterEncoder.swift in Sources */,
+				68FB2DCB4C77DBCAF9A6037E470F2BDE /* ParameterEncoding.swift in Sources */,
+				A53BDE589BDD6483F3EEDCE5EA1DCCD3 /* Protected.swift in Sources */,
+				045DE6EBF9B2F63F60F5BE60C1198E06 /* RedirectHandler.swift in Sources */,
+				B3658C29BBDE1033F6269A92E612CB30 /* Request.swift in Sources */,
+				DD902FE8D6824681C929D028655AE121 /* RequestInterceptor.swift in Sources */,
+				DA34899BEF0668D76CBCE8C4CE47B97B /* RequestTaskMap.swift in Sources */,
+				75966A9262648D4647D764E3E76BC6AC /* Response.swift in Sources */,
+				824D816B1EE404F2DD400EE678695CBE /* ResponseSerialization.swift in Sources */,
+				04A896288CE3A59B530250337A5F8362 /* Result+Alamofire.swift in Sources */,
+				33A7D0F2D03004CE256A75E03DF33C70 /* RetryPolicy.swift in Sources */,
+				B704B198B9B520D449260877E300D821 /* ServerTrustEvaluation.swift in Sources */,
+				81B8D2B7CEB25C2448B0BC9B33591A65 /* Session.swift in Sources */,
+				1976BB7D7E26A12E29283E71154B63B3 /* SessionDelegate.swift in Sources */,
+				7F1BB526AAE3ECDCE90127D9D0E10261 /* StringEncoding+Alamofire.swift in Sources */,
+				8D75FC8D7476C9674234F39F1A820D8C /* URLConvertible+URLRequestConvertible.swift in Sources */,
+				7930C94414B4C661867AC4FBE82E996C /* URLEncodedFormEncoder.swift in Sources */,
+				BC0ECA8F22DEDE8886E189CD0EAA1197 /* URLRequest+Alamofire.swift in Sources */,
+				808C960C82D708FC1A42C581D6CB4940 /* URLSessionConfiguration+Alamofire.swift in Sources */,
+				3C4059621E23842C19D4EB5D35B41989 /* Validation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		A2C1C97B163988490AFE2C13DFB3B717 /* PBXTargetDependency */ = {
+		00F527B402906D9FA67BF2807EC42205 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Pods-FantasyParaguay";
 			target = E4FAD62E4965692456362C762782B674 /* Pods-FantasyParaguay */;
-			targetProxy = 00EBB23BB06B8F66AA9A36BE11B2BA5B /* PBXContainerItemProxy */;
+			targetProxy = 5202737F10086B55BF7D138980F37219 /* PBXContainerItemProxy */;
+		};
+		385716FDDC00AB4B30A1603CC778A270 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */;
+			targetProxy = 461F9964F644CD7A68F998E77F730E5A /* PBXContainerItemProxy */;
+		};
+		457CB52D6D64BF97853A25FC7A03A026 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */;
+			targetProxy = 4B3247369BA6175188F2F17CBC361B0D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		1E6D16576D892AF9BFD7EB2C7147BC5D /* Release */ = {
+		034498D921A7B04F9BEC2F786D49D509 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B43AE993F0C03AD842CD9EC561AD0200 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		535060EB0D6536C4534D903708D8DD8F /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1593C27B77AA0DFB71FDFFC4C4CC5DB2 /* Pods-FantasyParaguay.release.xcconfig */;
+			baseConfigurationReference = 69F47EAF98BF14B400C04374A17087A8 /* Pods-FantasyParaguay.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -419,6 +656,81 @@
 				);
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		0E9A472AC55D64D8F12CB2FF161BC20C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6B2C2606146FA3DAF5A6B753E62E4772 /* Pods-FantasyParaguay.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7055976E7756D6E6124F7C3DEA76E653 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 36402DB1A3FBBED8D8C32871CB1E26A5 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.modulemap";
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PODS_ROOT = "$(SRCROOT)";
@@ -561,9 +873,44 @@
 			};
 			name = Debug;
 		};
-		CA66701CD4ED11C4B33D0B5E047B6748 /* Debug */ = {
+		880219FBBFBA4B703A46B5F770D59ADF /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = CD11F05570C070ACC35606EC67EF359F /* Pods-FantasyParaguay.debug.xcconfig */;
+			baseConfigurationReference = A4953B7FBF888C855983463F65AC3E14 /* Alamofire.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Alamofire-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8BDBDB60044B0B7E5404A2FF3DD64E1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 868EA0B7A88DC6FC6B9AE0166EA1657F /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -575,7 +922,7 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay-Info.plist";
+				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -584,7 +931,7 @@
 					"@loader_path/Frameworks",
 				);
 				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.modulemap";
+				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.modulemap";
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PODS_ROOT = "$(SRCROOT)";
@@ -600,7 +947,7 @@
 		};
 		D585B55524F8A97BDC5F3ACF653BC21C /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = DDEF7BB661E2A4E213BF0794C777518C /* Pods-FantasyParaguayTests.release.xcconfig */;
+			baseConfigurationReference = F21BD12E141D4F299D7705ACA25C43CF /* Pods-FantasyParaguayTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -636,46 +983,9 @@
 			};
 			name = Release;
 		};
-		E519B6A3696E11E770822E0920444085 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = BAFE380D109C53B363FC3BF9CB226C03 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 		E678AC63C105461D3EA66F93B6194D39 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1508E703B4064685752C81F9431BEAA9 /* Pods-FantasyParaguayTests.debug.xcconfig */;
+			baseConfigurationReference = 247CE8C785C5304B2F87901139AC893A /* Pods-FantasyParaguayTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -710,18 +1020,45 @@
 			};
 			name = Debug;
 		};
+		F95E4C330E939A7027D8A4E361545DBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAB3F4DEC660EA4E0D1518B65C6A9A91 /* Alamofire.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Alamofire/Alamofire-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Alamofire/Alamofire.modulemap";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		09FD9790F2995AAEA573DB60AB953153 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay-FantasyParaguayUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				E519B6A3696E11E770822E0920444085 /* Debug */,
-				1E6D16576D892AF9BFD7EB2C7147BC5D /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -731,11 +1068,29 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		50C9535160205972AEBE7CFE35F5A3FE /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay" */ = {
+		8A212264186B8822192F9C369D7DE4BB /* Build configuration list for PBXNativeTarget "Alamofire" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				CA66701CD4ED11C4B33D0B5E047B6748 /* Debug */,
-				535060EB0D6536C4534D903708D8DD8F /* Release */,
+				880219FBBFBA4B703A46B5F770D59ADF /* Debug */,
+				F95E4C330E939A7027D8A4E361545DBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FED06D74833BDD1A8E21BC22941DC14 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				034498D921A7B04F9BEC2F786D49D509 /* Debug */,
+				0E9A472AC55D64D8F12CB2FF161BC20C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91DC41EAEAC893373C7275D41E2C67C0 /* Build configuration list for PBXNativeTarget "Pods-FantasyParaguay-FantasyParaguayUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8BDBDB60044B0B7E5404A2FF3DD64E1A /* Debug */,
+				7055976E7756D6E6124F7C3DEA76E653 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
