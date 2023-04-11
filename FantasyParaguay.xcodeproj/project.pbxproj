@@ -30,6 +30,8 @@
 		C918B0BBE6C030D65EA5E779 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */; };
 		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
 		F6FFB53D29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */; };
+		F6FFB54029E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */; };
+		F6FFB54129E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib in Resources */ = {isa = PBXBuildFile; fileRef = F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,6 +85,8 @@
 		C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay_FantasyParaguayUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoJuego.swift; sourceTree = "<group>"; };
 		F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerBuscarJugadores.swift; sourceTree = "<group>"; };
+		F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCellBuscarJugadores.swift; sourceTree = "<group>"; };
+		F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TableViewCellBuscarJugadores.xib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -164,6 +168,8 @@
 				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
 				54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */,
 				F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */,
+				F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */,
+				F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -317,6 +323,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F6FFB54129E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib in Resources */,
 				0B813EA029D5E72600C51385 /* LaunchScreen.storyboard in Resources */,
 				0B813E9D29D5E72600C51385 /* Assets.xcassets in Resources */,
 				0B813E9B29D5E72500C51385 /* Main.storyboard in Resources */,
@@ -455,6 +462,7 @@
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
+				F6FFB54029E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
 				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,
 				0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */,

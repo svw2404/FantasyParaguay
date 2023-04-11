@@ -17,7 +17,7 @@ class ViewControllerBuscarJugadores: UIViewController {
     @IBOutlet weak var lblPrecio: UILabel!
     @IBOutlet weak var vwDropDownClubes: UIView!
     @IBOutlet weak var lblClubes: UILabel!
-    
+    @IBOutlet weak var jugadoresTableView: UITableView!
     
     let dropDownPosicion = DropDown()
     let posicionArray = ["Todos","POR","DEF","MED","DEL"]
