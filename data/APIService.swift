@@ -52,9 +52,8 @@ struct ApiServiceImplementation {
     }
     
     
-    /*func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
-        let url = baseUrl + "reset-password/"
-        session.request(url, method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
+    func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
+        session.request(url+"login", method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
             .validate()
             .responseDecodable(of: EmailResponse.self) { response in
                 switch response.result {
@@ -92,7 +91,7 @@ struct ApiServiceImplementation {
                     completion(.failure(error))
                 }
             }
-    }*/
+    }
     
     /*func eliminarSolicitud(id: Int, authorization: String, completion: @escaping (Result<SolicitudesResponse, Error>) -> Void) {
         let url = baseUrl + "solicitudes/\(id)"
