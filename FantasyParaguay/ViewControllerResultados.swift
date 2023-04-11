@@ -16,7 +16,5 @@ class ViewControllerResultados: UIViewController {
             self.data = Result
             // Do any additional setup after loading the view.
         }
-        
-        
     }
 }
