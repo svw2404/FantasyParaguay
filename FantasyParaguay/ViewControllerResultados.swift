@@ -8,12 +8,15 @@
 import UIKit
 
 class ViewControllerResultados: UIViewController {
-
+    var data = [Jugadores]()
     override func viewDidLoad() {
         super.viewDidLoad()
-        print("hola")
-        // Do any additional setup after loading the view.
+        
+        ApiServiceImplementation().getJugadores(){ Result in
+            self.data = Result
+            // Do any additional setup after loading the view.
+        }
+        
+        
     }
-    
-
 }

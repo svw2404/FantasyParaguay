@@ -8,8 +8,9 @@
 import Foundation
 import Alamofire
 
+
 protocol ApiService {
-    
+/*
     *@POST("reset-password/")
     func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void)
 
@@ -18,30 +19,28 @@ protocol ApiService {
 
     @POST("login")
     func enviarDatosLogin(login: Login, completion: @escaping (Result<LoginResponse, Error>) -> Void)
-
+*/
     /*@DELETE("solicitudes/{id}")
     func eliminarSolicitud(id: Int, authorization: String, completion: @escaping (Result<SolicitudesResponse, Error>) -> Void)*/
 }
 
-class ApiServiceImplementation: ApiService {
+struct ApiServiceImplementation {
     private let baseUrl = "http://192.168.16.90:3000/fantasy/api/"
-    *private let headers: HTTPHeaders = [ "Content-Type": "application/json", "Accept": "application/json"]
-    
+    private let headers: HTTPHeaders = [ "Content-Type": "application/json", "Accept": "application/json"]
     private let session: Session = {
-        let configuration = URLSessionConfiguration.af.default
-        configuration.timeoutIntervalForRequest = 30
-        configuration.timeoutIntervalForResource = 30
-        return Session(configuration: configuration)
-    }()
+            let configuration = URLSessionConfiguration.af.default
+            configuration.timeoutIntervalForRequest = 60
+            configuration.timeoutIntervalForResource = 60
+            return Session(configuration: configuration)
+        }()
     
-    
-    func getJugadores(URL url:String, headers: HTTPHeaders?, completion: @escaping (ToDo) -> Void) {
-        AF.request(url+"jugadores", headers: headers).responseJSON { response in
+    func getJugadores(completion: @escaping ([Jugadores]) -> Void) {
+        AF.request(baseUrl+"jugadores",headers: headers).responseJSON { response in
             switch response.result {
             case .success(let data):
                 do {
                     let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
-                    let parsingData = try JSONDecoder().decode(ToDo.self, from: jsonData)
+                    let parsingData = try JSONDecoder().decode([Jugadores].self, from: jsonData)
                     completion(parsingData)
                 } catch {
                     print("Parsing error: \(error)")
