@@ -11,6 +11,8 @@
 		0B205E5829D6275100FBBA49 /* ResultadosModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5729D6275100FBBA49 /* ResultadosModel.swift */; };
 		0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5929D6276B00FBBA49 /* PerfilModel.swift */; };
 		0B205E5D29D6289900FBBA49 /* ViewControllerPerfil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */; };
+		0B770A6029E5B28E00049CBA /* TableViewCellResultados.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B770A5E29E5B28E00049CBA /* TableViewCellResultados.swift */; };
+		0B770A6129E5B28E00049CBA /* TableViewCellResultados.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0B770A5F29E5B28E00049CBA /* TableViewCellResultados.xib */; };
 		0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9329D5E72500C51385 /* AppDelegate.swift */; };
 		0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9529D5E72500C51385 /* SceneDelegate.swift */; };
 		0B813E9829D5E72500C51385 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B813E9729D5E72500C51385 /* ViewController.swift */; };
@@ -53,6 +55,8 @@
 		0B205E5729D6275100FBBA49 /* ResultadosModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultadosModel.swift; sourceTree = "<group>"; };
 		0B205E5929D6276B00FBBA49 /* PerfilModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerfilModel.swift; sourceTree = "<group>"; };
 		0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPerfil.swift; sourceTree = "<group>"; };
+		0B770A5E29E5B28E00049CBA /* TableViewCellResultados.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCellResultados.swift; sourceTree = "<group>"; };
+		0B770A5F29E5B28E00049CBA /* TableViewCellResultados.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TableViewCellResultados.xib; sourceTree = "<group>"; };
 		0B813E9029D5E72500C51385 /* FantasyParaguay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FantasyParaguay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0B813E9329D5E72500C51385 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		0B813E9529D5E72500C51385 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -161,6 +165,8 @@
 				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
 				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
 				54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */,
+				0B770A5E29E5B28E00049CBA /* TableViewCellResultados.swift */,
+				0B770A5F29E5B28E00049CBA /* TableViewCellResultados.xib */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -202,7 +208,6 @@
 				6E97B133CC47BBA39568FB1B /* Pods-FantasyParaguayTests.debug.xcconfig */,
 				4F19B836ED2B8A8536140A9F /* Pods-FantasyParaguayTests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -316,6 +321,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0B813EA029D5E72600C51385 /* LaunchScreen.storyboard in Resources */,
+				0B770A6129E5B28E00049CBA /* TableViewCellResultados.xib in Resources */,
 				0B813E9D29D5E72600C51385 /* Assets.xcassets in Resources */,
 				0B813E9B29D5E72500C51385 /* Main.storyboard in Resources */,
 			);
@@ -452,6 +458,7 @@
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
+				0B770A6029E5B28E00049CBA /* TableViewCellResultados.swift in Sources */,
 				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
 				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,

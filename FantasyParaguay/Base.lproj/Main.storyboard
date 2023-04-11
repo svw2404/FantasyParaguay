@@ -50,21 +50,61 @@
             </objects>
             <point key="canvasLocation" x="-4051" y="587"/>
         </scene>
-        <!--View Controller Resultados-->
+        <!--Resulta2-->
         <scene sceneID="Ras-Rq-mmq">
             <objects>
                 <viewController id="Ux5-rU-quW" customClass="ViewControllerResultados" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="O3U-pe-Jey">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="cls-gT-cBn">
+                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="TableViewCell" rowHeight="322" id="8Qu-K0-f1z" customClass="TableViewCellResultados" customModule="FantasyParaguay" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="375" height="322"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="8Qu-K0-f1z" id="w5u-Q0-I8r">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="322"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="LLC-Xg-Z9v"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LLC-Xg-Z9v" firstAttribute="bottom" secondItem="cls-gT-cBn" secondAttribute="bottom" id="G8F-rj-Qb3"/>
+                            <constraint firstItem="cls-gT-cBn" firstAttribute="top" secondItem="LLC-Xg-Z9v" secondAttribute="top" id="YfK-Qu-gcs"/>
+                            <constraint firstItem="cls-gT-cBn" firstAttribute="leading" secondItem="LLC-Xg-Z9v" secondAttribute="leading" id="ajS-9V-1D7"/>
+                            <constraint firstItem="LLC-Xg-Z9v" firstAttribute="trailing" secondItem="cls-gT-cBn" secondAttribute="trailing" id="cWQ-vJ-ztT"/>
+                        </constraints>
                     </view>
-                    <navigationItem key="navigationItem" id="lPD-is-jC3"/>
+                    <navigationItem key="navigationItem" title="Resulta2" id="lPD-is-jC3"/>
+                    <connections>
+                        <outlet property="tableVieww" destination="cls-gT-cBn" id="7sJ-EJ-8fE"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="E4K-Np-cdy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4051" y="1389"/>
+            <point key="canvasLocation" x="-4052" y="1388.4557721139431"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="oAw-Pl-yRx">
+            <objects>
+                <viewController id="lxe-xW-k62" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="rHM-JT-8Ju">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="YY5-CD-GkK"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="sbY-Zu-vT3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3952" y="2115"/>
         </scene>
         <!--Plantilla-->
         <scene sceneID="i45-jr-QF9">
@@ -371,10 +411,10 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="FantasyParaguay" translatesAutoresizingMaskIntoConstraints="NO" id="t3b-Al-3q8">
-                                <rect key="frame" x="49" y="27" width="276" height="284"/>
+                                <rect key="frame" x="49" y="71" width="276" height="191"/>
                             </imageView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="hgs-qb-pM0">
-                                <rect key="frame" x="87" y="393" width="200" height="130"/>
+                                <rect key="frame" x="87" y="344" width="200" height="130"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5ja-ho-KWm">
                                         <rect key="frame" x="0.0" y="0.0" width="200" height="55"/>
@@ -410,7 +450,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="La casa de tu liga de Fantasía" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eiR-dq-6B0">
-                                <rect key="frame" x="69" y="319" width="236.5" height="20.5"/>
+                                <rect key="frame" x="69" y="270" width="236.5" height="20.5"/>
                                 <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
                                 <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
@@ -418,17 +458,18 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="JaZ-8b-Bsc">
                                 <rect key="frame" x="140" y="495" width="95" height="61"/>
                                 <subviews>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Registrarse con" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ajK-wl-2kr">
-                                        <rect key="frame" x="0.0" y="0.0" width="95" height="16"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Registrarse con" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ajK-wl-2kr">
+                                        <rect key="frame" x="0.0" y="0.0" width="95" height="21"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                         <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="R4s-5u-ac5">
-                                        <rect key="frame" x="30" y="26" width="35" height="35"/>
+                                        <rect key="frame" x="32.5" y="31" width="30" height="30"/>
                                         <constraints>
-                                            <constraint firstAttribute="width" constant="35" id="PHS-iS-ZFm"/>
-                                            <constraint firstAttribute="height" constant="35" id="rSa-ww-ccP"/>
+                                            <constraint firstAttribute="width" secondItem="R4s-5u-ac5" secondAttribute="height" multiplier="1:1" id="1Jc-bh-a8g"/>
+                                            <constraint firstAttribute="height" constant="30" id="Nlc-o4-2jH"/>
+                                            <constraint firstAttribute="width" constant="30" id="cdm-G8-3ky"/>
                                         </constraints>
                                         <fontDescription key="fontDescription" type="system" pointSize="1"/>
                                         <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
@@ -436,13 +477,9 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                     </button>
                                 </subviews>
                                 <constraints>
-                                    <constraint firstItem="R4s-5u-ac5" firstAttribute="leading" secondItem="JaZ-8b-Bsc" secondAttribute="leading" constant="30" id="66c-Ke-aD4"/>
                                     <constraint firstItem="ajK-wl-2kr" firstAttribute="top" secondItem="JaZ-8b-Bsc" secondAttribute="top" id="DaM-ym-TRR"/>
-                                    <constraint firstItem="R4s-5u-ac5" firstAttribute="top" secondItem="ajK-wl-2kr" secondAttribute="bottom" constant="10" id="ELr-HJ-poi"/>
-                                    <constraint firstAttribute="trailing" secondItem="R4s-5u-ac5" secondAttribute="trailing" constant="30" id="Uj2-ij-C0X"/>
                                     <constraint firstAttribute="trailing" secondItem="ajK-wl-2kr" secondAttribute="trailing" id="a79-oi-skQ"/>
                                     <constraint firstItem="ajK-wl-2kr" firstAttribute="leading" secondItem="JaZ-8b-Bsc" secondAttribute="leading" id="r6M-rI-cLa"/>
-                                    <constraint firstAttribute="bottom" secondItem="R4s-5u-ac5" secondAttribute="bottom" id="vsA-Jd-c4b"/>
                                 </constraints>
                             </stackView>
                         </subviews>
@@ -452,6 +489,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="hgs-qb-pM0" secondAttribute="trailing" constant="88" id="5Cc-ve-tzL"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="bottom" secondItem="hgs-qb-pM0" secondAttribute="bottom" constant="144" id="Bi9-Ej-wCf"/>
                             <constraint firstItem="t3b-Al-3q8" firstAttribute="top" secondItem="hlP-j6-R1p" secondAttribute="top" constant="27" id="CXL-cJ-QnV"/>
+                            <constraint firstItem="JaZ-8b-Bsc" firstAttribute="top" secondItem="hgs-qb-pM0" secondAttribute="bottom" constant="21" id="FwQ-jh-qaF"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="eiR-dq-6B0" secondAttribute="trailing" constant="69.5" id="Hdi-jg-eaQ"/>
                             <constraint firstItem="hgs-qb-pM0" firstAttribute="leading" secondItem="hlP-j6-R1p" secondAttribute="leading" constant="87" id="JhS-aV-xYP"/>
                             <constraint firstItem="hlP-j6-R1p" firstAttribute="trailing" secondItem="JaZ-8b-Bsc" secondAttribute="trailing" constant="140" id="QuF-Uv-wYf"/>
@@ -479,11 +517,11 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
             <objects>
                 <viewController storyboardIdentifier="ViewControllerLogin" useStoryboardIdentifierAsRestorationIdentifier="YES" id="tPT-uc-eQg" customClass="ViewControllerLogin" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="fiS-sh-aGh">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="eeR-4K-jLM">
-                                <rect key="frame" x="16" y="22" width="343" height="170.5"/>
+                                <rect key="frame" x="16" y="66" width="343" height="170.5"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="ICx-Hy-0uy">
                                         <rect key="frame" x="0.0" y="0.0" width="343" height="170.5"/>
@@ -566,7 +604,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="G1P-f3-Q72">
-                                <rect key="frame" x="75" y="297" width="225" height="34.5"/>
+                                <rect key="frame" x="75" y="341" width="225" height="34.5"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="¿Olvidaste tu contraseña?">
                                     <color key="baseForegroundColor" systemColor="tintColor"/>
@@ -576,7 +614,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jOd-Xn-1Qa">
-                                <rect key="frame" x="85" y="229" width="200" height="55"/>
+                                <rect key="frame" x="85" y="273" width="200" height="55"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="55" id="gxf-OH-pY9"/>
                                 </constraints>
@@ -627,20 +665,20 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
             <objects>
                 <viewController storyboardIdentifier="ViewControllerAreaPersonal" useStoryboardIdentifierAsRestorationIdentifier="YES" id="OeD-Os-75I" customClass="ViewControllerAreaPersonal" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="GbX-RI-XJ1">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="FantasyParaguay" translatesAutoresizingMaskIntoConstraints="NO" id="Qep-rg-hSW">
-                                <rect key="frame" x="72" y="20" width="230" height="181"/>
+                                <rect key="frame" x="72" y="64" width="230" height="108"/>
                             </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Área personal" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iQv-k8-VzE">
-                                <rect key="frame" x="90" y="209" width="195" height="30"/>
+                                <rect key="frame" x="90" y="180" width="195" height="30"/>
                                 <fontDescription key="fontDescription" type="boldSystem" pointSize="25"/>
                                 <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="QlL-OB-Hp4">
-                                <rect key="frame" x="46" y="278" width="282" height="141"/>
+                                <rect key="frame" x="46" y="249" width="282" height="141"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="JGw-0L-sAz">
                                         <rect key="frame" x="0.0" y="0.0" width="229.5" height="24"/>
@@ -713,7 +751,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="126-7v-pI7">
-                                <rect key="frame" x="87" y="470" width="200" height="99.5"/>
+                                <rect key="frame" x="87" y="441" width="200" height="99.5"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3cZ-Uz-mAE">
                                         <rect key="frame" x="0.0" y="0.0" width="200" height="55"/>
@@ -735,9 +773,6 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                         </buttonConfiguration>
                                     </button>
                                 </subviews>
-                                <constraints>
-                                    <constraint firstItem="3cZ-Uz-mAE" firstAttribute="top" secondItem="126-7v-pI7" secondAttribute="top" constant="22" id="gcb-Hj-XXa"/>
-                                </constraints>
                             </stackView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="4Cc-yC-5Tz"/>
@@ -769,11 +804,11 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
             <objects>
                 <viewController storyboardIdentifier="ViewControllerRecuperarContra" id="2HB-oB-o6o" customClass="ViewControllerRecuperarContra" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="9un-LA-RF8">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="sdd-tO-8TU">
-                                <rect key="frame" x="16" y="22" width="343" height="265.5"/>
+                                <rect key="frame" x="16" y="66" width="343" height="269"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="UEG-gm-H5I">
                                         <rect key="frame" x="0.0" y="0.0" width="343" height="86"/>
@@ -904,7 +939,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wSA-KW-Uxz">
-                                <rect key="frame" x="87" y="324" width="200" height="55"/>
+                                <rect key="frame" x="87" y="371.5" width="200" height="55"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="55" id="hnx-wC-sld"/>
                                 </constraints>
@@ -950,11 +985,11 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
             <objects>
                 <viewController storyboardIdentifier="ViewControllerRegistro" title="Registro" useStoryboardIdentifierAsRestorationIdentifier="YES" id="ew0-oA-hbQ" customClass="ViewControllerRegistro" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Mku-39-9pL">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="lWk-Bs-0xZ">
-                                <rect key="frame" x="16" y="20" width="343" height="551.5"/>
+                                <rect key="frame" x="16" y="64" width="343" height="552"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="yAD-mM-pfs">
                                         <rect key="frame" x="0.0" y="0.0" width="343" height="76.5"/>
@@ -1174,7 +1209,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DxG-SC-hfH">
-                                <rect key="frame" x="87" y="576" width="200" height="55"/>
+                                <rect key="frame" x="87" y="547" width="200" height="55"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="55" id="osS-qX-yKe"/>
                                 </constraints>
