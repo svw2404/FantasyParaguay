@@ -103,7 +103,7 @@ class ViewControllerRegistro: UIViewController {
     func NacDatePicker(){
         let datePicker = UIDatePicker()
         _ = #"^(0?[1-9]|[12][0-9]|3[01])/(0?[1-9]|1[0-2])/(19|20)\d{2}$"#
-        //datePicker.maximumDate = Optional(Date())
+//        datePicker.maximumDate = Optional(Date())
         
         datePicker.datePickerMode = .date
         datePicker.addTarget(self, action: #selector(dateChangeDate(datePicker:)), for: UIControl.Event.valueChanged)
