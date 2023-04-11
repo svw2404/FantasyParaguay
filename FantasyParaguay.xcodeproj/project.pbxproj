@@ -24,8 +24,15 @@
 		0BA8F3E929D74C1B00393D67 /* ViewControllerLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */; };
 		0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */; };
 		54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */; };
+		63C4141C4725E67358B944F9 /* Pods_FantasyParaguay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8ED0C64BA71CED5B15EEACDB /* Pods_FantasyParaguay.framework */; };
+		7B2C1202148461289AAF02FD /* Pods_FantasyParaguay_FantasyParaguayUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C68F08D45A06E232F932BF63 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
 		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
+		B7A954D329D71668008F494D /* TableViewCellResultados.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954D129D71667008F494D /* TableViewCellResultados.swift */; };
+		B7A954D429D71668008F494D /* TableViewCellResultados.xib in Resources */ = {isa = PBXBuildFile; fileRef = B7A954D229D71668008F494D /* TableViewCellResultados.xib */; };
+		B7A954D629D719A6008F494D /* MODEL.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954D529D719A6008F494D /* MODEL.swift */; };
+		B7AF2FAC29DC5B8A00580FE5 /* ViewControllerLigas.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7AF2FAB29DC5B8A00580FE5 /* ViewControllerLigas.swift */; };
+		CF1E5E06CD572B38C8636B6D /* Pods_FantasyParaguayTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F32C5086C1CD86B0799D1603 /* Pods_FantasyParaguayTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,8 +74,21 @@
 		0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerLogin.swift; sourceTree = "<group>"; };
 		0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRecuperarContra.swift; sourceTree = "<group>"; };
 		54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRegistro.swift; sourceTree = "<group>"; };
+		5063C1B99200DF777E57E038 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; sourceTree = "<group>"; };
+		6C902F01632CBB4A6B2581E9 /* Pods-FantasyParaguay.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay.debug.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.debug.xcconfig"; sourceTree = "<group>"; };
+		8ED0C64BA71CED5B15EEACDB /* Pods_FantasyParaguay.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1DFD59862C45442CC9A773C /* Pods-FantasyParaguayTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguayTests.debug.xcconfig"; path = "Target Support Files/Pods-FantasyParaguayTests/Pods-FantasyParaguayTests.debug.xcconfig"; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
 		F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoJuego.swift; sourceTree = "<group>"; };
+		B7A954D129D71667008F494D /* TableViewCellResultados.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCellResultados.swift; sourceTree = "<group>"; };
+		B7A954D229D71668008F494D /* TableViewCellResultados.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TableViewCellResultados.xib; sourceTree = "<group>"; };
+		B7A954D529D719A6008F494D /* MODEL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MODEL.swift; sourceTree = "<group>"; };
+		B7AF2FAB29DC5B8A00580FE5 /* ViewControllerLigas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerLigas.swift; sourceTree = "<group>"; };
+		C68F08D45A06E232F932BF63 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay_FantasyParaguayUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE3BFEB3C2DAABAF553F54C6 /* Pods-FantasyParaguay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.release.xcconfig"; sourceTree = "<group>"; };
+		E565CE1FBF6B7A6728579CA0 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		E69D51AF1B678A715E7E37AA /* Pods-FantasyParaguayTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguayTests.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguayTests/Pods-FantasyParaguayTests.release.xcconfig"; sourceTree = "<group>"; };
+		F32C5086C1CD86B0799D1603 /* Pods_FantasyParaguayTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguayTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,6 +96,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				63C4141C4725E67358B944F9 /* Pods_FantasyParaguay.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +104,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CF1E5E06CD572B38C8636B6D /* Pods_FantasyParaguayTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,6 +112,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7B2C1202148461289AAF02FD /* Pods_FantasyParaguay_FantasyParaguayUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +135,8 @@
 				0B813EA929D5E72600C51385 /* FantasyParaguayTests */,
 				0B813EB329D5E72600C51385 /* FantasyParaguayUITests */,
 				0B813E9129D5E72500C51385 /* Products */,
+				4C22F3B0964C412B26BA644C /* Pods */,
+				2DB858A4EAC067BE1EF83230 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -133,10 +158,14 @@
 				0B813E9529D5E72500C51385 /* SceneDelegate.swift */,
 				0B813E9729D5E72500C51385 /* ViewController.swift */,
 				0B813E9929D5E72500C51385 /* Main.storyboard */,
+				B7A954D529D719A6008F494D /* MODEL.swift */,
 				0B205E5529D626C200FBBA49 /* ViewControllerResultados.swift */,
+				B7A954D129D71667008F494D /* TableViewCellResultados.swift */,
+				B7A954D229D71668008F494D /* TableViewCellResultados.xib */,
 				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
 				F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
+				B7AF2FAB29DC5B8A00580FE5 /* ViewControllerLigas.swift */,
 				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
 				0B813EA129D5E72600C51385 /* Info.plist */,
@@ -165,6 +194,29 @@
 			path = FantasyParaguayUITests;
 			sourceTree = "<group>";
 		};
+		2DB858A4EAC067BE1EF83230 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8ED0C64BA71CED5B15EEACDB /* Pods_FantasyParaguay.framework */,
+				C68F08D45A06E232F932BF63 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */,
+				F32C5086C1CD86B0799D1603 /* Pods_FantasyParaguayTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4C22F3B0964C412B26BA644C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6C902F01632CBB4A6B2581E9 /* Pods-FantasyParaguay.debug.xcconfig */,
+				DE3BFEB3C2DAABAF553F54C6 /* Pods-FantasyParaguay.release.xcconfig */,
+				E565CE1FBF6B7A6728579CA0 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */,
+				5063C1B99200DF777E57E038 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */,
+				B1DFD59862C45442CC9A773C /* Pods-FantasyParaguayTests.debug.xcconfig */,
+				E69D51AF1B678A715E7E37AA /* Pods-FantasyParaguayTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -172,9 +224,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 0B813EBA29D5E72600C51385 /* Build configuration list for PBXNativeTarget "FantasyParaguay" */;
 			buildPhases = (
+				D4B847CAD1A98ED538B9CE36 /* [CP] Check Pods Manifest.lock */,
 				0B813E8C29D5E72500C51385 /* Sources */,
 				0B813E8D29D5E72500C51385 /* Frameworks */,
 				0B813E8E29D5E72500C51385 /* Resources */,
+				3F4A03A74F0DBA23F406AED8 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -189,6 +243,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 0B813EBD29D5E72600C51385 /* Build configuration list for PBXNativeTarget "FantasyParaguayTests" */;
 			buildPhases = (
+				D869F133B9D60539A9335310 /* [CP] Check Pods Manifest.lock */,
 				0B813EA229D5E72600C51385 /* Sources */,
 				0B813EA329D5E72600C51385 /* Frameworks */,
 				0B813EA429D5E72600C51385 /* Resources */,
@@ -207,9 +262,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 0B813EC029D5E72600C51385 /* Build configuration list for PBXNativeTarget "FantasyParaguayUITests" */;
 			buildPhases = (
+				FE8D22CCD69E176B041D9530 /* [CP] Check Pods Manifest.lock */,
 				0B813EAC29D5E72600C51385 /* Sources */,
 				0B813EAD29D5E72600C51385 /* Frameworks */,
 				0B813EAE29D5E72600C51385 /* Resources */,
+				374AA83564D4DA535550D4FC /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -270,6 +327,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0B813EA029D5E72600C51385 /* LaunchScreen.storyboard in Resources */,
+				B7A954D429D71668008F494D /* TableViewCellResultados.xib in Resources */,
 				0B813E9D29D5E72600C51385 /* Assets.xcassets in Resources */,
 				0B813E9B29D5E72500C51385 /* Main.storyboard in Resources */,
 			);
@@ -291,6 +349,109 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		374AA83564D4DA535550D4FC /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3F4A03A74F0DBA23F406AED8 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D4B847CAD1A98ED538B9CE36 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FantasyParaguay-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D869F133B9D60539A9335310 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FantasyParaguayTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FE8D22CCD69E176B041D9530 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FantasyParaguay-FantasyParaguayUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		0B813E8C29D5E72500C51385 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -300,10 +461,13 @@
 				B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */,
 				54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */,
 				F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */,
+				B7A954D629D719A6008F494D /* MODEL.swift in Sources */,
+				B7AF2FAC29DC5B8A00580FE5 /* ViewControllerLigas.swift in Sources */,
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
+				B7A954D329D71668008F494D /* TableViewCellResultados.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
 				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,
 				0B813E9629D5E72500C51385 /* SceneDelegate.swift in Sources */,
@@ -480,6 +644,7 @@
 		};
 		0B813EBB29D5E72600C51385 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C902F01632CBB4A6B2581E9 /* Pods-FantasyParaguay.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -507,6 +672,7 @@
 		};
 		0B813EBC29D5E72600C51385 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE3BFEB3C2DAABAF553F54C6 /* Pods-FantasyParaguay.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -534,6 +700,7 @@
 		};
 		0B813EBE29D5E72600C51385 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B1DFD59862C45442CC9A773C /* Pods-FantasyParaguayTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -553,6 +720,7 @@
 		};
 		0B813EBF29D5E72600C51385 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E69D51AF1B678A715E7E37AA /* Pods-FantasyParaguayTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -572,6 +740,7 @@
 		};
 		0B813EC129D5E72600C51385 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E565CE1FBF6B7A6728579CA0 /* Pods-FantasyParaguay-FantasyParaguayUITests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -589,6 +758,7 @@
 		};
 		0B813EC229D5E72600C51385 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5063C1B99200DF777E57E038 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;

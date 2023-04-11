@@ -8,7 +8,7 @@
 import UIKit
 
 class ViewControllerPlantilla: UIViewController {
-
+    
     @IBOutlet weak var fondo: UIImageView!
     @IBOutlet weak var moreInfo: UIButton!
     
