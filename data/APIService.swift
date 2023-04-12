@@ -74,7 +74,7 @@ struct ApiServiceImplementation {
                     completion(.success(decodedResponse))
                 } else {
                     let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print("ERROR: "+String(error as! Substring))
+                    print(error)
                     completion(.failure(error))
                 }
             }.resume()
@@ -103,7 +103,7 @@ struct ApiServiceImplementation {
                     completion(.success(decodedResponse))
                 } else {
                     let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print("ERROR: "+String(error as! Substring))
+                    print(error)
                     completion(.failure(error))
                 }
             }.resume()
@@ -132,7 +132,7 @@ struct ApiServiceImplementation {
                     completion(.success(decodedResponse))
                 } else {
                     let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print("ERROR: "+String(error as! Substring))
+                    print(error)
                     completion(.failure(error))
                 }
             }.resume()
@@ -163,7 +163,7 @@ struct ApiServiceImplementation {
                     completion(.success(decodedResponse))
                 } else {
                     let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print("ERROR: "+String(error as! Substring))
+                    print(error)
                     completion(.failure(error))
                 }
             }.resume()
