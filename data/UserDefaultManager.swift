@@ -27,63 +27,63 @@ class UserDefaultManager{
     }*/
     
 
-        private let PREFS_NAME = "donacion-sangre.sharedpreferences"
+        static let PREFS_NAME = "donacion-sangre.sharedpreferences"
         
-        private let pref: UserDefaults = UserDefaults.standard
+        static let pref: UserDefaults = UserDefaults.standard
         
 
-        private func set(_ key: String, value: Int) {
+        static func set(_ key: String, value: Int) {
             pref.set(value, forKey: key)
             pref.synchronize()
         }
 
-        private func set(_ key: String, value: String) {
+        static func set(_ key: String, value: String) {
             pref.set(value, forKey: key)
             pref.synchronize()
         }
 
-        private func set(_ key: String, value: Bool) {
+        static func set(_ key: String, value: Bool) {
             pref.set(value, forKey: key)
             pref.synchronize()
         }
 
 
-        private func getInt(_ key: String) -> Int {
+        static func getInt(_ key: String) -> Int {
             return pref.object(forKey: key) as? Int ?? 0
         }
 
-        private func getString(_ key: String) -> String {
+        static func getString(_ key: String) -> String {
             return pref.string(forKey: key) ?? ""
         }
 
-        private func getBoolean(_ key: String) -> Bool {
+        static func getBoolean(_ key: String) -> Bool {
             return pref.bool(forKey: key)
         }
 
-        func setToken(_ msg: String?) {
+        static func setToken(_ msg: String?) {
             if let token = msg {
                 set("TOKEN", value: token)
             }
         }
 
-        func getToken() -> String? {
+        static func getToken() -> String? {
             if let token = pref.string(forKey: "TOKEN") {
                 return token
             }
             return nil
         }
 
-        func setID(_ msg: String?) {
+        static func setID(_ msg: String?) {
             if let id = msg {
                 set("ID", value: id)
             }
         }
 
-        func getID() -> String {
+        static func getID() -> String {
             return getString("ID")
         }
 
-        func clearData() {
+        staticfunc clearData() {
             pref.removePersistentDomain(forName: PREFS_NAME)
             pref.synchronize()
         }
