@@ -7,13 +7,15 @@
 
 import UIKit
 import Foundation
+import Lottie	
 
 class ViewControllerRegistro: UIViewController {
+    private var animationView: LottieAnimationView!
     
     @IBOutlet weak var nombreTextField: UITextField!
     
-    @IBOutlet weak var apellidosTextField: UITextField!
-    
+//    @IBOutlet weak var apellidosTextField: UITextField!
+//
     @IBOutlet weak var emailTextField: UITextField!
     
     @IBOutlet weak var contraTextField: UITextField!
@@ -22,7 +24,7 @@ class ViewControllerRegistro: UIViewController {
     
     @IBOutlet weak var contraError: UILabel!
     
-    @IBOutlet weak var apellidoError: UILabel!
+//    @IBOutlet weak var apellidoError: UILabel!
     
     @IBOutlet weak var nombreError: UILabel!
     
@@ -41,6 +43,7 @@ class ViewControllerRegistro: UIViewController {
     var pickerView = UIPickerView()
     override func viewDidLoad() {
         super.viewDidLoad()
+        setupAnimationView()
         resetForm()
         checkForValid()
 //        registrarseBoton.isEnabled = true
@@ -53,13 +56,23 @@ class ViewControllerRegistro: UIViewController {
         NacDatePicker()
         
     }
+    func setupAnimationView(){
+        animationView = .init(name: "76649-checked")
+        animationView.frame = view.frame
+        animationView.contentMode = .scaleAspectFit
+        animationView.loopMode = .loop
+        animationView.animationSpeed = 1.0
+        view.addSubview(animationView)
+        animationView.play()
+        
+    }
     func resetForm(){
         registrarseBoton.isEnabled = true
         mailError.isHidden = false
         contraError.isHidden = false
         numeroError.isHidden = false
         fechaError.isHidden = false
-        apellidoError.isHidden = false
+//        apellidoError.isHidden = false
         nombreError.isHidden = false
         generoError.isHidden = false
         
@@ -68,7 +81,7 @@ class ViewControllerRegistro: UIViewController {
         numeroError.text = ""
         contraError.text = ""
         fechaError.text = ""
-        apellidoError.text = ""
+//        apellidoError.text = ""
         nombreError.text = ""
         generoError.text = ""
         
@@ -79,7 +92,7 @@ class ViewControllerRegistro: UIViewController {
         numeroTextField.text = ""
         numeroTextField.text = ""
         nombreTextField.text = ""
-        apellidosTextField.text = ""
+//        apellidosTextField.text = ""
         generoTextField.text = ""
         fechaTextField.text = ""
         
@@ -260,7 +273,8 @@ class ViewControllerRegistro: UIViewController {
         }
         
         func nombreInvalido(_ value: String) -> String? {
-            let nombre = #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
+            let nombre = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
+//            #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
             let predicate = NSPredicate(format: "SELF MATCHES %@", nombre)
             if !predicate.evaluate(with: value){
                 return "El nombre que ingreso no es valido"
@@ -281,30 +295,30 @@ class ViewControllerRegistro: UIViewController {
             checkForValid()
         }
         
-        func apellidoInvalido(_ value: String) -> String? {
-            let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
-            let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
-            if !predicate.evaluate(with: value){
-                return "El apellido que ingreso no es valido"
-            }
-            return nil
-        }
+//        func apellidoInvalido(_ value: String) -> String? {
+//            let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
+//            let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
+//            if !predicate.evaluate(with: value){
+//                return "El apellido que ingreso no es valido"
+//            }
+//            return nil
+//        }
         
-        @IBAction func apellidoChanged(_ sender: UITextField) {
-            if let apellido = apellidosTextField.text{
-                if let mensajeError = apellidoInvalido(apellido){
-                    apellidoError.text = mensajeError
-                    apellidoError.isHidden = false
-                }
-                else{
-                    apellidoError.isHidden = true
-                }
-            }
-            checkForValid()
-        }
+//        @IBAction func apellidoChanged(_ sender: UITextField) {
+//            if let apellido = apellidosTextField.text{
+//                if let mensajeError = apellidoInvalido(apellido){
+//                    apellidoError.text = mensajeError
+//                    apellidoError.isHidden = false
+//                }
+//                else{
+//                    apellidoError.isHidden = true
+//                }
+//            }
+//            checkForValid()
+//        }
         
         func checkForValid(){
-            if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&apellidoError.isHidden&&generoError.isHidden&&fechaError.isHidden
+            if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&generoError.isHidden&&fechaError.isHidden
             {
                 registrarseBoton.isEnabled = true
             }
