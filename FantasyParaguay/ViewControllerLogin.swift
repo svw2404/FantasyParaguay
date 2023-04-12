@@ -14,7 +14,7 @@ class ViewControllerLogin: UIViewController {
 //    var iconClick: Bool = false
     var isTextSecure = true
     var animationView: LottieAnimationView!
-
+    var data_login: LoginResponse? = nil
 
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
@@ -29,6 +29,7 @@ class ViewControllerLogin: UIViewController {
         
         resetCampos()
         checkFormaValida()
+        
         
 //        INICIO OJITOS CERRADOS Y ABIERTOS CONTRASENA
 //        loginContra.isSecureTextEntry = true
@@ -90,7 +91,19 @@ class ViewControllerLogin: UIViewController {
 
     @IBAction func actionBtnLogin(_ sender: Any) {
         setupAnimationView()
+        let login = Login(username: loginCorreo.text!, password: loginContra.text!)
+                
+        ApiServiceImplementation().enviarDatosLogin(login: login) { result in
+            switch result {
+            case .success(let response):
+                self.data_login = response
+                print(self.data_login)
+            case .failure(let error):
+                print("Error fetching data: \(error.localizedDescription)")
+            }
+        }
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    
                     self.resetCampos()
         //            self.checkFormaValida()
                     let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal

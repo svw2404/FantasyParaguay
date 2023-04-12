@@ -11,6 +11,8 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
     
     var array = ["holasad", "asdasdd", "fffaff", "Sportivo Trinidense", "fffaff", "ffaafaff"]
     
+    
+    
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return array.count
     }
@@ -33,23 +35,28 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
 //DELEGATES
         tableVieww.delegate = self
         tableVieww.dataSource = self
+        
+        
+                
+                
+                
+                
+                
+//        let registro = Registro(email: "b@gmail.com", password: "12345678", genero: "hombre", fecha_nacimiento: "2023-03-22", nro_telefono: "0992314464", full_name: "Alana Benitez")
+//                
+//        ApiServiceImplementation().enviarRegistro(registro: registro) { result in
+//            switch result {
+//            case .success(let response):
+//                self.data_registro = response
+//            case .failure(let error):
+//                print("Error fetching data: \(error.localizedDescription)")
+//            }
+//        }
+        
     }
-        
-        
-        
-        
-        
-        let registro = Registro(email: "b@gmail.com", password: "12345678", genero: "hombre", fecha_nacimiento: "2023-03-22", nro_telefono: "0992314464", full_name: "Alana Benitez")
-        
-        ApiServiceImplementation().enviarRegistro(registro: registro) { result in
-            switch result {
-            case .success(let response):
-                self.data_registro = response
-            case .failure(let error):
-                print("Error fetching data: \(error.localizedDescription)")
-            }
-        }
-        
-    }
+
 }
+        
+                
+
 
