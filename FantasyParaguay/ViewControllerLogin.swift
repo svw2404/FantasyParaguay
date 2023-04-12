@@ -6,12 +6,14 @@
 //
 
 import UIKit
+import Lottie
 
 class ViewControllerLogin: UIViewController {
     
 //    var iconito = UIImageView()
 //    var iconClick: Bool = false
     var isTextSecure = true
+    var animationView: LottieAnimationView!
 
 
     @IBOutlet weak var loginCorreo: UITextField!
@@ -62,6 +64,17 @@ class ViewControllerLogin: UIViewController {
     
 
     //INICIO VALIDACION CAMPOS
+    func setupAnimationView(){
+                animationView = .init(name: "76649-checked")
+                animationView.frame = view.frame
+                animationView.contentMode = .scaleAspectFit
+    //            animationView.loopMode = .loop
+                animationView.animationSpeed = 2.0
+                view.addSubview(animationView)
+                animationView.play()
+                
+            }
+    
     func resetCampos(){
         btnLogin.isEnabled = false
 
@@ -76,10 +89,13 @@ class ViewControllerLogin: UIViewController {
     }
 
     @IBAction func actionBtnLogin(_ sender: Any) {
-        resetCampos()
-        checkFormaValida()
-        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-        self.navigationController?.pushViewController(storyboard, animated: true)
+        setupAnimationView()
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    self.resetCampos()
+        //            self.checkFormaValida()
+                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                    self.navigationController?.pushViewController(storyboard, animated: true)
+                }
     }
 
     @IBAction func actionCorreo(_ sender: Any) {

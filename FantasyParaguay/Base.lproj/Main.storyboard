@@ -920,7 +920,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                                             <color key="baseForegroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                         </buttonConfiguration>
                                                         <connections>
-                                                            <action selector="ToggleVistaNuevaContra:" destination="2HB-oB-o6o" eventType="touchUpInside" id="qDX-Iz-afh"/>
+                                                            <action selector="ToggleVistaConfirContra:" destination="2HB-oB-o6o" eventType="touchUpInside" id="ekm-nH-O74"/>
                                                         </connections>
                                                     </button>
                                                 </subviews>

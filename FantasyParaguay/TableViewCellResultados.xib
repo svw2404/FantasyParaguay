@@ -39,7 +39,7 @@
                                 </subviews>
                             </stackView>
                             <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="wYZ-1A-yuz">
-                                <rect key="frame" x="11.333333333333343" y="57.333333333333329" width="333.66666666666663" height="32"/>
+                                <rect key="frame" x="15.333333333333343" y="57.333333333333329" width="325.66666666666663" height="32"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gral. Caballero de JLM" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="z95-g2-yga">
                                         <rect key="frame" x="0.0" y="0.0" width="100" height="32"/>
@@ -51,8 +51,8 @@
                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="PCJ-ZT-cyH">
-                                        <rect key="frame" x="112" y="7" width="109.66666666666669" height="25"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="11" translatesAutoresizingMaskIntoConstraints="NO" id="PCJ-ZT-cyH">
+                                        <rect key="frame" x="112" y="7" width="101.66666666666669" height="25"/>
                                         <subviews>
                                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="FantasyParaguay" translatesAutoresizingMaskIntoConstraints="NO" id="ppg-jx-U4f">
                                                 <rect key="frame" x="0.0" y="0.0" width="25" height="25"/>
@@ -62,7 +62,7 @@
                                                 </constraints>
                                             </imageView>
                                             <stackView opaque="NO" contentMode="scaleToFill" spacing="1" translatesAutoresizingMaskIntoConstraints="NO" id="b6F-M7-IvF">
-                                                <rect key="frame" x="40" y="0.0" width="29.666666666666671" height="25"/>
+                                                <rect key="frame" x="36" y="0.0" width="29.666666666666671" height="25"/>
                                                 <subviews>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AHx-Jj-7cm">
                                                         <rect key="frame" x="0.0" y="0.0" width="10.666666666666666" height="25"/>
@@ -85,7 +85,7 @@
                                                 </subviews>
                                             </stackView>
                                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="facebook-logo-13" translatesAutoresizingMaskIntoConstraints="NO" id="k9A-pq-ARK">
-                                                <rect key="frame" x="84.666666666666657" y="0.0" width="25" height="25"/>
+                                                <rect key="frame" x="76.666666666666657" y="0.0" width="25" height="25"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="25" id="GEZ-Cy-NZr"/>
                                                     <constraint firstAttribute="width" constant="25" id="LF6-CU-ngH"/>
@@ -94,7 +94,7 @@
                                         </subviews>
                                     </stackView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sportivo Trinidense" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ug1-Rj-O0m">
-                                        <rect key="frame" x="233.66666666666663" y="0.0" width="100" height="32"/>
+                                        <rect key="frame" x="225.66666666666663" y="0.0" width="100" height="32"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="100" id="fCn-Zf-RrK"/>
                                             <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="32" id="p7S-ea-gSw"/>

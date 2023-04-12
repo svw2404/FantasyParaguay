@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import Lottie
 
 class ViewControllerRecuperarContra: UIViewController {
 
@@ -16,6 +17,9 @@ class ViewControllerRecuperarContra: UIViewController {
     @IBOutlet weak var textFieldConfirContra: UITextField!
     @IBOutlet weak var labelConfirIncorrecta: UILabel!
     @IBOutlet weak var btnConfirmar: UIButton!
+    
+    var animationView: LottieAnimationView!
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         
@@ -23,6 +27,17 @@ class ViewControllerRecuperarContra: UIViewController {
         checkFormaValida()
 
     }
+    func setupAnimationView(){
+                animationView = .init(name: "76649-checked")
+                animationView.frame = view.frame
+                animationView.contentMode = .scaleAspectFit
+    //            animationView.loopMode = .loop
+                animationView.animationSpeed = 2.0
+                view.addSubview(animationView)
+                animationView.play()
+                
+            }
+    
     func resetCampos(){
         btnConfirmar.isEnabled = false
 
@@ -40,8 +55,15 @@ class ViewControllerRecuperarContra: UIViewController {
     }
 
     @IBAction func actionBtnConfirmar(_ sender: Any) {
-        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
-        self.navigationController?.pushViewController(storyboard, animated: true)
+        setupAnimationView()
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    self.resetCampos()
+        //            self.checkFormaValida()
+                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
+                    self.navigationController?.pushViewController(storyboard, animated: true)
+                }
+        
+
     }
     
     @IBAction func actionNumCel(_ sender: Any) {
@@ -137,6 +159,7 @@ class ViewControllerRecuperarContra: UIViewController {
             sender.setTitle("Ocultar", for: .normal)
         }
         else{
+            textFieldContraNueva.isSecureTextEntry = true
             sender.setTitle("Mostrar", for: .normal)
         }
     }
@@ -147,6 +170,7 @@ class ViewControllerRecuperarContra: UIViewController {
             sender.setTitle("Ocultar", for: .normal)
         }
         else{
+            textFieldConfirContra.isSecureTextEntry = true
             sender.setTitle("Mostrar", for: .normal)
         }
     }
