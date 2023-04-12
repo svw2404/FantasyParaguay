@@ -83,7 +83,7 @@ class UserDefaultManager{
             return getString("ID")
         }
 
-        staticfunc clearData() {
+        static func clearData() {
             pref.removePersistentDomain(forName: PREFS_NAME)
             pref.synchronize()
         }

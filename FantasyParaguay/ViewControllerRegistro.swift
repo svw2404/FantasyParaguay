@@ -10,6 +10,7 @@ import Foundation
 import Lottie	
 
 class ViewControllerRegistro: UIViewController {
+    var data_registro: RegistroResponse? = nil
     private var animationView: LottieAnimationView!
     
     @IBOutlet weak var nombreTextField: UITextField!
@@ -329,7 +330,23 @@ class ViewControllerRegistro: UIViewController {
         
         @IBAction func registrarseAccion(_ sender: Any) {
             
-//            resetForm()
+            //            resetForm()
+            
+            let registro = Registro(email: emailTextField, password: contraTextField, genero: generoTextField, fecha_nacimiento: fechaTextField, nro_telefono: numeroTextField, full_name: nombreTextField)
+            
+            ApiServiceImplementation().enviarRegistro(registro: registro) { result in
+                switch result {
+                case .success(let response):
+                    self.data_registro = response
+                case .failure(let error):
+                    print("Error fetching data: \(error.localizedDescription)")
+                }
+            }
+
+            UserDefaultManager.setToken(data_registro?.token)
+            
+            //abrir perfil
+            
         }
     }
     
