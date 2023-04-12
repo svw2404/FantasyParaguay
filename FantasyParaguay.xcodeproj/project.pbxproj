@@ -175,9 +175,7 @@
 				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
 				F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
-				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
-				0B813EA129D5E72600C51385 /* Info.plist */,
 				0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */,
 				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
 				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
@@ -185,6 +183,8 @@
 				F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */,
 				F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */,
 				F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */,
+				0B813EA129D5E72600C51385 /* Info.plist */,
+				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -675,6 +675,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4HUQRQP3X4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -687,7 +688,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParaguay;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -703,6 +704,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4HUQRQP3X4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -715,7 +717,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParaguay;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;

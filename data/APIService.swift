@@ -34,8 +34,8 @@ struct ApiServiceImplementation {
             return Session(configuration: configuration)
         }()
     
-    func getJugadores(completion: @escaping ([Jugadores]) -> Void) {
-        AF.request(baseUrl+"jugadores",headers: headers).responseJSON { response in
+    func getJugadores(posicion: String, precio:String, completion: @escaping ([Jugadores]) -> Void) {
+        AF.request(baseUrl+"jugadores/?" + posicion + precio,headers: headers).responseJSON { response in
             switch response.result {
             case .success(let data):
                 do {
@@ -52,47 +52,47 @@ struct ApiServiceImplementation {
     }
     
     
-    func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
-        session.request(url+"login", method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
-            .validate()
-            .responseDecodable(of: EmailResponse.self) { response in
-                switch response.result {
-                case .success(let result):
-                    completion(.success(result))
-                case .failure(let error):
-                    completion(.failure(error))
-                }
-            }
-    }
-    
-    func enviarRegistro(registro: Registro, completion: @escaping (Result<RegistroResponse, Error>) -> Void) {
-        let url = baseUrl + "registro"
-        session.request(url, method: .post, parameters: registro, encoding: JSONEncoding.default, headers: headers)
-            .validate()
-            .responseDecodable(of: RegistroResponse.self) { response in
-                switch response.result {
-                case .success(let result):
-                    completion(.success(result))
-                case .failure(let error):
-                    completion(.failure(error))
-                }
-            }
-    }
-    
-    func enviarDatosLogin(login: Login, completion: @escaping (Result<LoginResponse, Error>) -> Void) {
-        let url = baseUrl + "login"
-        session.request(url, method: .post, parameters: login, encoding: JSONEncoding.default, headers: headers)
-            .validate()
-            .responseDecodable(of: LoginResponse.self) { response in
-                switch response.result {
-                case .success(let result):
-                    completion(.success(result))
-                case .failure(let error):
-                    completion(.failure(error))
-                }
-            }
-    }
-    
+//    func enviarPass(emailResponse: EmailResponse, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
+//        session.request(url+"login", method: .post, parameters: emailResponse, encoding: JSONEncoding.default, headers: headers)
+//            .validate()
+//            .responseDecodable(of: EmailResponse.self) { response in
+//                switch response.result {
+//                case .success(let result):
+//                    completion(.success(result))
+//                case .failure(let error):
+//                    completion(.failure(error))
+//                }
+//            }
+//    }
+//
+//    func enviarRegistro(registro: Registro, completion: @escaping (Result<RegistroResponse, Error>) -> Void) {
+//        let url = baseUrl + "registro"
+//        session.request(url, method: .post, parameters: registro, encoding: JSONEncoding.default, headers: headers)
+//            .validate()
+//            .responseDecodable(of: RegistroResponse.self) { response in
+//                switch response.result {
+//                case .success(let result):
+//                    completion(.success(result))
+//                case .failure(let error):
+//                    completion(.failure(error))
+//                }
+//            }
+//    }
+//
+//    func enviarDatosLogin(login: Login, completion: @escaping (Result<LoginResponse, Error>) -> Void) {
+//        let url = baseUrl + "login"
+//        session.request(url, method: .post, parameters: login, encoding: JSONEncoding.default, headers: headers)
+//            .validate()
+//            .responseDecodable(of: LoginResponse.self) { response in
+//                switch response.result {
+//                case .success(let result):
+//                    completion(.success(result))
+//                case .failure(let error):
+//                    completion(.failure(error))
+//                }
+//            }
+//    }
+//
     /*func eliminarSolicitud(id: Int, authorization: String, completion: @escaping (Result<SolicitudesResponse, Error>) -> Void) {
         let url = baseUrl + "solicitudes/\(id)"
         let headersWithAuthorization: HTTPHeaders = ["Authorization": authorization]

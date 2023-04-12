@@ -19,21 +19,33 @@ class ViewControllerBuscarJugadores: UIViewController {
     @IBOutlet weak var lblClubes: UILabel!
     @IBOutlet weak var jugadoresTableView: UITableView!
     
+    
+        // Do any additional setup after loading the view.
+    
+    
     let dropDownPosicion = DropDown()
-    let posicionArray = ["Todos","POR","DEF","MED","DEL"]
+    let posicionArray = ["Cualquiera","POR","DEF","MED","DEL"]
     
     let dropDownPrecio = DropDown()
-    let precioArray = ["1.000.000","5.000.000","10.000.000","15.000.000","20.000.000"]
+    let precioArray = ["Cualquiera","1000000","5000000","10000000","15000000","20000000"]
+    
+    var data = [Jugadores]()
     
     let dropDownClubes = DropDown()
-    let clubesArray = ["Cerro Porteño","Olimpia","Guarani","Nacional","Libertad","Luqueño","Trinidense","Gral. Caballero","Ameliano","Resistencia","Tacuary","Guaraña"]
+    let clubesArray = ["Cualquiera","Cerro Porteño","Olimpia","Guarani","Nacional","Libertad","Luqueño","Trinidense","Gral. Caballero","Ameliano","Resistencia","Tacuary","Guaireña"]
     
     override func viewDidLoad() {
         super.viewDidLoad()
-//        btnPosicion.isHidden = true
-//        lblPosicion.text = "Seleccione la Posicion"
+        jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
+        ApiServiceImplementation().getJugadores(posicion: "", precio: ""){ Result in
+            self.data = Result
+            DispatchQueue.main.async {
+                self.jugadoresTableView.reloadData()
+            }
+            self.jugadoresTableView.delegate = self
+            self.jugadoresTableView.dataSource = self
+        }
         filtros()
-        
         }
     
     
@@ -48,6 +60,8 @@ class ViewControllerBuscarJugadores: UIViewController {
     }
     
     func filtros(){
+        var item_posicion = ""
+        var item_precio = ""
         dropDownPosicion.anchorView = vwDropDownPosicion
         dropDownPosicion.dataSource = posicionArray
         dropDownPosicion.bottomOffset = CGPoint(x:0,y:(dropDownPosicion.anchorView?.plainView.bounds.height)!)
@@ -56,6 +70,19 @@ class ViewControllerBuscarJugadores: UIViewController {
         dropDownPosicion.selectionAction = {[unowned self] (index:Int, item:String)in
             print("Selected Item: \(item) at index: \(index)")
             self.lblPosicion.text = posicionArray[index]
+            
+            if posicionArray.firstIndex(of: item)  == 0{
+                item_posicion = ""
+            }
+            else{item_posicion = item}
+            ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio){ Result in
+                    self.data = Result
+                    DispatchQueue.main.async {
+                        self.jugadoresTableView.reloadData()
+                    }
+                    self.jugadoresTableView.delegate = self
+                    self.jugadoresTableView.dataSource = self
+                }
             }
         
         dropDownPrecio.anchorView = vwDropDownPrecio
@@ -66,6 +93,20 @@ class ViewControllerBuscarJugadores: UIViewController {
         dropDownPrecio.selectionAction = {[unowned self] (index:Int, item:String)in
             print("Selected Item: \(item) at index: \(index)")
             self.lblPrecio.text = precioArray[index]
+            
+            if precioArray.firstIndex(of: item)  == 0 {
+                item_precio = ""
+            }
+            else{item_precio = item}
+            ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio){ Result in
+                    self.data = Result
+                    DispatchQueue.main.async {
+                        self.jugadoresTableView.reloadData()
+                    }
+                    self.jugadoresTableView.delegate = self
+                    self.jugadoresTableView.dataSource = self
+                }
+            
             }
         
         dropDownClubes.anchorView = vwDropDownClubes
@@ -77,6 +118,23 @@ class ViewControllerBuscarJugadores: UIViewController {
             print("Selected Item: \(item) at index: \(index)")
             self.lblClubes.text = clubesArray[index]
             }
+        }
+}
+
+extension ViewControllerBuscarJugadores: UITableViewDataSource, UITableViewDelegate {
+    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+        return data.count
     }
+    
+    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
+        cell.lblNombreJugador.text = data[indexPath.row].nombre_abreviado
+        cell.lblEquipo.text = data[indexPath.row].equipo
+        cell.lblPosicion.text = data[indexPath.row].posicion
+        cell.lblPrecio.text = String(data[indexPath.row].precio)
+        cell.lblPuntos.text = "0"
+        return cell
+    }
+    
 }
 

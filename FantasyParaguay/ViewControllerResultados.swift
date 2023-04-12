@@ -12,9 +12,8 @@ class ViewControllerResultados: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        ApiServiceImplementation().getJugadores(){ Result in
-            self.data = Result
+//        ApiServiceImplementation().getJugadores(){ Result in
+//            self.data = Result
             // Do any additional setup after loading the view.
         }
     }
-}

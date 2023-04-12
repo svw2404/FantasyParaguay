@@ -10,47 +10,56 @@
     <objects>
         <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
-        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="TableViewCellBuscarJugadores" customModule="FantasyParaguay" customModuleProvider="target">
-            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="64" id="KGk-i7-Jjw" customClass="TableViewCellBuscarJugadores" customModule="FantasyParaguay" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="400" height="64"/>
             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
             <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
-                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <rect key="frame" x="0.0" y="0.0" width="400" height="64"/>
                 <autoresizingMask key="autoresizingMask"/>
                 <subviews>
-                    <stackView opaque="NO" contentMode="scaleToFill" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="2Y7-83-j92">
-                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2Y7-83-j92">
+                        <rect key="frame" x="0.0" y="0.0" width="400" height="64"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7Za-tw-gJg">
-                                <rect key="frame" x="0.0" y="0.0" width="77.333333333333329" height="44"/>
+                                <rect key="frame" x="0.0" y="0.0" width="130" height="64"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="G. Olveira" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="06U-F9-Ern">
-                                        <rect key="frame" x="0.0" y="0.0" width="77.333333333333329" height="20.333333333333332"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="130" height="20.333333333333332"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Olimpia" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gym-Jr-GQU">
-                                        <rect key="frame" x="0.0" y="20.333333333333329" width="77.333333333333329" height="23.666666666666671"/>
+                                        <rect key="frame" x="0.0" y="20.333333333333332" width="130" height="43.666666666666671"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                 </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="130" id="P9q-iK-zWm"/>
+                                </constraints>
                             </stackView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="POR" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d2b-X7-L2e">
-                                <rect key="frame" x="107.33333333333333" y="0.0" width="48.666666666666671" height="44"/>
+                                <rect key="frame" x="130" y="0.0" width="110" height="64"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="110" id="Q6Q-wb-TPO"/>
+                                </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1.000.000" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EnN-ne-Krp">
-                                <rect key="frame" x="186" y="0.0" width="76" height="44"/>
+                                <rect key="frame" x="240" y="0.0" width="100" height="64"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="100" id="kf5-Xf-b2q"/>
+                                </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="150" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7D8-7j-ydP">
-                                <rect key="frame" x="292" y="0.0" width="28" height="44"/>
+                                <rect key="frame" x="340" y="0.0" width="60" height="64"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -59,14 +68,21 @@
                     </stackView>
                 </subviews>
                 <constraints>
-                    <constraint firstItem="2Y7-83-j92" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="I2b-Bf-l3w"/>
-                    <constraint firstItem="2Y7-83-j92" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Ph3-a4-UWy"/>
-                    <constraint firstAttribute="trailing" secondItem="2Y7-83-j92" secondAttribute="trailing" id="SaW-kk-w2K"/>
-                    <constraint firstAttribute="bottom" secondItem="2Y7-83-j92" secondAttribute="bottom" id="dHz-9K-ui6"/>
+                    <constraint firstAttribute="bottom" secondItem="2Y7-83-j92" secondAttribute="bottom" id="86n-gd-l8g"/>
+                    <constraint firstItem="2Y7-83-j92" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="8WU-1g-HfS"/>
+                    <constraint firstItem="2Y7-83-j92" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="D1d-0R-beT"/>
+                    <constraint firstAttribute="trailing" secondItem="2Y7-83-j92" secondAttribute="trailing" id="hsM-27-TuX"/>
                 </constraints>
             </tableViewCellContentView>
             <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
-            <point key="canvasLocation" x="-157" y="-11"/>
+            <connections>
+                <outlet property="lblEquipo" destination="gym-Jr-GQU" id="shz-2E-fqV"/>
+                <outlet property="lblNombreJugador" destination="06U-F9-Ern" id="wX2-Ku-hS0"/>
+                <outlet property="lblPosicion" destination="d2b-X7-L2e" id="tgg-MY-Vbd"/>
+                <outlet property="lblPrecio" destination="EnN-ne-Krp" id="vZB-BQ-j8g"/>
+                <outlet property="lblPuntos" destination="7D8-7j-ydP" id="JOD-eT-2Yu"/>
+            </connections>
+            <point key="canvasLocation" x="-96.18320610687023" y="-4.2253521126760569"/>
         </tableViewCell>
     </objects>
 </document>
