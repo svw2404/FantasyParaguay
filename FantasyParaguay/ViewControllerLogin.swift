@@ -127,7 +127,7 @@ class ViewControllerLogin: UIViewController {
         
         if token != nil {
             setupAnimationView()
-            UserDefaultManager().setToken(token)
+            UserDefaultManager.setToken(token)
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
                 self.resetCampos()
                 //      self.checkFormaValida()
