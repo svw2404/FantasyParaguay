@@ -7,25 +7,19 @@
 
 import Foundation
 
-struct LoginResponse: Decodable {
+struct LoginResponse: Codable {
     let token: String
-    let status: String
-    let user: User?
-}
-
-struct User: Decodable {
-    let name_surname: String
+    let id: Int
+    let full_name: String
     let fecha_nacimiento: String
     let email: String
-    let nro_celular: String
+    let nro_telefono: String
     let genero: String
-    
-    
-    //todo lo que traer el user
 }
 
-struct Login: Decodable {
-    let email: String
-    let contrasena: String
+
+struct Login: Codable {
+    let username: String
+    let password: String
 }
 

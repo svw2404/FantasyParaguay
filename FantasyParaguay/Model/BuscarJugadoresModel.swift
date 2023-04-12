@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Jugadores: Decodable {
+struct Jugadores: Codable {
     
     //LET de los datos que se van a traer
     
