@@ -504,6 +504,8 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                     </view>
                     <navigationItem key="navigationItem" id="nXF-rf-gkp"/>
                     <connections>
+                        <outlet property="btnLogin" destination="Pxl-yN-pJi" id="Ee8-3e-3me"/>
+                        <outlet property="btnRegistrarse" destination="5ja-ho-KWm" id="34d-eo-tUp"/>
                         <segue destination="tPT-uc-eQg" kind="show" id="bV5-U1-eWw"/>
                         <segue destination="ew0-oA-hbQ" kind="show" id="gfx-VZ-R5v"/>
                     </connections>
@@ -751,7 +753,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="126-7v-pI7">
-                                <rect key="frame" x="87" y="441" width="200" height="99.5"/>
+                                <rect key="frame" x="87" y="441.5" width="200" height="55"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3cZ-Uz-mAE">
                                         <rect key="frame" x="0.0" y="0.0" width="200" height="55"/>
@@ -764,13 +766,9 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                             <backgroundConfiguration key="background" cornerRadius="10"/>
                                             <color key="baseBackgroundColor" systemColor="systemGreenColor"/>
                                         </buttonConfiguration>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oBc-Es-SFf">
-                                        <rect key="frame" x="0.0" y="65" width="200" height="34.5"/>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="plain" title="Eliminar cuenta">
-                                            <color key="baseForegroundColor" systemColor="tintColor"/>
-                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="actionCerrarSes:" destination="OeD-Os-75I" eventType="touchUpInside" id="V6G-OT-3Jv"/>
+                                        </connections>
                                     </button>
                                 </subviews>
                             </stackView>
@@ -781,19 +779,26 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                             <constraint firstItem="Qep-rg-hSW" firstAttribute="top" secondItem="4Cc-yC-5Tz" secondAttribute="top" constant="20" id="8Pf-gS-rdD"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="bottom" secondItem="Qep-rg-hSW" secondAttribute="bottom" constant="446" id="DjQ-39-oUO"/>
                             <constraint firstItem="QlL-OB-Hp4" firstAttribute="leading" secondItem="4Cc-yC-5Tz" secondAttribute="leading" constant="46" id="LeZ-dG-S1C"/>
+                            <constraint firstItem="126-7v-pI7" firstAttribute="leading" secondItem="4Cc-yC-5Tz" secondAttribute="leading" constant="87" id="MLx-uR-bGp"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="trailing" secondItem="iQv-k8-VzE" secondAttribute="trailing" constant="90" id="NYJ-3u-FHV"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="trailing" secondItem="Qep-rg-hSW" secondAttribute="trailing" constant="73" id="Rd3-Im-Nj6"/>
-                            <constraint firstItem="126-7v-pI7" firstAttribute="leading" secondItem="4Cc-yC-5Tz" secondAttribute="leading" constant="87" id="RwL-7x-CfI"/>
+                            <constraint firstItem="4Cc-yC-5Tz" firstAttribute="trailing" secondItem="126-7v-pI7" secondAttribute="trailing" constant="88" id="SNJ-2D-NN0"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="bottom" secondItem="iQv-k8-VzE" secondAttribute="bottom" constant="408" id="agq-GH-Hdd"/>
-                            <constraint firstItem="4Cc-yC-5Tz" firstAttribute="bottom" secondItem="126-7v-pI7" secondAttribute="bottom" constant="77.5" id="gp0-gU-Tts"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="trailing" secondItem="QlL-OB-Hp4" secondAttribute="trailing" constant="47" id="hiK-ni-C9f"/>
-                            <constraint firstItem="4Cc-yC-5Tz" firstAttribute="trailing" secondItem="126-7v-pI7" secondAttribute="trailing" constant="88" id="hkO-Iw-mSa"/>
                             <constraint firstItem="4Cc-yC-5Tz" firstAttribute="bottom" secondItem="QlL-OB-Hp4" secondAttribute="bottom" constant="228" id="iFL-dl-a5d"/>
                             <constraint firstItem="iQv-k8-VzE" firstAttribute="leading" secondItem="4Cc-yC-5Tz" secondAttribute="leading" constant="90" id="kZH-a0-cWW"/>
+                            <constraint firstItem="4Cc-yC-5Tz" firstAttribute="bottom" secondItem="126-7v-pI7" secondAttribute="bottom" constant="121.5" id="oqZ-MR-a96"/>
                             <constraint firstItem="Qep-rg-hSW" firstAttribute="leading" secondItem="4Cc-yC-5Tz" secondAttribute="leading" constant="72" id="son-Ji-gfC"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="nrB-28-SQt"/>
+                    <connections>
+                        <outlet property="buttonCerrarSes" destination="3cZ-Uz-mAE" id="ZXQ-qd-grn"/>
+                        <outlet property="labelFantasyCoins" destination="afc-cH-IT5" id="jY1-KP-CGW"/>
+                        <outlet property="labelInicioTemp" destination="AEb-gr-1XQ" id="e4M-ZI-XLd"/>
+                        <outlet property="labelMiEquipo" destination="HiV-jn-ejA" id="nrj-wW-wHs"/>
+                        <outlet property="labelRanking" destination="zUM-hF-7mC" id="StB-0q-CIv"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="L5h-mf-2vd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>

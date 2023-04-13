@@ -29,11 +29,11 @@ struct ApiServiceImplementation {
     private let headers_dict: HTTPHeaders = [ "Content-Type": "application/json", "Accept": "application/json"]
     private let headers = [ "Content-Type": "application/json", "Accept": "application/json"]
     private let session: Session = {
-            let configuration = URLSessionConfiguration.af.default
-            configuration.timeoutIntervalForRequest = 60
-            configuration.timeoutIntervalForResource = 60
-            return Session(configuration: configuration)
-        }()
+        let configuration = URLSessionConfiguration.af.default
+        configuration.timeoutIntervalForRequest = 60
+        configuration.timeoutIntervalForResource = 60
+        return Session(configuration: configuration)
+    }()
     
     func getJugadores(completion: @escaping ([Jugadores]) -> Void) {
         AF.request(baseUrl+"jugadores",headers: headers_dict).responseJSON { response in
@@ -51,7 +51,27 @@ struct ApiServiceImplementation {
             }
         }
     }
+
+///ASDASDASDASDASDASDASDASDASDASD
+//    func getPartidos(completion: @escaping ([Partidos]) -> Void) {
+//        AF.request(baseUrl+"partidos",headers: headers_dict).responseJSON { response in
+//            switch response.result {
+//            case .success(let data):
+//                do {
+//                    let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
+//                    let parsingData = try JSONDecoder().decode([Partidos].self, from: jsonData)
+//                    completion(parsingData)
+//                } catch {
+//                    print("Parsing error: \(error)")
+//                }
+//            case .failure(let error):
+//                print("Error fetching data: \(error.localizedDescription)")
+//            }
+//        }
+//    }
+//
     
+///FIN ASDASDASDASDASDASDASDASDADASDDAS
     
     func enviarPass(emailResponse: Registro, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
             let url = URL(string: baseUrl+"")!

@@ -9,7 +9,7 @@ import UIKit
 import Lottie
 
 class ViewControllerLogin: UIViewController {
-    
+    var token: String? = nil
 //TOAST ERROR
     func toastError(message : String, font: UIFont) {
             let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-100, width: 150, height: 35))
@@ -116,14 +116,16 @@ class ViewControllerLogin: UIViewController {
             switch result {
             case .success(let response):
                 self.data_login = response
+                self.token = self.data_login?.token
                 print(self.data_login!)
+                print(self.token)
             case .failure(let error):
                 print("Error fetching data: \(error.localizedDescription)")
             }
         }
         
 //cargar el token
-        let token = self.data_login?.token
+        
         
         if token != nil {
             setupAnimationView()
