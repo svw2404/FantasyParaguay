@@ -7,13 +7,16 @@
 
 import UIKit
 import Foundation
+import Lottie	
 
 class ViewControllerRegistro: UIViewController {
+    var data_registro: RegistroResponse? = nil
+    private var animationView: LottieAnimationView!
     
     @IBOutlet weak var nombreTextField: UITextField!
     
-    @IBOutlet weak var apellidosTextField: UITextField!
-    
+//    @IBOutlet weak var apellidosTextField: UITextField!
+//
     @IBOutlet weak var emailTextField: UITextField!
     
     @IBOutlet weak var contraTextField: UITextField!
@@ -22,7 +25,7 @@ class ViewControllerRegistro: UIViewController {
     
     @IBOutlet weak var contraError: UILabel!
     
-    @IBOutlet weak var apellidoError: UILabel!
+//    @IBOutlet weak var apellidoError: UILabel!
     
     @IBOutlet weak var nombreError: UILabel!
     
@@ -42,6 +45,7 @@ class ViewControllerRegistro: UIViewController {
     var pickerView = UIPickerView()
     override func viewDidLoad() {
         super.viewDidLoad()
+        //setupAnimationView()
         resetForm()
         checkForValid()
 //        registrarseBoton.isEnabled = true
@@ -54,13 +58,23 @@ class ViewControllerRegistro: UIViewController {
         NacDatePicker()
         
     }
+    func setupAnimationView(){
+        animationView = .init(name: "76649-checked")
+        animationView.frame = view.frame
+        animationView.contentMode = .scaleAspectFit
+
+        animationView.animationSpeed = 1.0
+        view.addSubview(animationView)
+        animationView.play()
+        
+    }
     func resetForm(){
         registrarseBoton.isEnabled = true
         mailError.isHidden = false
         contraError.isHidden = false
         numeroError.isHidden = false
         fechaError.isHidden = false
-        apellidoError.isHidden = false
+//        apellidoError.isHidden = false
         nombreError.isHidden = false
         generoError.isHidden = false
         
@@ -69,7 +83,7 @@ class ViewControllerRegistro: UIViewController {
         numeroError.text = ""
         contraError.text = ""
         fechaError.text = ""
-        apellidoError.text = ""
+//        apellidoError.text = ""
         nombreError.text = ""
         generoError.text = ""
         
@@ -80,7 +94,7 @@ class ViewControllerRegistro: UIViewController {
         numeroTextField.text = ""
         numeroTextField.text = ""
         nombreTextField.text = ""
-        apellidosTextField.text = ""
+//        apellidosTextField.text = ""
         generoTextField.text = ""
         fechaTextField.text = ""
         
@@ -140,10 +154,9 @@ class ViewControllerRegistro: UIViewController {
         }
     }
     func generoInvalido(_ value: String) -> String?{
-        let regexGenero = "^(?!\\s*$).+"
-
-        let predicate = NSPredicate(format: "SELF MATCHES %@", regexGenero)
-        if let selectedOption = generoTextField.text, predicate.evaluate(with: selectedOption){
+        print("TEXTO GENERO")
+        print(generoTextField.text == "")
+        if generoTextField.text == ""{
             return "Seleccione una de las opciones."
         }
         else{
@@ -152,6 +165,8 @@ class ViewControllerRegistro: UIViewController {
     }
     
     @IBAction func generoChange(_ sender: Any) {
+    
+    
         if let genero = generoTextField.text{
             if let mensajeDeError = generoInvalido(genero){
                 generoError.text = mensajeDeError
@@ -159,7 +174,6 @@ class ViewControllerRegistro: UIViewController {
             }
             else{
                 generoError.isHidden = true
-
             }
         }
         checkForValid()
@@ -198,8 +212,8 @@ class ViewControllerRegistro: UIViewController {
         }
         
         @IBAction func contraChange(_ sender: Any) {
-            if let contraseña = contraTextField.text{
-                if let mensajeDeError = contraInvalida(contraseña){
+            if let contrasena = contraTextField.text{
+                if let mensajeDeError = contraInvalida(contrasena){
                     contraError.text = mensajeDeError
                     contraError.isHidden = false
                 }
@@ -261,7 +275,8 @@ class ViewControllerRegistro: UIViewController {
         }
         
         func nombreInvalido(_ value: String) -> String? {
-            let nombre = #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
+            let nombre = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
+//            #"([A-z]{1,})|([A-z]{1,})([ ]([A-z]{1,})){1,}"#
             let predicate = NSPredicate(format: "SELF MATCHES %@", nombre)
             if !predicate.evaluate(with: value){
                 return "El nombre que ingreso no es valido"
@@ -282,30 +297,33 @@ class ViewControllerRegistro: UIViewController {
             checkForValid()
         }
         
-        func apellidoInvalido(_ value: String) -> String? {
-            let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
-            let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
-            if !predicate.evaluate(with: value){
-                return "El apellido que ingreso no es valido"
-            }
-            return nil
-        }
+//        func apellidoInvalido(_ value: String) -> String? {
+//            let apellido = "^[a-zA-ZñÑáéíóúÁÉÍÓÚüÜ\\s]+$"
+//            let predicate = NSPredicate(format: "SELF MATCHES %@", apellido)
+//            if !predicate.evaluate(with: value){
+//                return "El apellido que ingreso no es valido"
+//            }
+//            return nil
+//        }
         
-        @IBAction func apellidoChanged(_ sender: UITextField) {
-            if let apellido = apellidosTextField.text{
-                if let mensajeError = apellidoInvalido(apellido){
-                    apellidoError.text = mensajeError
-                    apellidoError.isHidden = false
-                }
-                else{
-                    apellidoError.isHidden = true
-                }
-            }
-            checkForValid()
-        }
+//        @IBAction func apellidoChanged(_ sender: UITextField) {
+//            if let apellido = apellidosTextField.text{
+//                if let mensajeError = apellidoInvalido(apellido){
+//                    apellidoError.text = mensajeError
+//                    apellidoError.isHidden = false
+//                }
+//                else{
+//                    apellidoError.isHidden = true
+//                }
+//            }
+//            checkForValid()
+//        }
         
         func checkForValid(){
-            if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&apellidoError.isHidden&&generoError.isHidden&&fechaError.isHidden
+            print("ERROR")
+            print(generoError.isHidden)
+            
+            if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&generoError.isHidden&&fechaError.isHidden
             {
                 registrarseBoton.isEnabled = true
             }
@@ -316,7 +334,24 @@ class ViewControllerRegistro: UIViewController {
         
         @IBAction func registrarseAccion(_ sender: Any) {
             
-//            resetForm()
+            //            resetForm()
+            
+            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: fechaTextField.text!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
+            
+            ApiServiceImplementation().enviarRegistro(registro: registro) { result in
+                switch result {
+                case .success(let response):
+                    self.data_registro = response
+                case .failure(let error):
+                    print("Error fetching data: \(error.localizedDescription)")
+                }
+            }
+
+            UserDefaultManager.setToken(data_registro?.token)
+            
+            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+            self.navigationController?.pushViewController(storyboard, animated: true)
+            
         }
     
     @IBAction func toggleVistaAction(_ sender: UIButton) {
@@ -347,7 +382,7 @@ class ViewControllerRegistro: UIViewController {
         func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
             generoTextField.text = sexo[row]
             generoTextField.resignFirstResponder()
-            
+            print(generoTextField.text)
         }
     }
 

@@ -27,6 +27,7 @@
 		0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */; };
 		45A832C9B94807E4184E6343 /* Pods_FantasyParaguayTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 888C2A17A84D427DD63BDA4C /* Pods_FantasyParaguayTests.framework */; };
 		54CD13B029D73B7000058541 /* ViewControllerRegistro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */; };
+		54E0730429E5DEE9009E5712 /* ViewControllerInfoPartido.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E0730329E5DEE9009E5712 /* ViewControllerInfoPartido.swift */; };
 		AFACB742F2D8D9E09F614020 /* Pods_FantasyParaguay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B6A2A1F19D66EE2786206ED /* Pods_FantasyParaguay.framework */; };
 		B7A513D129E5B88D00C655B1 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513D029E5B88D00C655B1 /* APIService.swift */; };
 		B7A513D329E5BC7600C655B1 /* BuscarJugadoresModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513D229E5BC7600C655B1 /* BuscarJugadoresModel.swift */; };
@@ -84,6 +85,7 @@
 		2E2377852FF58A349BA910AD /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; sourceTree = "<group>"; };
 		4F19B836ED2B8A8536140A9F /* Pods-FantasyParaguayTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguayTests.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguayTests/Pods-FantasyParaguayTests.release.xcconfig"; sourceTree = "<group>"; };
 		54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerRegistro.swift; sourceTree = "<group>"; };
+		54E0730329E5DEE9009E5712 /* ViewControllerInfoPartido.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoPartido.swift; sourceTree = "<group>"; };
 		6B6A2A1F19D66EE2786206ED /* Pods_FantasyParaguay.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		6E97B133CC47BBA39568FB1B /* Pods-FantasyParaguayTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguayTests.debug.xcconfig"; path = "Target Support Files/Pods-FantasyParaguayTests/Pods-FantasyParaguayTests.debug.xcconfig"; sourceTree = "<group>"; };
 		75C0EFCB8213C99E1F58E925 /* Pods-FantasyParaguay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.release.xcconfig"; sourceTree = "<group>"; };
@@ -189,6 +191,7 @@
 				54CD13AF29D73B7000058541 /* ViewControllerRegistro.swift */,
 				0B770A5E29E5B28E00049CBA /* TableViewCellResultados.swift */,
 				0B770A5F29E5B28E00049CBA /* TableViewCellResultados.xib */,
+				54E0730329E5DEE9009E5712 /* ViewControllerInfoPartido.swift */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -491,6 +494,7 @@
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				B7A513D329E5BC7600C655B1 /* BuscarJugadoresModel.swift in Sources */,
+				54E0730429E5DEE9009E5712 /* ViewControllerInfoPartido.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				B7A513DE29E6E34200C655B1 /* ResetPassModel.swift in Sources */,
 				B7A513D829E5E2CB00C655B1 /* RecuperarContraModel.swift in Sources */,
@@ -683,6 +687,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -711,6 +716,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

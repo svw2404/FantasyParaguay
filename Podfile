@@ -9,6 +9,7 @@ target 'FantasyParaguay' do
   pod 'Alamofire'
   pod 'lottie-ios'
 
+
   target 'FantasyParaguayTests' do
     inherit! :search_paths
     # Pods for testing
