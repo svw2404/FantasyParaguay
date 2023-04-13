@@ -44,7 +44,7 @@ class ViewControllerRegistro: UIViewController {
     var pickerView = UIPickerView()
     override func viewDidLoad() {
         super.viewDidLoad()
-        setupAnimationView()
+        //setupAnimationView()
         resetForm()
         checkForValid()
 //        registrarseBoton.isEnabled = true
@@ -61,7 +61,7 @@ class ViewControllerRegistro: UIViewController {
         animationView = .init(name: "76649-checked")
         animationView.frame = view.frame
         animationView.contentMode = .scaleAspectFit
-        animationView.loopMode = .loop
+
         animationView.animationSpeed = 1.0
         view.addSubview(animationView)
         animationView.play()
@@ -153,10 +153,9 @@ class ViewControllerRegistro: UIViewController {
         }
     }
     func generoInvalido(_ value: String) -> String?{
-        let regexGenero = "^(?!\\s*$).+"
-
-        let predicate = NSPredicate(format: "SELF MATCHES %@", regexGenero)
-        if let selectedOption = generoTextField.text, predicate.evaluate(with: selectedOption){
+        print("TEXTO GENERO")
+        print(generoTextField.text == "")
+        if generoTextField.text == ""{
             return "Seleccione una de las opciones."
         }
         else{
@@ -165,6 +164,8 @@ class ViewControllerRegistro: UIViewController {
     }
     
     @IBAction func generoChange(_ sender: Any) {
+    
+    
         if let genero = generoTextField.text{
             if let mensajeDeError = generoInvalido(genero){
                 generoError.text = mensajeDeError
@@ -172,7 +173,6 @@ class ViewControllerRegistro: UIViewController {
             }
             else{
                 generoError.isHidden = true
-
             }
         }
         checkForValid()
@@ -211,8 +211,8 @@ class ViewControllerRegistro: UIViewController {
         }
         
         @IBAction func contraChange(_ sender: Any) {
-            if let contraseña = contraTextField.text{
-                if let mensajeDeError = contraInvalida(contraseña){
+            if let contrasena = contraTextField.text{
+                if let mensajeDeError = contraInvalida(contrasena){
                     contraError.text = mensajeDeError
                     contraError.isHidden = false
                 }
@@ -319,6 +319,9 @@ class ViewControllerRegistro: UIViewController {
 //        }
         
         func checkForValid(){
+            print("ERROR")
+            print(generoError.isHidden)
+            
             if mailError.isHidden && contraError.isHidden && numeroError.isHidden&&nombreError.isHidden&&generoError.isHidden&&fechaError.isHidden
             {
                 registrarseBoton.isEnabled = true
@@ -367,7 +370,7 @@ class ViewControllerRegistro: UIViewController {
         func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
             generoTextField.text = sexo[row]
             generoTextField.resignFirstResponder()
-            
+            print(generoTextField.text)
         }
     }
 

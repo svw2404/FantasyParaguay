@@ -1318,7 +1318,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                                 <textInputTraits key="textInputTraits"/>
                                                 <connections>
-                                                    <action selector="generoChange:" destination="ew0-oA-hbQ" eventType="editingChanged" id="9Xa-cb-jrA"/>
+                                                    <action selector="generoChange:" destination="ew0-oA-hbQ" eventType="editingDidEnd" id="dJn-cL-NvC"/>
                                                 </connections>
                                             </textField>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="*Obligatorio" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="10C-xa-Ar2">
