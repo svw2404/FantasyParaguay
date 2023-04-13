@@ -332,7 +332,7 @@ class ViewControllerRegistro: UIViewController {
             
             //            resetForm()
             
-            let registro = Registro(email: emailTextField, password: contraTextField, genero: generoTextField, fecha_nacimiento: fechaTextField, nro_telefono: numeroTextField, full_name: nombreTextField)
+            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: fechaTextField.text!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
             
             ApiServiceImplementation().enviarRegistro(registro: registro) { result in
                 switch result {
@@ -345,7 +345,8 @@ class ViewControllerRegistro: UIViewController {
 
             UserDefaultManager.setToken(data_registro?.token)
             
-            //abrir perfil
+            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+            self.navigationController?.pushViewController(storyboard, animated: true)
             
         }
     }
