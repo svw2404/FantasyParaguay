@@ -9,34 +9,76 @@ import UIKit
 
 class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableViewDataSource {
     
-    var array = ["holasad", "asdasdd", "fffaff", "Sportivo Trinidense", "fffaff", "ffaafaff"]
+    var arrayResultados = [Partidos]()
     
     
-    
-    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return array.count
-    }
-    
-    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let celda = tableVieww.dequeueReusableCell(withIdentifier: "TableViewCell", for: indexPath) as! TableViewCellResultados
-        
-        celda.team1.text = array[indexPath.row]
-//        celda.team2.text = array[indexPath.row]
-        
-        return celda
-    }
-    
-
     @IBOutlet weak var tableVieww: UITableView!
+    
+    func dia(_ data: String) -> String{
+        var counter = 0
+        var nueva = ""
+        data.forEach{ char in
+            nueva += String(char)
+            counter+=1
+        }
+        nueva = nueva.replacingOccurrences(of: "-", with: "/")
+        nueva = String(nueva.reversed())
+        
+        let mutableString = NSMutableString(string: nueva)
+        
+        mutableString.replaceCharacters(in: NSRange(location: 1, length: 1), with: String(nueva[nueva.index(nueva.startIndex, offsetBy: 0)]))
+        mutableString.replaceCharacters(in: NSRange(location: 0, length: 1), with: String(nueva[nueva.index(nueva.startIndex, offsetBy: 1)]))
+        nueva = String(mutableString)
+        
+        
+        //                nueva = replace(nueva, 1,
+        //                                nueva[nueva.index(nueva.startIndex, offsetBy: 0)])
+        //
+        //                nueva = replace(nueva, 0,
+        //                nueva2[nueva2.index(nueva2.startIndex, offsetBy: 1)])
+        //
+        return nueva
+        
+    }
+    
+    
+    
     
     override func viewDidLoad() {
         super.viewDidLoad()
         tableVieww.register(UINib(nibName: "TableViewCellResultados", bundle: nil), forCellReuseIdentifier: "TableViewCell")
-//DELEGATES
+        //DELEGATES
         tableVieww.delegate = self
         tableVieww.dataSource = self
+        ApiServiceImplementation().getPartidos{ result in
+            self.arrayResultados = result
+            self.tableVieww.reloadData()
+        }
         
-        
+    }
+}
+    
+extension ViewControllerResultados {
+            
+            func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+                return arrayResultados.count
+            }
+            
+            func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+                let celda = tableVieww.dequeueReusableCell(withIdentifier: "TableViewCell", for: indexPath) as! TableViewCellResultados
+                
+                celda.team1.text = arrayResultados[indexPath.row].equipo_local
+                celda.team2.text = arrayResultados[indexPath.row].equipo_visitante
+                celda.team2Score.text = String(arrayResultados[indexPath.row].goles_visitane)
+                celda.scoreTeam1.text = String(arrayResultados[indexPath.row].goles_local)
+                celda.labelFechaPartido.text = dia(arrayResultados[indexPath.row].fecha)
+                
+                return celda
+            }
+            
+            
+        }
+
                 
                 
                 
@@ -57,9 +99,8 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
         
         
         
-    }
 
-}
+
         
                 
 

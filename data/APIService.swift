@@ -53,23 +53,24 @@ struct ApiServiceImplementation {
     }
 
 ///ASDASDASDASDASDASDASDASDASDASD
-//    func getPartidos(completion: @escaping ([Partidos]) -> Void) {
-//        AF.request(baseUrl+"partidos",headers: headers_dict).responseJSON { response in
-//            switch response.result {
-//            case .success(let data):
-//                do {
-//                    let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
-//                    let parsingData = try JSONDecoder().decode([Partidos].self, from: jsonData)
-//                    completion(parsingData)
-//                } catch {
-//                    print("Parsing error: \(error)")
-//                }
-//            case .failure(let error):
-//                print("Error fetching data: \(error.localizedDescription)")
-//            }
-//        }
-//    }
-//
+
+    func getPartidos(completion: @escaping ([Partidos]) -> Void) {
+        AF.request(baseUrl+"partidos",headers: headers_dict).responseJSON { response in
+            switch response.result {
+            case .success(let data):
+                do {
+                    let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
+                    let parsingData = try JSONDecoder().decode([Partidos].self, from: jsonData)
+                    completion(parsingData)
+                } catch {
+                    print("Parsing error: \(error)")
+                }
+            case .failure(let error):
+                print("Error fetching data: \(error.localizedDescription)")
+            }
+        }
+    }
+
     
 ///FIN ASDASDASDASDASDASDASDASDADASDDAS
     
