@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct EmailResponse: Decodable {
+struct EmailResponse: Codable {
     let email: String
 }
 

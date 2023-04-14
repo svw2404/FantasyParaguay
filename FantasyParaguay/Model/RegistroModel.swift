@@ -7,25 +7,23 @@
 
 import Foundation
 
-struct RegistroResponse {
+struct RegistroResponse: Codable {
     let token: String
-    let status: String
-    let user: UserRegistro?
-}
-
-struct UserRegistro: Decodable {
-    let name_surname: String
+    let id: Int
+    let full_name: String
     let fecha_nacimiento: String
     let email: String
-    let nro_celular: String
+    let nro_telefono: String
     let genero: String
 }
 
-struct Registro: Decodable {
-    let name_surname: String
-    let contrasena: String
-    let fecha_nacimiento: String
+struct Registro: Codable {
     let email: String
-    let nro_celular: String
+    let password: String
     let genero: String
+    let fecha_nacimiento: String
+    let nro_telefono: String
+    let full_name: String
 }
+
+

@@ -8,10 +8,18 @@
 import Foundation
 
 
+struct Partidos: Codable {
+    
+    let equipo_local: String
+    let equipo_visitante: String
+    let fecha: String
+    let goles_local: Int
+    let goles_visitane: Int
 
-enum Resultados{
+}
+
+struct Info: Codable {
     
-    
-    
+    //info partido - campos
     
 }

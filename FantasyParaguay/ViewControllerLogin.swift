@@ -6,14 +6,45 @@
 //
 
 import UIKit
+import Lottie
 
 class ViewControllerLogin: UIViewController {
+    var token: String? = nil
+    func ejecutar_lotti(){
+        setupAnimationView()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+        self.resetCampos()
+        //      self.checkFormaValida()
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+        self.navigationController?.pushViewController(storyboard, animated: true)
+        }
+    }
+//TOAST ERROR
+    func toastError(message : String, font: UIFont) {
+            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-100, width: 150, height: 35))
+            toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.6)
+            toastLabel.textColor = UIColor.white
+            toastLabel.font = font
+            toastLabel.textAlignment = .center;
+            toastLabel.text = message
+            toastLabel.alpha = 1.0
+            toastLabel.layer.cornerRadius = 10;
+            toastLabel.clipsToBounds  =  true
+            self.view.addSubview(toastLabel)
+            UIView.animate(withDuration: 1, delay: 0.8, options: .curveEaseOut, animations: {
+                 toastLabel.alpha = 0.0
+            }, completion: {(isCompleted) in
+                toastLabel.removeFromSuperview()
+            })
+        }
+//TOAST ERROR
     
 //    var iconito = UIImageView()
 //    var iconClick: Bool = false
     var isTextSecure = true
-
-
+    var animationView: LottieAnimationView!
+    var data_login: LoginResponse? = nil
+    var lotti = false
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
     @IBOutlet weak var labelCorreoInvalido: UILabel!
@@ -21,12 +52,22 @@ class ViewControllerLogin: UIViewController {
     @IBOutlet weak var btnLogin: UIButton!
     @IBOutlet weak var btnOlvidasteContra: UIButton!
     @IBOutlet weak var toggleContraOutlet: UIButton!
-    
+    func setupAnimationView(){
+                animationView = .init(name: "99833-edupia-loading")
+                animationView.frame = view.frame
+                animationView.contentMode = .scaleAspectFit
+   //             animationView.loopMode = .loop
+                animationView.animationSpeed = 1.0
+                view.addSubview(animationView)
+                animationView.play()
+                
+            }
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        lotti = false
         resetCampos()
         checkFormaValida()
+        
         
 //        INICIO OJITOS CERRADOS Y ABIERTOS CONTRASENA
 //        loginContra.isSecureTextEntry = true
@@ -62,6 +103,8 @@ class ViewControllerLogin: UIViewController {
     
 
     //INICIO VALIDACION CAMPOS
+    
+    
     func resetCampos(){
         btnLogin.isEnabled = false
 
@@ -76,10 +119,39 @@ class ViewControllerLogin: UIViewController {
     }
 
     @IBAction func actionBtnLogin(_ sender: Any) {
-        resetCampos()
-        checkFormaValida()
-        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-        self.navigationController?.pushViewController(storyboard, animated: true)
+        let login = Login(username: loginCorreo.text!, password: loginContra.text!)
+                
+        ApiServiceImplementation().enviarDatosLogin(login: login) { result in
+            switch result {
+            case .success(let response):
+                self.data_login = response
+                self.token = self.data_login?.token
+                print(self.data_login!)
+                print(self.token)
+                if self.token != nil {
+                    UserDefaultManager.setToken(self.token)
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    self.resetCampos()
+                    //      self.checkFormaValida()
+                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                    self.navigationController?.pushViewController(storyboard, animated: true)
+                    }
+                }
+                else{
+                    self.toastError(message: "Datos incorrectos", font: .systemFont(ofSize: 12.0))
+                }
+            case .failure(let error):
+                print("Error fetching data: \(error.localizedDescription)")
+                self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+                self.btnLogin.isEnabled = true
+            }
+        }
+        if !(lotti){
+            setupAnimationView()
+        }
+        
+        
+//fin cargar token
     }
 
     @IBAction func actionCorreo(_ sender: Any) {
