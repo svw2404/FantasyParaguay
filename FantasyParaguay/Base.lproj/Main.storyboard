@@ -954,7 +954,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="eB2-QJ-is8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4364" y="2247"/>
+            <point key="canvasLocation" x="-3970" y="2894"/>
         </scene>
         <!--View Controller Area Personal-->
         <scene sceneID="UPh-kL-N6h">
@@ -1492,7 +1492,6 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </buttonConfiguration>
                                 <connections>
                                     <action selector="actionBtnLogin:" destination="tPT-uc-eQg" eventType="touchUpInside" id="4YD-bK-vXN"/>
-                                    <action selector="lottieBotonAccion:" destination="ew0-oA-hbQ" eventType="touchUpInside" id="Bjp-UA-n8G"/>
                                     <action selector="registrarseAccion:" destination="ew0-oA-hbQ" eventType="touchUpInside" id="hHU-k6-PhD"/>
                                 </connections>
                             </button>

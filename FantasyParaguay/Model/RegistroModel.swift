@@ -25,3 +25,5 @@ struct Registro: Codable {
     let nro_telefono: String
     let full_name: String
 }
+
+
