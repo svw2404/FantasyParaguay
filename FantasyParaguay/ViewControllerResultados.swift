@@ -22,6 +22,7 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
         //DELEGATES
         tableVieww.delegate = self
         tableVieww.dataSource = self
+        
         ApiServiceImplementation().getPartidos{ result in
             self.arrayResultados = result
             self.tableVieww.reloadData()

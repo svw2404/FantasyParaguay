@@ -11,6 +11,7 @@ import Lottie
 
 class ViewControllerRegistro: UIViewController {
     var data_registro: RegistroResponse? = nil
+    var token: String? = nil
     private var animationView: LottieAnimationView!
     
     @IBOutlet weak var nombreTextField: UITextField!
@@ -45,7 +46,7 @@ class ViewControllerRegistro: UIViewController {
     var pickerView = UIPickerView()
     override func viewDidLoad() {
         super.viewDidLoad()
-        //setupAnimationView()
+//        setupAnimationView()
         resetForm()
         checkForValid()
 //        registrarseBoton.isEnabled = true
@@ -62,12 +63,11 @@ class ViewControllerRegistro: UIViewController {
         animationView = .init(name: "76649-checked")
         animationView.frame = view.frame
         animationView.contentMode = .scaleAspectFit
-
         animationView.animationSpeed = 1.0
         view.addSubview(animationView)
         animationView.play()
-        
     }
+    
     func resetForm(){
         registrarseBoton.isEnabled = true
         mailError.isHidden = false
@@ -336,8 +336,9 @@ class ViewControllerRegistro: UIViewController {
             
             //            resetForm()
             
-            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: fechaTextField.text!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
             
+            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: fechaTextField.text!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
+            print(registro)
             ApiServiceImplementation().enviarRegistro(registro: registro) { result in
                 switch result {
                 case .success(let response):
@@ -347,11 +348,18 @@ class ViewControllerRegistro: UIViewController {
                 }
             }
 
-            UserDefaultManager.setToken(data_registro?.token)
+            //cambio
             
-            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-            self.navigationController?.pushViewController(storyboard, animated: true)
             
+            if token != nil{
+                setupAnimationView()
+                UserDefaultManager.setToken(data_registro?.token)
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0){
+                    self.resetForm()
+                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                    self.navigationController?.pushViewController(storyboard, animated: true)
+                }
+            }
         }
     
     @IBAction func toggleVistaAction(_ sender: UIButton) {
