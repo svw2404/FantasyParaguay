@@ -1,26 +1,24 @@
 PODS:
   - Alamofire (5.6.4)
-  - lottie-ios (4.1.3)
   - DropDown (2.3.13)
+  - lottie-ios (4.1.3)
 
 DEPENDENCIES:
   - Alamofire
-  - lottie-ios
   - DropDown
+  - lottie-ios
 
 SPEC REPOS:
   trunk:
     - Alamofire
-    - lottie-ios
     - DropDown
+    - lottie-ios
 
 SPEC CHECKSUMS:
   Alamofire: 4e95d97098eacb88856099c4fc79b526a299e48c
-  lottie-ios: d0954d3150061f662ed0adf96ef98d7421864c47
   DropDown: 8a2116376c1981888557f72ec2ffc9a5e0e456ec
+  lottie-ios: d0954d3150061f662ed0adf96ef98d7421864c47
 
-PODFILE CHECKSUM: 301ad9a9258c3c44ae22cc3b2c1e35c62afe36d6
-PODFILE CHECKSUM: 8e324a39b1b5f0ead3b56ff69783eec9c739d144
-PODFILE CHECKSUM: a044707c06bc260ac592eed8b30a299b898acb9b
+PODFILE CHECKSUM: fafb1ce74c0c4b9134bd3f9a09d62bbda1118010
 
 COCOAPODS: 1.12.0

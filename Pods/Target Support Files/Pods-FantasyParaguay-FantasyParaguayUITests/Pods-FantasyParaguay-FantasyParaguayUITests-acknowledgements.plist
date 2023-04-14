@@ -43,7 +43,6 @@ THE SOFTWARE.
 		</dict>
 		<dict>
 			<key>FooterText</key>
-<<<<<<< HEAD
 			<string>The MIT License (MIT)
 
 Copyright (c) 2014 kevin-hirsch
@@ -69,7 +68,11 @@ SOFTWARE.</string>
 			<string>MIT</string>
 			<key>Title</key>
 			<string>DropDown</string>
-=======
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
 			<string>                                 Apache License
                            Version 2.0, January 2004
                         https://www.apache.org/licenses/
@@ -276,7 +279,6 @@ SOFTWARE.</string>
 			<string>Apache</string>
 			<key>Title</key>
 			<string>lottie-ios</string>
->>>>>>> branchLottie2.0
 			<key>Type</key>
 			<string>PSGroupSpecifier</string>
 		</dict>
