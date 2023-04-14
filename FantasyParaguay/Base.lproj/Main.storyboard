@@ -1087,6 +1087,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <outlet property="labelInicioTemp" destination="AEb-gr-1XQ" id="e4M-ZI-XLd"/>
                         <outlet property="labelMiEquipo" destination="HiV-jn-ejA" id="nrj-wW-wHs"/>
                         <outlet property="labelRanking" destination="zUM-hF-7mC" id="StB-0q-CIv"/>
+                        <outlet property="navgBar" destination="nrB-28-SQt" id="S0u-yl-D01"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="L5h-mf-2vd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>

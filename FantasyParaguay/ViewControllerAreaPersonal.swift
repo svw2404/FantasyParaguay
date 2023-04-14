@@ -14,8 +14,10 @@ class ViewControllerAreaPersonal: UIViewController {
     @IBOutlet weak var labelInicioTemp: UILabel!
     @IBOutlet weak var labelRanking: UILabel!
     @IBOutlet weak var buttonCerrarSes: UIButton!
+    @IBOutlet weak var navgBar: UINavigationItem!
     override func viewDidLoad() {
         super.viewDidLoad()
+        navgBar.hidesBackButton = true
 
         // Do any additional setup after loading the view.
     }
@@ -25,5 +27,5 @@ class ViewControllerAreaPersonal: UIViewController {
         let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
         self.navigationController?.pushViewController(storyboard, animated: true)
     }
-    
+
 }

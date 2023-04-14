@@ -10,6 +10,15 @@ import Lottie
 
 class ViewControllerLogin: UIViewController {
     var token: String? = nil
+    func ejecutar_lotti(){
+        setupAnimationView()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+        self.resetCampos()
+        //      self.checkFormaValida()
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+        self.navigationController?.pushViewController(storyboard, animated: true)
+        }
+    }
 //TOAST ERROR
     func toastError(message : String, font: UIFont) {
             let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-100, width: 150, height: 35))
@@ -35,7 +44,7 @@ class ViewControllerLogin: UIViewController {
     var isTextSecure = true
     var animationView: LottieAnimationView!
     var data_login: LoginResponse? = nil
-
+    var lotti = false
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
     @IBOutlet weak var labelCorreoInvalido: UILabel!
@@ -43,10 +52,19 @@ class ViewControllerLogin: UIViewController {
     @IBOutlet weak var btnLogin: UIButton!
     @IBOutlet weak var btnOlvidasteContra: UIButton!
     @IBOutlet weak var toggleContraOutlet: UIButton!
-    
+    func setupAnimationView(){
+                animationView = .init(name: "99833-edupia-loading")
+                animationView.frame = view.frame
+                animationView.contentMode = .scaleAspectFit
+   //             animationView.loopMode = .loop
+                animationView.animationSpeed = 1.0
+                view.addSubview(animationView)
+                animationView.play()
+                
+            }
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        lotti = false
         resetCampos()
         checkFormaValida()
         
@@ -85,16 +103,7 @@ class ViewControllerLogin: UIViewController {
     
 
     //INICIO VALIDACION CAMPOS
-    func setupAnimationView(){
-                animationView = .init(name: "76649-checked")
-                animationView.frame = view.frame
-                animationView.contentMode = .scaleAspectFit
-    //            animationView.loopMode = .loop
-                animationView.animationSpeed = 2.0
-                view.addSubview(animationView)
-                animationView.play()
-                
-            }
+    
     
     func resetCampos(){
         btnLogin.isEnabled = false
@@ -120,7 +129,13 @@ class ViewControllerLogin: UIViewController {
                 print(self.data_login!)
                 print(self.token)
                 if self.token != nil {
-                    ejecutar_lotti(true)
+                    UserDefaultManager.setToken(self.token)
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                    self.resetCampos()
+                    //      self.checkFormaValida()
+                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                    self.navigationController?.pushViewController(storyboard, animated: true)
+                    }
                 }
                 else{
                     self.toastError(message: "Datos incorrectos", font: .systemFont(ofSize: 12.0))
@@ -131,17 +146,11 @@ class ViewControllerLogin: UIViewController {
                 self.btnLogin.isEnabled = true
             }
         }
-        
-        func ejecutar_lotti(_ bool: Bool){
+        if !(lotti){
             setupAnimationView()
-            UserDefaultManager.setToken(self.token)
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-            self.resetCampos()
-            //      self.checkFormaValida()
-            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-            self.navigationController?.pushViewController(storyboard, animated: true)
-            }
         }
+        
+        
 //fin cargar token
     }
 

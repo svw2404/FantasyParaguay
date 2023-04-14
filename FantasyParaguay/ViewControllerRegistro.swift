@@ -57,7 +57,7 @@ class ViewControllerRegistro: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
-//        setupAnimationView()
+   
         resetForm()
         checkForValid()
 //        registrarseBoton.isEnabled = true
@@ -71,7 +71,7 @@ class ViewControllerRegistro: UIViewController {
         
     }
     func setupAnimationView(){
-        animationView = .init(name: "76649-checked")
+        animationView = .init(name: "99833-edupia-loading")
         animationView.frame = view.frame
         animationView.contentMode = .scaleAspectFit
         animationView.animationSpeed = 1.0
@@ -357,13 +357,8 @@ class ViewControllerRegistro: UIViewController {
                     print(self.data_registro!)
                     print(self.token)
                     if self.token != nil{
-                        
-                        UserDefaultManager.setToken(self.data_registro?.token)
-                        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0){
-                            self.resetForm()
-                            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-                            self.navigationController?.pushViewController(storyboard, animated: true)
-                        }
+                        UserDefaultManager.setToken(self.token)
+                        self.ejecutar_lotti()
                     }
                 case .failure(let error):
                     print("Error fetching data: \(error.localizedDescription)")
@@ -403,9 +398,9 @@ class ViewControllerRegistro: UIViewController {
     
     extension ViewControllerRegistro: UIPickerViewDelegate, UIPickerViewDataSource{
         
-        func ejecutar_lotti(_ bool: Bool){
+        func ejecutar_lotti(){
             setupAnimationView()
-            UserDefaultManager.setToken(self.token)
+            
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
             let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
             self.navigationController?.pushViewController(storyboard, animated: true)
