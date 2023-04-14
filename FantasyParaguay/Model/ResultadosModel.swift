@@ -17,3 +17,9 @@ struct Partidos: Codable {
     let goles_visitane: Int
 
 }
+
+struct Info: Codable {
+    
+    //info partido - campos
+    
+}

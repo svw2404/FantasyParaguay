@@ -73,13 +73,13 @@ class UserDefaultManager{
             return nil
         }
 
-        static func setID(_ msg: String?) {
+        static func setPlayerID(_ msg: String?) {
             if let id = msg {
                 set("ID", value: id)
             }
         }
 
-        static func getID() -> String {
+        static func getPlayerID() -> String {
             return getString("ID")
         }
 
