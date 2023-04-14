@@ -7,8 +7,9 @@
 
 import UIKit
 
-class TableViewCellResultados: UITableViewCell {
 
+class TableViewCellResultados: UITableViewCell {
+    
     @IBOutlet weak var labelFinal: UILabel!
     @IBOutlet weak var labelFechaPartido: UILabel!
     @IBOutlet weak var team1: UILabel!
@@ -22,7 +23,7 @@ class TableViewCellResultados: UITableViewCell {
     @IBOutlet weak var stackGral: UIStackView!
     override func awakeFromNib() {
         super.awakeFromNib()
-        // Initialization code
+       
     }
 
     override func setSelected(_ selected: Bool, animated: Bool) {
@@ -31,8 +32,13 @@ class TableViewCellResultados: UITableViewCell {
         self.stackfinal.isLayoutMarginsRelativeArrangement = true
         
         self.stackGral.layer.cornerRadius = 10
+        
     }
     
-    @IBAction func actionMasInfo(_ sender: UIButton) {
-    }
+    
+    /*@IBAction func actionMasInfo(_ sender: UIButton) {
+        
+        ViewControllerResultados.pasar_pagina(true)
+    
+    }*/
 }
