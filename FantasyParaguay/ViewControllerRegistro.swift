@@ -336,7 +336,7 @@ class ViewControllerRegistro: UIViewController {
             
             //            resetForm()
             
-            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: fechaTextField.text!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
+            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: convertirFecha(from: fechaTextField.text!)!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
             
             ApiServiceImplementation().enviarRegistro(registro: registro) { result in
                 switch result {
@@ -353,6 +353,19 @@ class ViewControllerRegistro: UIViewController {
             self.navigationController?.pushViewController(storyboard, animated: true)
             
         }
+    
+    
+    func convertirFecha(from dateString: String) -> String? {
+        let dateFormatter = DateFormatter()
+        dateFormatter.dateFormat = "dd-MM-yyyy"
+        guard let date = dateFormatter.date(from: dateString) else {
+            return nil
+        }
+        dateFormatter.dateFormat = "yyyy-MM-dd"
+        return dateFormatter.string(from: date)
+    }
+
+    
     
     @IBAction func toggleVistaAction(_ sender: UIButton) {
         if contraTextField.isSecureTextEntry{

@@ -119,26 +119,28 @@ class ViewControllerLogin: UIViewController {
                 self.token = self.data_login?.token
                 print(self.data_login!)
                 print(self.token)
+                if self.token != nil {
+                    ejecutar_lotti(true)
+                }
+                else{
+                    self.toastError(message: "Datos incorrectos", font: .systemFont(ofSize: 12.0))
+                }
             case .failure(let error):
                 print("Error fetching data: \(error.localizedDescription)")
+                self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+                self.btnLogin.isEnabled = true
             }
         }
         
-//cargar el token
-        
-        
-        if token != nil {
+        func ejecutar_lotti(_ bool: Bool){
             setupAnimationView()
-            UserDefaultManager.setToken(token)
+            UserDefaultManager.setToken(self.token)
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-                self.resetCampos()
-                //      self.checkFormaValida()
-                let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-                self.navigationController?.pushViewController(storyboard, animated: true)
+            self.resetCampos()
+            //      self.checkFormaValida()
+            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+            self.navigationController?.pushViewController(storyboard, animated: true)
             }
-        }
-        else{
-            self.toastError(message: "Datos incorrectos", font: .systemFont(ofSize: 12.0))
         }
 //fin cargar token
     }

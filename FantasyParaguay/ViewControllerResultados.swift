@@ -12,7 +12,11 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
     var arrayResultados = [Partidos]()
     
     
+
+    
     @IBOutlet weak var tableVieww: UITableView!
+    
+    
     
     
     
@@ -26,6 +30,10 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
             self.arrayResultados = result
             self.tableVieww.reloadData()
         }
+        
+        
+        
+        
         
     }
 }
@@ -54,6 +62,7 @@ extension ViewControllerResultados {
                 //
                 //                nueva = replace(nueva, 0,
                 //                nueva2[nueva2.index(nueva2.startIndex, offsetBy: 1)])
+                
                 let array = Array(nueva)
                 nueva = ""
                 for i in 0...4 {
@@ -73,12 +82,20 @@ extension ViewControllerResultados {
                 celda.team2Score.text = String(arrayResultados[indexPath.row].goles_visitane)
                 celda.scoreTeam1.text = String(arrayResultados[indexPath.row].goles_local)
                 celda.labelFechaPartido.text = dia(arrayResultados[indexPath.row].fecha)
-                
+                celda.buttonMasInfo.addTarget(self, action: #selector(verMasAction(sender:)), for: .touchUpInside)
                 return celda
             }
-            
-            
-        }
+    
+            @objc func verMasAction(sender: UIButton){
+               // navegar
+                DispatchQueue.main.async {
+                    self.performSegue(withIdentifier: "viewControllerInfoPartido", sender: self)
+                }
+            }
+        
+    
+    
+}
 
     
                 
