@@ -10,6 +10,7 @@ import Foundation
 import Lottie	
 
 class ViewControllerRegistro: UIViewController {
+    
     var data_registro: RegistroResponse? = nil
     var token: String? = nil
     private var animationView: LottieAnimationView!
@@ -42,10 +43,20 @@ class ViewControllerRegistro: UIViewController {
     @IBOutlet weak var generoTextField: UITextField!
     @IBOutlet weak var fechaTextField: UITextField!
     @IBOutlet weak var toggleVista: UIButton!
-    let sexo = ["Masculino","Femenino","No especificar"]
+    let sexo = ["Masculino","Femenino"]
+    
+    func sexo(_ data: String) -> String{
+        if data == "Masculino"{
+            return "hombre"
+        }
+        else{
+            return "mujer"
+        }
+    }
     var pickerView = UIPickerView()
     override func viewDidLoad() {
         super.viewDidLoad()
+        
 //        setupAnimationView()
         resetForm()
         checkForValid()
@@ -118,7 +129,7 @@ class ViewControllerRegistro: UIViewController {
     func NacDatePicker(){
         let datePicker = UIDatePicker()
         _ = #"^(0?[1-9]|[12][0-9]|3[01])/(0?[1-9]|1[0-2])/(19|20)\d{2}$"#
-        //datePicker.maximumDate = Optional(Date())
+        datePicker.maximumDate = Optional(Date())
         
         datePicker.datePickerMode = .date
         datePicker.addTarget(self, action: #selector(dateChangeDate(datePicker:)), for: UIControl.Event.valueChanged)
@@ -224,8 +235,8 @@ class ViewControllerRegistro: UIViewController {
             checkForValid()
         }
     func contraInvalida(_ value: String) -> String?{
-        if value.count < 4{
-            return "La contraseña debe contener por lo menos 4 digitos"
+        if value.count < 8{
+            return "La contraseña debe contener por lo menos 8 digitos"
         }
         if containDigit(value){
             return "La contraseña debe contener por lo menos 1 número"
@@ -336,12 +347,24 @@ class ViewControllerRegistro: UIViewController {
             
             //            resetForm()
             
-            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: generoTextField.text!, fecha_nacimiento: convertirFecha(from: fechaTextField.text!)!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
-            
+            let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: sexo(generoTextField.text!), fecha_nacimiento: convertirFecha(from: fechaTextField.text!)!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
+
             ApiServiceImplementation().enviarRegistro(registro: registro) { result in
                 switch result {
                 case .success(let response):
                     self.data_registro = response
+                    self.token = self.data_registro?.token
+                    print(self.data_registro!)
+                    print(self.token)
+                    if self.token != nil{
+                        
+                        UserDefaultManager.setToken(self.data_registro?.token)
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0){
+                            self.resetForm()
+                            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                            self.navigationController?.pushViewController(storyboard, animated: true)
+                        }
+                    }
                 case .failure(let error):
                     print("Error fetching data: \(error.localizedDescription)")
                 }
@@ -350,15 +373,7 @@ class ViewControllerRegistro: UIViewController {
             //cambio
             
             
-            if token != nil{
-                setupAnimationView()
-                UserDefaultManager.setToken(data_registro?.token)
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.0){
-                    self.resetForm()
-                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-                    self.navigationController?.pushViewController(storyboard, animated: true)
-                }
-            }
+            
         }
     
     
@@ -387,6 +402,17 @@ class ViewControllerRegistro: UIViewController {
 }
     
     extension ViewControllerRegistro: UIPickerViewDelegate, UIPickerViewDataSource{
+        
+        func ejecutar_lotti(_ bool: Bool){
+            setupAnimationView()
+            UserDefaultManager.setToken(self.token)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+            self.navigationController?.pushViewController(storyboard, animated: true)
+            }
+        }
+        
+        
         func numberOfComponents(in pickerView: UIPickerView) -> Int {
             return 1
         }
