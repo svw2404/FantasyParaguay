@@ -7,6 +7,7 @@ target 'FantasyParaguay' do
 
   # Pods for FantasyParaguay
   pod 'Alamofire'
+  pod 'DropDown'
   pod 'lottie-ios'
 
 

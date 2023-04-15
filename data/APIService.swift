@@ -35,8 +35,8 @@ struct ApiServiceImplementation {
         return Session(configuration: configuration)
     }()
     
-    func getJugadores(completion: @escaping ([Jugadores]) -> Void) {
-        AF.request(baseUrl+"jugadores",headers: headers_dict).responseJSON { response in
+    func getJugadores(posicion: String, precio:String, completion: @escaping ([Jugadores]) -> Void) {
+        AF.request(baseUrl+"jugadores/?" + posicion + precio,headers: headers_dict).responseJSON { response in
             switch response.result {
             case .success(let data):
                 do {

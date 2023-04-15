@@ -18,6 +18,7 @@ struct Jugadores: Codable {
     let altura: String
     let nacionalidad: String
     let precio: Int
+    let equipo: String?
     
 }
 

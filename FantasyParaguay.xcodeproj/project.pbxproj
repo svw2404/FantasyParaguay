@@ -40,6 +40,9 @@
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
 		C918B0BBE6C030D65EA5E779 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */; };
 		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
+		F6FFB53D29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */; };
+		F6FFB54029E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */; };
+		F6FFB54129E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib in Resources */ = {isa = PBXBuildFile; fileRef = F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -103,6 +106,9 @@
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
 		C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay_FantasyParaguayUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerInfoJuego.swift; sourceTree = "<group>"; };
+		F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerBuscarJugadores.swift; sourceTree = "<group>"; };
+		F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCellBuscarJugadores.swift; sourceTree = "<group>"; };
+		F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TableViewCellBuscarJugadores.xib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -182,9 +188,7 @@
 				0B205E5C29D6289900FBBA49 /* ViewControllerPerfil.swift */,
 				F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */,
 				B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */,
-				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 				0B813E9E29D5E72600C51385 /* LaunchScreen.storyboard */,
-				0B813EA129D5E72600C51385 /* Info.plist */,
 				0BA8F3EA29DBD0A700393D67 /* ViewControllerRecuperarContra.swift */,
 				0BA8F3E829D74C1B00393D67 /* ViewControllerLogin.swift */,
 				0BA8F3E629D73B0B00393D67 /* ViewControllerAreaPersonal.swift */,
@@ -192,6 +196,11 @@
 				0B770A5E29E5B28E00049CBA /* TableViewCellResultados.swift */,
 				0B770A5F29E5B28E00049CBA /* TableViewCellResultados.xib */,
 				54E0730329E5DEE9009E5712 /* ViewControllerInfoPartido.swift */,
+				F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */,
+				F6FFB53E29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift */,
+				F6FFB53F29E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib */,
+				0B813EA129D5E72600C51385 /* Info.plist */,
+				0B813E9C29D5E72600C51385 /* Assets.xcassets */,
 			);
 			path = FantasyParaguay;
 			sourceTree = "<group>";
@@ -356,6 +365,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F6FFB54129E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib in Resources */,
 				0B813EA029D5E72600C51385 /* LaunchScreen.storyboard in Resources */,
 				0B770A6129E5B28E00049CBA /* TableViewCellResultados.xib in Resources */,
 				0B813E9D29D5E72600C51385 /* Assets.xcassets in Resources */,
@@ -502,6 +512,7 @@
 				0BA8F3E729D73B0C00393D67 /* ViewControllerAreaPersonal.swift in Sources */,
 				B7A513E229E7290900C655B1 /* Constants.swift in Sources */,
 				B7A513D129E5B88D00C655B1 /* APIService.swift in Sources */,
+				F6FFB54029E5ED7000EB85B3 /* TableViewCellBuscarJugadores.swift in Sources */,
 				0B205E5629D626C200FBBA49 /* ViewControllerResultados.swift in Sources */,
 				0B205E5A29D6276B00FBBA49 /* PerfilModel.swift in Sources */,
 				B7A513E029E724A100C655B1 /* UserDefaultManager.swift in Sources */,
@@ -510,6 +521,7 @@
 				0B205E5D29D6289900FBBA49 /* ViewControllerPerfil.swift in Sources */,
 				B7A513D529E5E28E00C655B1 /* RegistroModel.swift in Sources */,
 				0B205E5829D6275100FBBA49 /* ResultadosModel.swift in Sources */,
+				F6FFB53D29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -685,13 +697,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 4HUQRQP3X4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -700,7 +713,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParaguay;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -714,13 +727,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 4HUQRQP3X4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -729,7 +743,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParaguay;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
