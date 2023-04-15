@@ -35,8 +35,8 @@ struct ApiServiceImplementation {
         return Session(configuration: configuration)
     }()
     
-    func getJugadores(completion: @escaping ([Jugadores]) -> Void) {
-        AF.request(baseUrl+"jugadores",headers: headers_dict).responseJSON { response in
+    func getJugadores(posicion: String, precio:String, completion: @escaping ([Jugadores]) -> Void) {
+        AF.request(baseUrl+"jugadores/?" + posicion + precio,headers: headers_dict).responseJSON { response in
             switch response.result {
             case .success(let data):
                 do {
@@ -180,12 +180,16 @@ struct ApiServiceImplementation {
     
     
     
-    func postCambiarPass(authorization: String, password: Password, completion: @escaping (Result<Status, Error>) -> Void) {
+    func postCambiarPass(password: Password, token: String?, completion: @escaping (Result<Status, Error>) -> Void) {
             let url = URL(string: baseUrl+"")!
             var request = URLRequest(url: url)
             request.httpMethod = "POST"
-            request.allHTTPHeaderFields = headers
-            request.addValue(authorization, forHTTPHeaderField: "Authorization")
+            var header_token = headers
+        if token != nil{
+            header_token["Authorization"] = "Token " + token!
+            request.allHTTPHeaderFields = header_token
+            //request.addValue(token, forHTTPHeaderField: "Authorization")
+        }
             let jsonData = try! JSONEncoder().encode(password)
             request.httpBody = jsonData
 

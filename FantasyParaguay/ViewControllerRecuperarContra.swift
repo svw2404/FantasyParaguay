@@ -9,7 +9,10 @@ import UIKit
 import Lottie
 
 class ViewControllerRecuperarContra: UIViewController {
-
+    
+    var data_password: Status? = nil
+    var password: Password? = nil
+    
     @IBOutlet weak var textFieldCel: UITextField!
     @IBOutlet weak var labelCelIncorrecto: UILabel!
     @IBOutlet weak var textFieldContraNueva: UITextField!
@@ -55,6 +58,20 @@ class ViewControllerRecuperarContra: UIViewController {
     }
 
     @IBAction func actionBtnConfirmar(_ sender: Any) {
+        
+        UserDefaultManager.setToken("e1e82863eef5f3bca8dd0eb8d7a84734e103a6b6")
+        
+        password = Password(old_password: "" /* aca tendria que ir la contraseña vieja */, password: textFieldContraNueva.text!)
+        
+        ApiServiceImplementation().postCambiarPass(password: password!, token: UserDefaultManager.getToken()) { result in
+            switch result {
+            case .success(let response):
+                self.data_password = response
+            case .failure(let error):
+                print("Error fetching data: \(error.localizedDescription)")
+            }
+        }
+        
         setupAnimationView()
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
                     self.resetCampos()
