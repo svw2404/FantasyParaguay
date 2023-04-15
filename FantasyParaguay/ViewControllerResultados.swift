@@ -83,6 +83,32 @@ extension ViewControllerResultados {
                 celda.team2Score.text = String(arrayResultados[indexPath.row].goles_visitane)
                 celda.scoreTeam1.text = String(arrayResultados[indexPath.row].goles_local)
                 celda.labelFechaPartido.text = dia(arrayResultados[indexPath.row].fecha)
+                
+                
+                
+                if let url = URL(string: arrayResultados[indexPath.row].equipo_local_imagen) {
+                    DispatchQueue.global().async {
+                        if let data = try? Data(contentsOf: url),
+                           let image = UIImage(data: data) {
+                            DispatchQueue.main.async {
+                                celda.team1Icon.image = image
+                            }
+                        }
+                    }
+                }
+                
+                if let url = URL(string: arrayResultados[indexPath.row].equipo_visitante_imagen) {
+                    DispatchQueue.global().async {
+                        if let data = try? Data(contentsOf: url),
+                           let image = UIImage(data: data) {
+                            DispatchQueue.main.async {
+                                celda.team2Icon.image = image
+                            }
+                        }
+                    }
+                }
+                
+                celda.team1Icon
                 celda.buttonMasInfo.addTarget(self, action: #selector(verMasAction(sender:)), for: .touchUpInside)
                 return celda
             }

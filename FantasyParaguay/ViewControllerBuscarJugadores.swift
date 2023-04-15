@@ -9,7 +9,7 @@ import UIKit
 import DropDown
 
 class ViewControllerBuscarJugadores: UIViewController {
-
+    var objeto_jugador: Jugadores? = nil
     @IBOutlet weak var vwDropDownPosicion: UIView!
     @IBOutlet weak var lblPosicion: UILabel!
     @IBOutlet weak var btnPosicion: UIButton!
@@ -136,5 +136,47 @@ extension ViewControllerBuscarJugadores: UITableViewDataSource, UITableViewDeleg
         return cell
     }
     
+    func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
+        let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
+        
+        objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
+                                       id: data[indexPath.row].id,
+                                       id_api: data[indexPath.row].id_api,
+                                       nombre_abreviado: data[indexPath.row].nombre_abreviado,
+                                       nombre: data[indexPath.row].nombre,
+                                       apellido: data[indexPath.row].apellido,
+                                       posicion: data[indexPath.row].posicion,
+                                       peso: data[indexPath.row].peso,
+                                       altura: data[indexPath.row].altura,
+                                       foto: data[indexPath.row].foto,
+                                       foto_image: data[indexPath.row].foto_image,
+                                       nacionalidad: data[indexPath.row].nacionalidad,
+                                       fecha_nacimiento: data[indexPath.row].fecha_nacimiento,
+                                       precio: data[indexPath.row].precio,
+                                       lesionado: data[indexPath.row].lesionado
+        )
+        
+        /*
+        "id": 1,
+            "equipo": "Olimpia",
+            "id_api": 111,
+            "nombre_abreviado": "G. Olveira",
+            "nombre": "Gastón Hernán",
+            "apellido": "Olveira Echeverría",
+            "posicion": "POR",
+            "peso": "81.00",
+            "altura": "1.81",
+            "foto": null,
+            "foto_image": "http://192.168.16.90:3000/1.-GASTON-OLVEIRA.png",
+            "nacionalidad": "Uruguay",
+            "fecha_nacimiento": "1993-04-21",
+            "precio": 1000,
+            "lesionado": null
+        */
+        
+        
+        //performSegue(withIdentifier: "irPlantilla", sender: self)
+        
+    }
 }
 

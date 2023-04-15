@@ -15,7 +15,8 @@ struct Partidos: Codable {
     let fecha: String
     let goles_local: Int
     let goles_visitane: Int
-
+    let equipo_local_imagen: String
+    let equipo_visitante_imagen: String
 }
 
 struct Info: Codable {
