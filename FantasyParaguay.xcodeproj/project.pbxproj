@@ -33,7 +33,6 @@
 		5574307A29EB2EC60031CC1A /* Pods_FantasyParaguay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B6A2A1F19D66EE2786206ED /* Pods_FantasyParaguay.framework */; };
 		5574307B29EB2ECE0031CC1A /* FantasyParaguayUITests.xctest in Resources */ = {isa = PBXBuildFile; fileRef = 0B813EB029D5E72600C51385 /* FantasyParaguayUITests.xctest */; };
 		5574307C29EB2ED10031CC1A /* FantasyParaguayTests.xctest in Resources */ = {isa = PBXBuildFile; fileRef = 0B813EA629D5E72600C51385 /* FantasyParaguayTests.xctest */; };
-		5574307D29EB2ED50031CC1A /* FantasyParaguay.app in Resources */ = {isa = PBXBuildFile; fileRef = 0B813E9029D5E72500C51385 /* FantasyParaguay.app */; };
 		B7A513D129E5B88D00C655B1 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513D029E5B88D00C655B1 /* APIService.swift */; };
 		B7A513D329E5BC7600C655B1 /* BuscarJugadoresModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513D229E5BC7600C655B1 /* BuscarJugadoresModel.swift */; };
 		B7A513D529E5E28E00C655B1 /* RegistroModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513D429E5E28E00C655B1 /* RegistroModel.swift */; };
@@ -397,7 +396,6 @@
 			files = (
 				F6FFB54129E5ED7000EB85B3 /* TableViewCellBuscarJugadores.xib in Resources */,
 				0B813EA029D5E72600C51385 /* LaunchScreen.storyboard in Resources */,
-				5574307D29EB2ED50031CC1A /* FantasyParaguay.app in Resources */,
 				0B770A6129E5B28E00049CBA /* TableViewCellResultados.xib in Resources */,
 				0B813E9D29D5E72600C51385 /* Assets.xcassets in Resources */,
 				0B813E9B29D5E72500C51385 /* Main.storyboard in Resources */,
@@ -796,7 +794,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4HUQRQP3X4;
+				DEVELOPMENT_TEAM = 7XYQRT6W4L;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -809,7 +807,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
+				PRODUCT_BUNDLE_IDENTIFIER = ssdfdfvsdfgsvcxxxasxs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -826,7 +824,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4HUQRQP3X4;
+				DEVELOPMENT_TEAM = 7XYQRT6W4L;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FantasyParaguay/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -839,7 +837,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.FantasyParagua;
+				PRODUCT_BUNDLE_IDENTIFIER = ssdfdfvsdfgsvcxxxasxs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
