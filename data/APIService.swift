@@ -122,7 +122,7 @@ struct ApiServiceImplementation {
     
     
     func enviarRegistro(registro: Registro, completion: @escaping (Result<RegistroResponse, Error>) -> Void) {
-            let url = URL(string: baseUrl+"auth/registro/")!
+            let url = URL(string: baseUrl+"auth/registro")!
             var request = URLRequest(url: url)
             request.httpMethod = "POST"
             request.allHTTPHeaderFields = headers

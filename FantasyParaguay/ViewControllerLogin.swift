@@ -53,13 +53,18 @@ class ViewControllerLogin: UIViewController {
     @IBOutlet weak var btnOlvidasteContra: UIButton!
     @IBOutlet weak var toggleContraOutlet: UIButton!
     func setupAnimationView(){
+        let screenSize = UIScreen.main.bounds.size
                 animationView = .init(name: "99833-edupia-loading")
-                animationView.frame = view.frame
+//                animationView.frame = view.frame
                 animationView.contentMode = .scaleAspectFit
    //             animationView.loopMode = .loop
                 animationView.animationSpeed = 1.0
                 view.addSubview(animationView)
                 animationView.play()
+        animationView.frame = CGRect(x: 0, y: 0, width: 200, height: 200)
+        let centerX = screenSize.width/2 - animationView.frame.width/2
+        let centerY = screenSize.height/2 - animationView.frame.height/2
+        animationView.frame.origin = CGPoint(x: centerX, y: centerY)
                 
             }
     override func viewDidLoad() {
