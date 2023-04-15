@@ -108,7 +108,6 @@ extension ViewControllerResultados {
                     }
                 }
                 
-                celda.team1Icon
                 celda.buttonMasInfo.addTarget(self, action: #selector(verMasAction(sender:)), for: .touchUpInside)
                 return celda
             }
