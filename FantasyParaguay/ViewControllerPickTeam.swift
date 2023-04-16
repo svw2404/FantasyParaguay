@@ -16,6 +16,8 @@ class ViewControllerPickTeam: UIViewController {
     }
     
     var flag = 0;
+    // GESTURES ELEMENTSCan 
+    
     
     // TITULARES
     @IBOutlet weak var goalkeeperTitular: UIStackView!
@@ -55,6 +57,20 @@ class ViewControllerPickTeam: UIViewController {
     var midfielderCounter = 3
     var strikerCounter = 3
     
+    func disableGestureTitulares(){
+        stackViewArqueroTitular.isUserInteractionEnabled = false
+        stackViewDefensasTitulares.isUserInteractionEnabled = false
+        stackViewMidfieldersTitulares.isUserInteractionEnabled = false
+        stackViewStrikersTitulares.isUserInteractionEnabled = false
+    }
+    
+    func enableGestureTitulares(){
+        stackViewArqueroTitular.isUserInteractionEnabled = true
+        stackViewDefensasTitulares.isUserInteractionEnabled = true
+        stackViewMidfieldersTitulares.isUserInteractionEnabled = true
+        stackViewStrikersTitulares.isUserInteractionEnabled = true
+    }
+    
     @IBAction func goalkeeperTitular(_ sender: Any) {
         print("gk titular")
         flag += 1
@@ -63,6 +79,7 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(goalkeeperTitular)
+            disableGestureTitulares()
         }
         print(flag)
         //var primerJugadorPresionado = getJugador()
@@ -91,6 +108,7 @@ class ViewControllerPickTeam: UIViewController {
             goalkeeperSuplente = temp */
             //goalkeeperSuplente = temp
             flag = 0
+            enableGestureTitulares()
         }
     }
     
@@ -101,6 +119,7 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(defense1Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
@@ -113,7 +132,8 @@ class ViewControllerPickTeam: UIViewController {
 //            temp = goalkeeperTitular
 //            goalkeeperTitular = goalkeeperSuplente
 //            goalkeeperSuplente = temp
-            /*goalkeeperTitular.addSubview(goalkeeperSuplente)// goalkeeperSuplente
+            /*goalkeeperTitular.addSubview(goalkee
+             perSuplente)// goalkeeperSuplente
             goalkeeperSuplente = temp*/
             
             //stackViewSuplentes.addSubview(goalkeeperTitular)
@@ -126,6 +146,7 @@ class ViewControllerPickTeam: UIViewController {
             goalkeeperSuplente = temp */
             //goalkeeperSuplente = temp
             flag = 0
+            enableGestureTitulares()
         }
 
     }
@@ -136,12 +157,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(defense2Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &defense2Titular, posicion)
             flag = 0
+            enableGestureTitulares()
         }
 
 
@@ -154,13 +177,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(defense3Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &defense3Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -172,13 +196,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(defense4Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &defense4Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
     }
     
@@ -189,13 +214,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(midfielder1Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &midfielder1Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -207,13 +233,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(midfielder2Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &midfielder2Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -225,13 +252,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(midfielder3Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &midfielder3Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -243,13 +271,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(striker1Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &striker1Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -261,13 +290,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(striker2Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &striker2Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -279,13 +309,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(striker3Titular)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &striker3Titular, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
     }
     
@@ -297,6 +328,7 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(goalkeeperSuplente)
+            disableGestureTitulares()
         }
         if(flag == 2){
             //temp = goalkeeperTitular
@@ -339,6 +371,7 @@ class ViewControllerPickTeam: UIViewController {
             goalkeeperTitular.removeFromSuperview()*/
             //goalkeeperSuplente = temp
             flag = 0
+            enableGestureTitulares()
         }
     }
     
@@ -349,13 +382,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(defense5Suplente)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &defense5Suplente, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -367,13 +401,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(midfielder4Suplente)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &midfielder4Suplente, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
     }
@@ -385,13 +420,14 @@ class ViewControllerPickTeam: UIViewController {
         if(flag == 1){
             setPosicion(posicion)
             setJugador(midfielder5Suplente)
+            disableGestureTitulares()
         }
         print(flag)
         if(flag == 2){
             var primerJugadorPresionado = getJugador()
             switchPlayers(&primerJugadorPresionado, &midfielder5Suplente, posicion)
             flag = 0
-        
+            enableGestureTitulares()
         }
 
 
@@ -472,7 +508,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador2)
-                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
@@ -528,7 +564,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewStrikersTitulares.addArrangedSubview(jugador2)
-                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
@@ -598,7 +634,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewStrikersTitulares.addArrangedSubview(jugador2)
-                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
             } else if posicion == "def" {
@@ -666,7 +702,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewDefensasTitulares.addArrangedSubview(jugador2)
-                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
@@ -737,7 +773,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador2)
-                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
             } else if posicion == "def" {
@@ -792,7 +828,7 @@ class ViewControllerPickTeam: UIViewController {
                          */
                     }
                     stackViewDefensasTitulares.addArrangedSubview(jugador2)
-                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillEqually
+                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillProportionally
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
                 
