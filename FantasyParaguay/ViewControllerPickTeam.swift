@@ -16,8 +16,15 @@ class ViewControllerPickTeam: UIViewController {
     }
     
     var flag = 0;
-    // GESTURES ELEMENTSCan 
+    // Constraints para actualizar programaticamente
+    @IBOutlet weak var constraintIzquierdaMidfielder: NSLayoutConstraint!
     
+    @IBOutlet weak var constraintIzquierdaStriker: NSLayoutConstraint!
+    @IBOutlet weak var constraintDerechaStriker: NSLayoutConstraint!
+    @IBOutlet weak var constraintDerechaMidfielder: NSLayoutConstraint!
+    
+    @IBOutlet weak var constraintDerechaDefender: NSLayoutConstraint!
+    @IBOutlet weak var constraintIzquierdaDefender: NSLayoutConstraint!
     
     // TITULARES
     @IBOutlet weak var goalkeeperTitular: UIStackView!
@@ -42,6 +49,8 @@ class ViewControllerPickTeam: UIViewController {
     @IBOutlet weak var midfielder5Suplente: UIStackView!
     
     var temp = UIStackView()
+    let constantConstraint = CGFloat(45)
+    let constantConstraintResta = CGFloat(20)
 
     // STACKVIEWS
     @IBOutlet weak var stackViewArqueroTitular: UIStackView!
@@ -445,8 +454,10 @@ class ViewControllerPickTeam: UIViewController {
             jugador = jugador2
             jugador2 = temp*/
             
-        } else if getPosicion() == "def" && (posicion == "mid" || posicion == "str" || posicion == "def") {
+        } else if getPosicion() == "def" && posicion != "arq" {
             stackViewDefensasTitulares.removeArrangedSubview(jugador)
+            constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant + constantConstraint
+            constraintDerechaDefender.constant = constraintDerechaDefender.constant + constantConstraint
             if posicion == "mid" {
                 defenseCounter -= 1
                 midfielderCounter += 1
@@ -454,61 +465,16 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 3 defensas")
                     defenseCounter += 1
                     midfielderCounter -= 1
+                    constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant - constantConstraint
+                    constraintDerechaDefender.constant = constraintDerechaDefender.constant - constantConstraint
                     stackViewDefensasTitulares.addArrangedSubview(jugador)
                 }else{
                     print("Defense tit: ",defenseCounter)
                     print("Midfielder tit: ",midfielderCounter)
-                    if defenseCounter == 5 {
-                        /*
-                            if midfielderCounter == 5{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 4{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 3 {
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 2 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if defenseCounter == 4{
-                        /*
-                            if midfielderCounter == 5{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 4{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 3 {
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 2 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if defenseCounter == 3 {
-                        /*
-                            if strikerCounter == 5{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 4{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 3 {
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 2 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    }
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador2)
-                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
+                    constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
+                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
@@ -519,57 +485,23 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 3 defensas")
                     defenseCounter += 1
                     strikerCounter -= 1
+                    constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant - constantConstraint
+                    constraintDerechaDefender.constant = constraintDerechaDefender.constant - constantConstraint
                     stackViewDefensasTitulares.addArrangedSubview(jugador)
                 }else{
                     print("Defense tit: ",defenseCounter)
                     print("Striker tit: ",strikerCounter)
-                    if defenseCounter == 5 {
-                        /*
-                            if strikerCounter == 3{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 2{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 1 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if defenseCounter == 4{
-                        /*
-                            if strikerCounter == 3{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 2{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 1 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if defenseCounter == 3 {
-                        /*
-                            if strikerCounter == 3{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 2{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 1 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    }
                     stackViewStrikersTitulares.addArrangedSubview(jugador2)
-                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaStriker.constant = constraintDerechaStriker.constant - constantConstraint
+                    constraintIzquierdaStriker.constant = constraintIzquierdaStriker.constant - constantConstraint
+                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
             } else {
                 stackViewDefensasTitulares.addArrangedSubview(jugador2)
+                constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant - constantConstraint
+                constraintDerechaDefender.constant = constraintDerechaDefender.constant - constantConstraint
                 stackViewSuplentes.addArrangedSubview(jugador)
 
             }
@@ -579,9 +511,10 @@ class ViewControllerPickTeam: UIViewController {
             /*temp = jugador
             jugador = jugador2
             jugador2 = temp*/
-        } else if getPosicion() == "mid" && (posicion == "mid" || posicion == "str" || posicion == "def") {
+        } else if getPosicion() == "mid" && posicion != "arq" {
             stackViewMidfieldersTitulares.removeArrangedSubview(jugador)
-
+            constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant + constantConstraint
+            constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant + constantConstraint
             if posicion == "str" {
                 midfielderCounter -= 1
                 strikerCounter += 1
@@ -589,52 +522,16 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 2 mediocampistas")
                     midfielderCounter += 1
                     strikerCounter -= 1
+                    constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
+                    constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador)
                 } else{
                     print("Midfielders tit: ",midfielderCounter)
                     print("Strikers tit: ",strikerCounter)
-                    if midfielderCounter == 5 {
-                        /*
-                            if strikerCounter == 5{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 4{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if midfielderCounter == 4 {
-                        /*
-                            if strikerCounter == 5{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 4{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if midfielderCounter == 3 {
-                        /*
-                            if strikerCounter == 5{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 4{
-                                // agg constraints
-                            }
-                            else if strikerCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    }
                     stackViewStrikersTitulares.addArrangedSubview(jugador2)
-                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaStriker.constant = constraintDerechaStriker.constant - constantConstraint
+                    constraintIzquierdaStriker.constant = constraintIzquierdaStriker.constant - constantConstraint
+                    stackViewStrikersTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
             } else if posicion == "def" {
@@ -644,71 +541,24 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 2 mediocampistas")
                     midfielderCounter += 1
                     defenseCounter -= 1
+                    constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
+                    constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador)
                 }else{
                     print("Midfielders tit: ",midfielderCounter)
                     print("Defense tit: ",defenseCounter)
-                    if midfielderCounter == 5 {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if midfielderCounter == 4 {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if midfielderCounter == 3 {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    }
                     stackViewDefensasTitulares.addArrangedSubview(jugador2)
-                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaDefender.constant = constraintDerechaDefender.constant - constantConstraint
+                    constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant - constantConstraint
+                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
 
                 }
                 
             } else {
                 stackViewMidfieldersTitulares.addArrangedSubview(jugador2)
+                constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
+                constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
                 stackViewSuplentes.addArrangedSubview(jugador)
 
             }
@@ -716,9 +566,10 @@ class ViewControllerPickTeam: UIViewController {
             /*temp = jugador
             jugador = jugador2
             jugador2 = temp*/
-        } else if getPosicion() == "str" && (posicion == "str" || posicion == "mid" || posicion == "def") {
+        } else if getPosicion() == "str" && posicion != "arq" {
             stackViewStrikersTitulares.removeArrangedSubview(jugador)
-
+            constraintDerechaStriker.constant = constraintDerechaStriker.constant + constantConstraint
+            constraintIzquierdaStriker.constant = constraintIzquierdaStriker.constant + constantConstraint
             if(posicion == "mid") {
                 strikerCounter -= 1
                 midfielderCounter += 1
@@ -726,54 +577,16 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 1 delantero")
                     strikerCounter += 1
                     midfielderCounter -= 1
+                    constraintDerechaStriker.constant = constraintDerechaStriker.constant - constantConstraint
+                    constraintIzquierdaStriker.constant = constraintIzquierdaStriker.constant - constantConstraint
                     stackViewStrikersTitulares.addArrangedSubview(jugador)
                 }else{
                     print("Strikers tit: ",strikerCounter)
                     print("Midfielders tit: ",midfielderCounter)
-                    if strikerCounter == 3 {
-                        /*
-                            if midfielderCounter == 5{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 4{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if strikerCounter == 2 {
-                        /*
-                            if midfielderCounter == 5{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 4{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else {
-                        /*
-                            if midfielderCounter == 5{
-                                // agg constraints
-                         //    view.addConstraint(NSLayoutConstraint(item: gamePreview, attribute: .Trailing, relatedBy: .Equal, toItem: view, attribute: .Trailing, multiplier: 1, constant: 0))
-
-                            }
-                            else if midfielderCounter == 4{
-                                // agg constraints
-                            }
-                            else if midfielderCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    }
                     stackViewMidfieldersTitulares.addArrangedSubview(jugador2)
-                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
+                    constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
+                    stackViewMidfieldersTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
             } else if posicion == "def" {
@@ -783,57 +596,23 @@ class ViewControllerPickTeam: UIViewController {
                     print("no pueden haber menos de 1 delantero")
                     strikerCounter += 1
                     defenseCounter -= 1
+                    constraintDerechaMidfielder.constant = constraintDerechaMidfielder.constant - constantConstraint
+                    constraintIzquierdaMidfielder.constant = constraintIzquierdaMidfielder.constant - constantConstraint
                     stackViewStrikersTitulares.addArrangedSubview(jugador)
                 }else{
                     print("Striker tit: ",strikerCounter)
                     print("Defense tit: ",defenseCounter)
-                    if strikerCounter == 3 {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else if strikerCounter == 2 {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                         etc etc etc
-                         */
-                    } else {
-                        /*
-                            if defenseCounter == 5{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 4{
-                                // agg constraints
-                            }
-                            else if defenseCounter == 3 {
-                                // agg constraints
-                            }
-                            etc etc etc
-                         */
-                    }
                     stackViewDefensasTitulares.addArrangedSubview(jugador2)
-                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillProportionally
+                    constraintDerechaDefender.constant = constraintDerechaDefender.constant - constantConstraint
+                    constraintIzquierdaDefender.constant = constraintIzquierdaDefender.constant - constantConstraint
+                    stackViewDefensasTitulares.distribution  = UIStackView.Distribution.fillEqually
                     stackViewSuplentes.addArrangedSubview(jugador)
                 }
                 
             } else {
                 stackViewStrikersTitulares.addArrangedSubview(jugador2)
+                constraintIzquierdaStriker.constant = constraintIzquierdaStriker.constant - constantConstraint
+                constraintDerechaStriker.constant = constraintDerechaStriker.constant - constantConstraint
                 stackViewSuplentes.addArrangedSubview(jugador)
             }
             //stackViewSuplentes.addArrangedSubview(jugador)
