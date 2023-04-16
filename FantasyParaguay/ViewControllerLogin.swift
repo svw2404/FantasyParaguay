@@ -10,13 +10,15 @@ import Lottie
 
 class ViewControllerLogin: UIViewController {
     var token: String? = nil
-    func ejecutar_lotti(){
-        setupAnimationView()
+    func contrasenaIncorrecta(){
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-        self.resetCampos()
-        //      self.checkFormaValida()
-        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-        self.navigationController?.pushViewController(storyboard, animated: true)
+            self.resetCampos()
+            self.loadView()
+            self.labelContraInvalida.text = ""
+            self.labelCorreoInvalido.text = ""
+            self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+            //let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
+            //self.navigationController?.pushViewController(storyboard, animated: true)
         }
     }
 //TOAST ERROR
@@ -36,7 +38,7 @@ class ViewControllerLogin: UIViewController {
             }, completion: {(isCompleted) in
                 toastLabel.removeFromSuperview()
             })
-        }
+    }
 //TOAST ERROR
     
 //    var iconito = UIImageView()
@@ -44,7 +46,7 @@ class ViewControllerLogin: UIViewController {
     var isTextSecure = true
     var animationView: LottieAnimationView!
     var data_login: LoginResponse? = nil
-    var lotti = false
+    var mostrarToast = true
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
     @IBOutlet weak var labelCorreoInvalido: UILabel!
@@ -69,7 +71,7 @@ class ViewControllerLogin: UIViewController {
             }
     override func viewDidLoad() {
         super.viewDidLoad()
-        lotti = false
+        
         resetCampos()
         checkFormaValida()
         
@@ -129,6 +131,7 @@ class ViewControllerLogin: UIViewController {
         ApiServiceImplementation().enviarDatosLogin(login: login) { result in
             switch result {
             case .success(let response):
+                self.mostrarToast = false
                 self.data_login = response
                 self.token = self.data_login?.token
                 print(self.data_login!)
@@ -147,15 +150,19 @@ class ViewControllerLogin: UIViewController {
                 }
             case .failure(let error):
                 print("Error fetching data: \(error.localizedDescription)")
-                self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+                self.mostrarToast = true
                 self.btnLogin.isEnabled = true
             }
         }
-        if !(lotti){
-            setupAnimationView()
+        
+        setupAnimationView()
+        
+        
+        if mostrarToast {
+            
+            contrasenaIncorrecta()
+            mostrarToast = false
         }
-        
-        
 //fin cargar token
     }
 
