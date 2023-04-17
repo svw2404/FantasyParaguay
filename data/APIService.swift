@@ -51,9 +51,9 @@ struct ApiServiceImplementation {
             }
         }
     }
-
-///ASDASDASDASDASDASDASDASDASDASD
-
+    
+    ///ASDASDASDASDASDASDASDASDASDASD
+    
     func getPartidos(completion: @escaping ([Partidos]) -> Void) {
         AF.request(baseUrl+"partidos",headers: headers_dict).responseJSON { response in
             switch response.result {
@@ -70,7 +70,7 @@ struct ApiServiceImplementation {
             }
         }
     }
-
+    
     func getInfoPartido(completion: @escaping ([Info]) -> Void) {
         AF.request(baseUrl+"estasdisticas",headers: headers_dict).responseJSON { response in
             switch response.result {
@@ -90,146 +90,134 @@ struct ApiServiceImplementation {
     
     
     
-///FIN ASDASDASDASDASDASDASDASDADASDDAS
+    ///FIN ASDASDASDASDASDASDASDASDADASDDAS
     
     func enviarPass(emailResponse: Registro, completion: @escaping (Result<EmailResponse, Error>) -> Void) {
-            let url = URL(string: baseUrl+"")!
-            var request = URLRequest(url: url)
-            request.httpMethod = "POST"
-            request.allHTTPHeaderFields = headers
-            let jsonData = try! JSONEncoder().encode(emailResponse)
-            request.httpBody = jsonData
-
-            URLSession.shared.dataTask(with: request) { data, response, error in
-                if let error = error {
-                    completion(.failure(error))
-                    return
-                }
-                let httpResponse = response as! HTTPURLResponse
-                let statusCode = httpResponse.statusCode
-                if (200...299).contains(statusCode) {
-                    let data = data!
-                    let decodedResponse = try! JSONDecoder().decode(EmailResponse.self, from: data)
-                    completion(.success(decodedResponse))
-                } else {
-                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print(error)
-                    completion(.failure(error))
-                }
-            }.resume()
-        }
+        let url = URL(string: baseUrl+"")!
+        var request = URLRequest(url: url)
+        request.httpMethod = "POST"
+        request.allHTTPHeaderFields = headers
+        let jsonData = try! JSONEncoder().encode(emailResponse)
+        request.httpBody = jsonData
+        
+        URLSession.shared.dataTask(with: request) { data, response, error in
+            if let error = error {
+                completion(.failure(error))
+                return
+            }
+            let httpResponse = response as! HTTPURLResponse
+            let statusCode = httpResponse.statusCode
+            if (200...299).contains(statusCode) {
+                let data = data!
+                let decodedResponse = try! JSONDecoder().decode(EmailResponse.self, from: data)
+                completion(.success(decodedResponse))
+            } else {
+                let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
+                print(error)
+                completion(.failure(error))
+            }
+        }.resume()
+    }
     
     
     
     func enviarRegistro(registro: Registro, completion: @escaping (Result<RegistroResponse, Error>) -> Void) {
-            let url = URL(string: baseUrl+"auth/registro")!
-            var request = URLRequest(url: url)
-            request.httpMethod = "POST"
-            request.allHTTPHeaderFields = headers
-            let jsonData = try! JSONEncoder().encode(registro)
-            request.httpBody = jsonData
-
-            URLSession.shared.dataTask(with: request) { data, response, error in
-                if let error = error {
+        let url = baseUrl + "auth/registro/"
+        let parameters : Parameters = ["email": registro.email, "password": registro.password, "genero": registro.genero,
+                                         "fecha_nacimiento": registro.fecha_nacimiento, "nro_telefono": registro.nro_telefono,
+                                         "full_name": registro.full_name]
+        
+        
+        
+        AF.request(url, method: .post, parameters: parameters, encoding: JSONEncoding.default, headers: headers_dict).validate(statusCode: 200..<300).responseJSON { response in
+            switch response.result {
+            case .success:
+                guard let data = response.data else {
+                    let error = NSError(domain: "", code: response.response?.statusCode ?? 0, userInfo: [NSLocalizedDescriptionKey: "Data could not be retrieved"])
                     completion(.failure(error))
                     return
                 }
-                let httpResponse = response as! HTTPURLResponse
-                let statusCode = httpResponse.statusCode
-                if (200...299).contains(statusCode) {
-                    let data = data!
-                    let decodedResponse = try! JSONDecoder().decode(RegistroResponse.self, from: data)
+                do {
+                    let decodedResponse = try JSONDecoder().decode(RegistroResponse.self, from: data)
                     completion(.success(decodedResponse))
-                } else {
-                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print(error)
+                } catch {
                     completion(.failure(error))
                 }
-            }.resume()
+            case .failure(let error):
+                completion(.failure(error))
+            }
         }
+    }
     
     
     
     func enviarDatosLogin(login: Login, completion: @escaping (Result<LoginResponse, Error>) -> Void) {
-            let url = URL(string: baseUrl+"auth/login/")!
-            var request = URLRequest(url: url)
-            request.httpMethod = "POST"
-            request.allHTTPHeaderFields = headers
-            let jsonData = try! JSONEncoder().encode(login)
-            request.httpBody = jsonData
-
-            URLSession.shared.dataTask(with: request) { data, response, error in
-                if let error = error {
+        let url = baseUrl + "auth/login/"
+        let parameters: Parameters = ["username": login.username, "password": login.password]
+        
+        AF.request(url, method: .post, parameters: parameters, encoding: JSONEncoding.default, headers: headers_dict).validate(statusCode: 200..<300).responseJSON { response in
+            switch response.result {
+            case .success:
+                guard let data = response.data else {
+                    let error = NSError(domain: "", code: response.response?.statusCode ?? 0, userInfo: [NSLocalizedDescriptionKey: "Data could not be retrieved"])
                     completion(.failure(error))
                     return
                 }
-                let httpResponse = response as! HTTPURLResponse
-                let statusCode = httpResponse.statusCode
-                if (200...299).contains(statusCode) {
-                    let data = data!
-                    let decodedResponse = try! JSONDecoder().decode(LoginResponse.self, from: data)
+                do {
+                    let decodedResponse = try JSONDecoder().decode(LoginResponse.self, from: data)
                     completion(.success(decodedResponse))
-                } else {
-                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print(error)
+                } catch {
                     completion(.failure(error))
                 }
-            }.resume()
+            case .failure(let error):
+                completion(.failure(error))
+            }
         }
+    }
     
     
     
     
     func postCambiarPass(password: Password, token: String?, completion: @escaping (Result<Status, Error>) -> Void) {
-            let url = URL(string: baseUrl+"")!
-            var request = URLRequest(url: url)
-            request.httpMethod = "POST"
-            var header_token = headers
-        if token != nil{
-            header_token["Authorization"] = "Token " + token!
-            request.allHTTPHeaderFields = header_token
-            //request.addValue(token, forHTTPHeaderField: "Authorization")
+        let url = URL(string: baseUrl)!
+        var headers = self.headers_dict
+        if let token = token {
+            headers["Authorization"] = "Token \(token)"
         }
-            let jsonData = try! JSONEncoder().encode(password)
-            request.httpBody = jsonData
 
-            URLSession.shared.dataTask(with: request) { data, response, error in
-                if let error = error {
-                    completion(.failure(error))
-                    return
-                }
-                let httpResponse = response as! HTTPURLResponse
-                let statusCode = httpResponse.statusCode
-                if (200...299).contains(statusCode) {
-                    let data = data!
-                    let decodedResponse = try! JSONDecoder().decode(Status.self, from: data)
-                    completion(.success(decodedResponse))
-                } else {
-                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print(error)
+        AF.request(url, method: .post, parameters: password, encoder: JSONParameterEncoder.default, headers: headers_dict)
+            .validate()
+            .responseDecodable(of: Status.self) { response in
+                switch response.result {
+                case .success(let status):
+                    completion(.success(status))
+                case .failure(let error):
                     completion(.failure(error))
                 }
-            }.resume()
-        }
+            }
+    }
     
     
     
     
     
     /*func eliminarSolicitud(id: Int, authorization: String, completion: @escaping (Result<SolicitudesResponse, Error>) -> Void) {
-        let url = baseUrl + "solicitudes/\(id)"
-        let headersWithAuthorization: HTTPHeaders = ["Authorization": authorization]
-        session.request(url, method: .delete, parameters: nil, encoding: JSONEncoding.default, headers: headersWithAuthorization)
-            .validate()
-            .responseDecodable(of: SolicitudesResponse.self) { response in
-                switch response.result {
-                case .success(let result):
-                    completion(.success(result))
-                case .failure(let error):
-                    completion(.failure(error))
-                }
-            }
-    }*/
+     let url = baseUrl + "solicitudes/\(id)"
+     let headersWithAuthorization: HTTPHeaders = ["Authorization": authorization]
+     session.request(url, method: .delete, parameters: nil, encoding: JSONEncoding.default, headers: headersWithAuthorization)
+     .validate()
+     .responseDecodable(of: SolicitudesResponse.self) { response in
+     switch response.result {
+     case .success(let result):
+     completion(.success(result))
+     case .failure(let error):
+     completion(.failure(error))
+     }
+     }
+     }*/
+    
+    
+    
 }
 
 let apiService = ApiServiceImplementation()
