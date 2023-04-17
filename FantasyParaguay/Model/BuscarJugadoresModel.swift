@@ -22,9 +22,9 @@ struct Jugadores: Codable {
     let foto: String?
     let foto_image: String?
     let nacionalidad: String
-    let fecha_nacimiento: String
-    let precio: Int
-    let lesionado: String?
+    let fecha_nacimiento: String?
+    let precio: Int?
+    let lesionado: Bool?
     
 }
 

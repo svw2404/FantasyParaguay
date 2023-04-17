@@ -24,159 +24,175 @@ class ViewControllerBuscarJugadores: UIViewController {
     
     
     let dropDownPosicion = DropDown()
-    let posicionArray = ["Cualquiera","POR","DEF","MED","DEL"]
-    
-    let dropDownPrecio = DropDown()
-    let precioArray = ["Cualquiera","1000000","5000000","10000000","15000000","20000000"]
-    
-    var data = [Jugadores]()
-    
-    let dropDownClubes = DropDown()
-    let clubesArray = ["Cualquiera","Cerro Porteño","Olimpia","Guarani","Nacional","Libertad","Luqueño","Trinidense","Gral. Caballero","Ameliano","Resistencia","Tacuary","Guaireña"]
-    
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
-        ApiServiceImplementation().getJugadores(posicion: "", precio: ""){ Result in
-            self.data = Result
-            DispatchQueue.main.async {
-                self.jugadoresTableView.reloadData()
-            }
-            self.jugadoresTableView.delegate = self
-            self.jugadoresTableView.dataSource = self
-        }
-        filtros()
-        }
-    
-    
-    @IBAction func showPosicionesOptions (_ sender:Any){
-        dropDownPosicion.show()
-    }
-    @IBAction func showPrecioOptions (_ sender:Any){
-        dropDownPrecio.show()
-    }
-    @IBAction func showClubesOptions (_ sender:Any){
-        dropDownClubes.show()
-    }
-    
-    func filtros(){
-        var item_posicion = ""
-        var item_precio = ""
-        dropDownPosicion.anchorView = vwDropDownPosicion
-        dropDownPosicion.dataSource = posicionArray
-        dropDownPosicion.bottomOffset = CGPoint(x:0,y:(dropDownPosicion.anchorView?.plainView.bounds.height)!)
-        dropDownPosicion.topOffset = CGPoint(x:0,y:-(dropDownPosicion.anchorView?.plainView.bounds.height)!)
-        dropDownPosicion.direction = .bottom
-        dropDownPosicion.selectionAction = {[unowned self] (index:Int, item:String)in
-            print("Selected Item: \(item) at index: \(index)")
-            self.lblPosicion.text = posicionArray[index]
-            
-            if posicionArray.firstIndex(of: item)  == 0{
-                item_posicion = ""
-            }
-            else{item_posicion = item}
-            ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio){ Result in
-                    self.data = Result
-                    DispatchQueue.main.async {
-                        self.jugadoresTableView.reloadData()
-                    }
-                    self.jugadoresTableView.delegate = self
-                    self.jugadoresTableView.dataSource = self
+        let posicionArray = ["Cualquiera","POR","DEF","MED","DEL"]
+        
+        let dropDownPrecio = DropDown()
+        let precioArray = ["Cualquiera","1000000","5000000","10000000","15000000","20000000"]
+        
+        var data = [Jugadores]()
+        
+        let dropDownClubes = DropDown()
+        let clubesArray = ["Cualquiera","Cerro Porteño","Olimpia","Guarani","Nacional","Libertad","Luqueño","Trinidense","General Caballero","Ameliano","Resistencia","Tacuary","Guaireña"]
+        
+        override func viewDidLoad() {
+            super.viewDidLoad()
+            jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
+            ApiServiceImplementation().getJugadores(posicion: "", precio: "",equipo__nombre: ""){ Result in
+                self.data = Result
+                DispatchQueue.main.async {
+                    self.jugadoresTableView.reloadData()
                 }
+                self.jugadoresTableView.delegate = self
+                self.jugadoresTableView.dataSource = self
+            }
+            filtros()
             }
         
-        dropDownPrecio.anchorView = vwDropDownPrecio
-        dropDownPrecio.dataSource = precioArray
-        dropDownPrecio.bottomOffset = CGPoint(x:0,y:(dropDownPrecio.anchorView?.plainView.bounds.height)!)
-        dropDownPosicion.topOffset = CGPoint(x:0,y:-(dropDownPrecio.anchorView?.plainView.bounds.height)!)
-        dropDownPrecio.direction = .bottom
-        dropDownPrecio.selectionAction = {[unowned self] (index:Int, item:String)in
-            print("Selected Item: \(item) at index: \(index)")
-            self.lblPrecio.text = precioArray[index]
-            
-            if precioArray.firstIndex(of: item)  == 0 {
-                item_precio = ""
-            }
-            else{item_precio = item}
-            ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio){ Result in
-                    self.data = Result
-                    DispatchQueue.main.async {
-                        self.jugadoresTableView.reloadData()
+        
+        @IBAction func showPosicionesOptions (_ sender:Any){
+            dropDownPosicion.show()
+        }
+        @IBAction func showPrecioOptions (_ sender:Any){
+            dropDownPrecio.show()
+        }
+        @IBAction func showClubesOptions (_ sender:Any){
+            dropDownClubes.show()
+        }
+        
+        func filtros(){
+            var item_posicion = ""
+            var item_precio = ""
+            var item_equipo = ""
+            dropDownPosicion.anchorView = vwDropDownPosicion
+            dropDownPosicion.dataSource = posicionArray
+            dropDownPosicion.bottomOffset = CGPoint(x:0,y:(dropDownPosicion.anchorView?.plainView.bounds.height)!)
+            dropDownPosicion.topOffset = CGPoint(x:0,y:-(dropDownPosicion.anchorView?.plainView.bounds.height)!)
+            dropDownPosicion.direction = .bottom
+            dropDownPosicion.selectionAction = {[unowned self] (index:Int, item:String)in
+                print("Selected Item: \(item) at index: \(index)")
+                self.lblPosicion.text = posicionArray[index]
+                
+                if posicionArray.firstIndex(of: item)  == 0{
+                    item_posicion = ""
+                }
+                else{item_posicion = item}
+                ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio, equipo__nombre: "&equipo__nombre=" + item_equipo){ Result in
+                        self.data = Result
+                        DispatchQueue.main.async {
+                            self.jugadoresTableView.reloadData()
+                        }
+                        self.jugadoresTableView.delegate = self
+                        self.jugadoresTableView.dataSource = self
                     }
-                    self.jugadoresTableView.delegate = self
-                    self.jugadoresTableView.dataSource = self
                 }
             
+            dropDownPrecio.anchorView = vwDropDownPrecio
+            dropDownPrecio.dataSource = precioArray
+            dropDownPrecio.bottomOffset = CGPoint(x:0,y:(dropDownPrecio.anchorView?.plainView.bounds.height)!)
+            dropDownPosicion.topOffset = CGPoint(x:0,y:-(dropDownPrecio.anchorView?.plainView.bounds.height)!)
+            dropDownPrecio.direction = .bottom
+            dropDownPrecio.selectionAction = {[unowned self] (index:Int, item:String)in
+                print("Selected Item: \(item) at index: \(index)")
+                self.lblPrecio.text = precioArray[index]
+                
+                if precioArray.firstIndex(of: item)  == 0 {
+                    item_precio = ""
+                }
+                else{item_precio = item}
+                ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio , equipo__nombre: "&equipo__nombre=" + item_equipo){ Result in
+                        self.data = Result
+                        DispatchQueue.main.async {
+                            self.jugadoresTableView.reloadData()
+                        }
+                        self.jugadoresTableView.delegate = self
+                        self.jugadoresTableView.dataSource = self
+                    }
+                
+                }
+            let escapedString = item_equipo.addingPercentEncoding(withAllowedCharacters: .urlHostAllowed)
+            print(escapedString!)
+            dropDownClubes.anchorView = vwDropDownClubes
+            dropDownClubes.dataSource = clubesArray
+            dropDownClubes.bottomOffset = CGPoint(x:0,y:(dropDownClubes.anchorView?.plainView.bounds.height)!)
+            dropDownClubes.topOffset = CGPoint(x:0,y:-(dropDownClubes.anchorView?.plainView.bounds.height)!)
+            dropDownClubes.direction = .bottom
+            dropDownClubes.selectionAction = {[unowned self] (index:Int, item:String)in
+                print("Selected Item: \(item) at index: \(index)")
+                self.lblClubes.text = clubesArray[index]
+                let escapedString = item.addingPercentEncoding(withAllowedCharacters: .urlHostAllowed)
+                print(escapedString!)
+                if precioArray.firstIndex(of: item)  == 0 {
+                    item_equipo = ""
+                }
+                else{item_equipo = escapedString!}
+                ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio , equipo__nombre: "&equipo__nombre=" + item_equipo){ Result in
+                        self.data = Result
+                        DispatchQueue.main.async {
+                            self.jugadoresTableView.reloadData()
+                        }
+                        self.jugadoresTableView.delegate = self
+                        self.jugadoresTableView.dataSource = self
+                    }
+                }
             }
-        
-        dropDownClubes.anchorView = vwDropDownClubes
-        dropDownClubes.dataSource = clubesArray
-        dropDownClubes.bottomOffset = CGPoint(x:0,y:(dropDownClubes.anchorView?.plainView.bounds.height)!)
-        dropDownClubes.topOffset = CGPoint(x:0,y:-(dropDownClubes.anchorView?.plainView.bounds.height)!)
-        dropDownClubes.direction = .bottom
-        dropDownClubes.selectionAction = {[unowned self] (index:Int, item:String)in
-            print("Selected Item: \(item) at index: \(index)")
-            self.lblClubes.text = clubesArray[index]
-            }
-        }
-}
+    }
 
-extension ViewControllerBuscarJugadores: UITableViewDataSource, UITableViewDelegate {
-    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return data.count
+    extension ViewControllerBuscarJugadores: UITableViewDataSource, UITableViewDelegate {
+        func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+            return data.count
+        }
+        
+        func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+            let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
+            cell.lblNombreJugador.text = data[indexPath.row].nombre_abreviado
+            cell.lblEquipo.text = data[indexPath.row].equipo
+            cell.lblPosicion.text = data[indexPath.row].posicion
+            cell.lblPrecio.text = "0"
+            cell.lblPuntos.text = "0"
+            return cell
+        }
+        
+        func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
+            let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
+            
+            objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
+                                           id: data[indexPath.row].id,
+                                           id_api: data[indexPath.row].id_api,
+                                           nombre_abreviado: data[indexPath.row].nombre_abreviado,
+                                           nombre: data[indexPath.row].nombre,
+                                           apellido: data[indexPath.row].apellido,
+                                           posicion: data[indexPath.row].posicion,
+                                           peso: data[indexPath.row].peso,
+                                           altura: data[indexPath.row].altura,
+                                           foto: data[indexPath.row].foto,
+                                           foto_image: data[indexPath.row].foto_image,
+                                           nacionalidad: data[indexPath.row].nacionalidad,
+                                           fecha_nacimiento: data[indexPath.row].fecha_nacimiento,
+                                           precio: data[indexPath.row].precio,
+                                           lesionado: data[indexPath.row].lesionado
+            )
+            
+            /*
+            "id": 1,
+                "equipo": "Olimpia",
+                "id_api": 111,
+                "nombre_abreviado": "G. Olveira",
+                "nombre": "Gastón Hernán",
+                "apellido": "Olveira Echeverría",
+                "posicion": "POR",
+                "peso": "81.00",
+                "altura": "1.81",
+                "foto": null,
+                "foto_image": "http://192.168.16.90:3000/1.-GASTON-OLVEIRA.png",
+                "nacionalidad": "Uruguay",
+                "fecha_nacimiento": "1993-04-21",
+                "precio": 1000,
+                "lesionado": null
+            */
+            
+            
+            //performSegue(withIdentifier: "irPlantilla", sender: self)
+            
+        }
     }
-    
-    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
-        cell.lblNombreJugador.text = data[indexPath.row].nombre_abreviado
-        cell.lblEquipo.text = data[indexPath.row].equipo
-        cell.lblPosicion.text = data[indexPath.row].posicion
-        cell.lblPrecio.text = String(data[indexPath.row].precio)
-        cell.lblPuntos.text = "0"
-        return cell
-    }
-    
-    func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
-        let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
-        
-        objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
-                                       id: data[indexPath.row].id,
-                                       id_api: data[indexPath.row].id_api,
-                                       nombre_abreviado: data[indexPath.row].nombre_abreviado,
-                                       nombre: data[indexPath.row].nombre,
-                                       apellido: data[indexPath.row].apellido,
-                                       posicion: data[indexPath.row].posicion,
-                                       peso: data[indexPath.row].peso,
-                                       altura: data[indexPath.row].altura,
-                                       foto: data[indexPath.row].foto,
-                                       foto_image: data[indexPath.row].foto_image,
-                                       nacionalidad: data[indexPath.row].nacionalidad,
-                                       fecha_nacimiento: data[indexPath.row].fecha_nacimiento,
-                                       precio: data[indexPath.row].precio,
-                                       lesionado: data[indexPath.row].lesionado
-        )
-        
-        /*
-        "id": 1,
-            "equipo": "Olimpia",
-            "id_api": 111,
-            "nombre_abreviado": "G. Olveira",
-            "nombre": "Gastón Hernán",
-            "apellido": "Olveira Echeverría",
-            "posicion": "POR",
-            "peso": "81.00",
-            "altura": "1.81",
-            "foto": null,
-            "foto_image": "http://192.168.16.90:3000/1.-GASTON-OLVEIRA.png",
-            "nacionalidad": "Uruguay",
-            "fecha_nacimiento": "1993-04-21",
-            "precio": 1000,
-            "lesionado": null
-        */
-        
-        
-        //performSegue(withIdentifier: "irPlantilla", sender: self)
-        
-    }
-}
 
