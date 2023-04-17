@@ -1539,7 +1539,7 @@
                                     <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wbk-d0-blh">
                                         <rect key="frame" x="0.0" y="75.5" width="375" height="498.5"/>
                                         <subviews>
-                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Captura de pantalla 2023-04-17 a la(s) 13.51.58" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
                                                 <rect key="frame" x="0.0" y="0.0" width="375" height="426"/>
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </imageView>
@@ -2163,6 +2163,7 @@
                         <outlet property="midfielder3Titular" destination="7X9-Ct-K7j" id="EBu-OU-Gvi"/>
                         <outlet property="midfielder4Suplente" destination="7pV-ug-nEQ" id="YdS-li-GDg"/>
                         <outlet property="midfielder5Suplente" destination="fAu-DP-tI9" id="RtC-SV-jlg"/>
+                        <outlet property="stackInfo" destination="S0F-Hb-3VU" id="xq7-N6-4La"/>
                         <outlet property="stackViewArqueroTitular" destination="INk-u9-3Mn" id="58J-Or-Pjb"/>
                         <outlet property="stackViewDefensasTitulares" destination="kW9-aX-Lvs" id="EV6-LJ-1kh"/>
                         <outlet property="stackViewMidfieldersTitulares" destination="cFg-fM-MBE" id="xYy-DN-Jkb"/>
@@ -3862,6 +3863,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
     </scenes>
     <color key="tintColor" systemColor="systemGreenColor"/>
     <resources>
+        <image name="Captura de pantalla 2023-04-17 a la(s) 13.51.58" width="637" height="853"/>
         <image name="FantasyParaguay" width="2676" height="3017"/>
         <image name="Image" width="2102" height="2973"/>
         <image name="epic" width="4096" height="4800"/>

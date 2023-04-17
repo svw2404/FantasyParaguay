@@ -13,6 +13,8 @@ class ViewControllerPickTeam: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        
+        
     }
     
     var flag = 0;
@@ -58,6 +60,7 @@ class ViewControllerPickTeam: UIViewController {
     @IBOutlet weak var stackViewMidfieldersTitulares: UIStackView!
     @IBOutlet weak var stackViewStrikersTitulares: UIStackView!
     @IBOutlet weak var stackViewSuplentes: UIStackView!
+    @IBOutlet weak var stackInfo: UIStackView!
     
     var posicion = ""
     var primerJugadorPresionado = ""
