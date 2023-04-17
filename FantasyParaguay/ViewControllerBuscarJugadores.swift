@@ -18,6 +18,8 @@ class ViewControllerBuscarJugadores: UIViewController {
     @IBOutlet weak var vwDropDownClubes: UIView!
     @IBOutlet weak var lblClubes: UILabel!
     @IBOutlet weak var jugadoresTableView: UITableView!
+    @IBOutlet weak var btnPrecio: UIButton!
+    @IBOutlet weak var btnClubes: UIButton!
     
     
         // Do any additional setup after loading the view.
@@ -36,6 +38,20 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         override func viewDidLoad() {
             super.viewDidLoad()
+            lblPosicion.layer.cornerRadius = 10
+            btnPosicion.layer.borderWidth = 2
+            btnPosicion.layer.cornerRadius = 5
+            btnPosicion.layer.borderColor = UIColor.systemGreen.cgColor
+            
+            lblPrecio.layer.cornerRadius = 10
+            btnPrecio.layer.borderWidth = 2
+            btnPrecio.layer.cornerRadius = 5
+            btnPrecio.layer.borderColor = UIColor.systemGreen.cgColor
+            
+            lblClubes.layer.cornerRadius = 10
+            btnClubes.layer.borderWidth = 2
+            btnClubes.layer.cornerRadius = 5
+            btnClubes.layer.borderColor = UIColor.systemGreen.cgColor
             jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
             ApiServiceImplementation().getJugadores(posicion: "", precio: "",equipo__nombre: ""){ Result in
                 self.data = Result

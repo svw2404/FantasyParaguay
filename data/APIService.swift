@@ -53,6 +53,23 @@ struct ApiServiceImplementation {
                 }
             }
         }
+    
+    func getLigas(completion: @escaping ([InfoLigas]) -> Void) {
+        AF.request(baseUrl+"ligas",headers: headers_dict).responseJSON { response in
+            switch response.result {
+            case .success(let data):
+                do {
+                    let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
+                    let parsingData = try JSONDecoder().decode([InfoLigas].self, from: jsonData)
+                    completion(parsingData)
+                } catch {
+                    print("Parsing error: \(error)")
+                }
+            case .failure(let error):
+                print("Error fetching data: \(error.localizedDescription)")
+            }
+        }
+    }
 
     
     ///ASDASDASDASDASDASDASDASDASDASD
@@ -151,6 +168,74 @@ struct ApiServiceImplementation {
             }
         }
     }
+    
+    func enviarLiga(liga: Liga, token: String?, completion: @escaping (Result<LigaPost, Error>) -> Void) {
+            let url = URL(string: baseUrl+"ligas/create/")!
+            var request = URLRequest(url: url)
+            request.httpMethod = "POST"
+            var headers_token = headers
+            if token != nil{
+                
+                headers_token["Authorization"] = "Token " + token!
+            }
+            
+            //capaz englobar toda la funcion al if token != nil, ya que el usuario no
+            //va a poder crear ligas sin haber iniciado sesion
+        
+            request.allHTTPHeaderFields = headers_token
+            let jsonData = try! JSONEncoder().encode(liga)
+            request.httpBody = jsonData
+
+            URLSession.shared.dataTask(with: request) { data, response, error in
+                if let error = error {
+                    completion(.failure(error))
+                    return
+                }
+                let httpResponse = response as! HTTPURLResponse
+                let statusCode = httpResponse.statusCode
+                if (200...299).contains(statusCode) {
+                    let data = data!
+                    let decodedResponse = try! JSONDecoder().decode(LigaPost.self, from: data)
+                    completion(.success(decodedResponse))
+                } else {
+                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
+                    print(error)
+                    completion(.failure(error))
+                }
+            }.resume()
+        }
+    
+    func unirseLiga(liga: Unirse, token:String?, completion: @escaping (Result<UnirsePost, Error>) -> Void) {
+            let url = URL(string: baseUrl+"ligas/unirme/")!
+            var request = URLRequest(url: url)
+            request.httpMethod = "POST"
+            var headers_token = headers
+            if token != nil{
+            
+            headers_token["Authorization"] = "Token " + token!
+            }
+            request.allHTTPHeaderFields = headers_token
+            let jsonData = try! JSONEncoder().encode(liga)
+            request.httpBody = jsonData
+
+            URLSession.shared.dataTask(with: request) { data, response, error in
+                if let error = error {
+                    completion(.failure(error))
+                    return
+                }
+                let httpResponse = response as! HTTPURLResponse
+                let statusCode = httpResponse.statusCode
+                if (200...299).contains(statusCode) {
+                    let data = data!
+                    let decodedResponse = try! JSONDecoder().decode(UnirsePost.self, from: data)
+                    completion(.success(decodedResponse))
+                } else {
+                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
+                    print(error)
+                    completion(.failure(error))
+                }
+            }.resume()
+        }
     
     
     
