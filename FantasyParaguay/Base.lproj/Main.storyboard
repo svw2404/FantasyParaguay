@@ -24,7 +24,8 @@
                     <connections>
                         <segue destination="Xgh-i9-nqd" kind="relationship" relationship="viewControllers" id="kgb-nk-2EK"/>
                         <segue destination="EO7-z1-RMN" kind="relationship" relationship="viewControllers" id="RcD-bn-Xio"/>
-                        <segue destination="L5k-Ql-cW9" kind="relationship" relationship="viewControllers" id="VeC-1e-ahN"/>
+                        <segue destination="IuG-YV-oxK" kind="relationship" relationship="viewControllers" id="NV8-7e-X6a"/>
+                        <segue destination="L5k-Ql-cW9" kind="relationship" relationship="viewControllers" id="q46-ko-Ts2"/>
                     </connections>
                 </tabBarController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="yNq-Jp-Ai7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -2290,6 +2291,20 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="NbM-mN-ICR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="-1343" y="599"/>
+        </scene>
+        <!--Item-->
+        <scene sceneID="m7p-KT-fN6">
+            <objects>
+                <navigationController id="IuG-YV-oxK" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="gf6-ZS-87U"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="B4r-8V-GHY">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mtY-VM-DIe" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-343" y="599"/>
         </scene>
         <!--Info del Juego-->
         <scene sceneID="vVo-dR-DXL">
