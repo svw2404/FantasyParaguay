@@ -42,6 +42,7 @@
 		B7A513E029E724A100C655B1 /* UserDefaultManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513DF29E724A100C655B1 /* UserDefaultManager.swift */; };
 		B7A513E229E7290900C655B1 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A513E129E7290900C655B1 /* Constants.swift */; };
 		B7A954CC29D61926008F494D /* ViewControllerPlantilla.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */; };
+		B7DC511A29EC82E700A525E0 /* toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7DC511929EC82E700A525E0 /* toast.swift */; };
 		C918B0BBE6C030D65EA5E779 /* Pods_FantasyParaguay_FantasyParaguayUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */; };
 		F6ADFBCF29D7352A00D3164A /* ViewControllerInfoJuego.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ADFBCE29D7352A00D3164A /* ViewControllerInfoJuego.swift */; };
 		F6FFB53D29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6FFB53C29E5B2E800EB85B3 /* ViewControllerBuscarJugadores.swift */; };
@@ -113,6 +114,7 @@
 		B7A513DF29E724A100C655B1 /* UserDefaultManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultManager.swift; sourceTree = "<group>"; };
 		B7A513E129E7290900C655B1 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		B7A954CB29D61926008F494D /* ViewControllerPlantilla.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerPlantilla.swift; sourceTree = "<group>"; };
+		B7DC511929EC82E700A525E0 /* toast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = toast.swift; sourceTree = "<group>"; };
 		C3E9FD6A2F83389AE838C67B /* Pods_FantasyParaguay_FantasyParaguayUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FantasyParaguay_FantasyParaguayUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F2CA5BE38F91D9F99AA9F25D /* Pods-FantasyParaguay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay/Pods-FantasyParaguay.release.xcconfig"; sourceTree = "<group>"; };
 		F60C5F16A626884F00CE5A85 /* Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; path = "Target Support Files/Pods-FantasyParaguay-FantasyParaguayUITests/Pods-FantasyParaguay-FantasyParaguayUITests.release.xcconfig"; sourceTree = "<group>"; };
@@ -261,6 +263,7 @@
 		B7A513CF29E5B87900C655B1 /* data */ = {
 			isa = PBXGroup;
 			children = (
+				B7DC511929EC82E700A525E0 /* toast.swift */,
 				B7A513D029E5B88D00C655B1 /* APIService.swift */,
 				B7A513DF29E724A100C655B1 /* UserDefaultManager.swift */,
 				B7A513E129E7290900C655B1 /* Constants.swift */,
@@ -598,6 +601,7 @@
 				0B813E9829D5E72500C51385 /* ViewController.swift in Sources */,
 				0BA8F3EB29DBD0A700393D67 /* ViewControllerRecuperarContra.swift in Sources */,
 				B7A513D329E5BC7600C655B1 /* BuscarJugadoresModel.swift in Sources */,
+				B7DC511A29EC82E700A525E0 /* toast.swift in Sources */,
 				54E0730429E5DEE9009E5712 /* ViewControllerInfoPartido.swift in Sources */,
 				0B813E9429D5E72500C51385 /* AppDelegate.swift in Sources */,
 				B7A513DE29E6E34200C655B1 /* ResetPassModel.swift in Sources */,

@@ -10,9 +10,29 @@ import Foundation
 import Lottie	
 
 class ViewControllerRegistro: UIViewController {
-    
+    func contrasenaIncorrecta(_ string: String){
+        
+            self.loadView()
+        self.mailError.text = ""
+        self.numeroError.text = ""
+        self.contraError.text = ""
+        self.fechaError.text = ""
+//        apellidoError.text = ""
+        self.nombreError.text = ""
+        self.generoError.text = ""
+        pickerView.delegate = self
+        pickerView.dataSource = self
+        generoTextField.inputView = pickerView
+        generoTextField.textAlignment = .left
+        
+        NacDatePicker()
+            self.toastError(message: string, font: .systemFont(ofSize: 12.0))
+            //let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
+            //self.navigationController?.pushViewController(storyboard, animated: true)
+        
+    }
     func toastError(message : String, font: UIFont) {
-            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-100, width: 150, height: 35))
+            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-130, width: 150, height: 35))
             toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.6)
             toastLabel.textColor = UIColor.white
             toastLabel.font = font
@@ -366,7 +386,7 @@ class ViewControllerRegistro: UIViewController {
             //            resetForm()
             
             let registro = Registro(email: emailTextField.text!, password: contraTextField.text!, genero: sexo(generoTextField.text!), fecha_nacimiento: convertirFecha(from: fechaTextField.text!)!, nro_telefono: numeroTextField.text!, full_name: nombreTextField.text!)
-
+            
             ApiServiceImplementation().enviarRegistro(registro: registro) { result in
                 switch result {
                 case .success(let response):
@@ -376,11 +396,20 @@ class ViewControllerRegistro: UIViewController {
                     print(self.token)
                     if self.token != nil{
                         UserDefaultManager.setToken(self.token)
-                        self.ejecutar_lotti()
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+                        self.resetForm()
+                        //      self.checkFormaValida()
+                        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                        self.navigationController?.pushViewController(storyboard, animated: true)
+                        }
                     }
                 case .failure(let error):
                     print("Error fetching data: \(error.localizedDescription)")
-                    self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+                    self.contrasenaIncorrecta("Usuario ya existente")
+                    
+                    //self.contrasenaIncorrecta("Error de conexión")
+                    self.registrarseBoton.isEnabled = true
+                
                 }
             }
 

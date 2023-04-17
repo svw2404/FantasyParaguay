@@ -10,20 +10,25 @@ import Lottie
 
 class ViewControllerLogin: UIViewController {
     var token: String? = nil
-    func contrasenaIncorrecta(){
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-            self.resetCampos()
+    var message = ""
+    var toastLabel: UILabel!
+    func contrasenaIncorrecta(_ string: String){
+        
             self.loadView()
-            self.labelContraInvalida.text = ""
-            self.labelCorreoInvalido.text = ""
-            self.toastError(message: "Error de conexion", font: .systemFont(ofSize: 12.0))
+            self.labelContraInvalida.isHidden = true
+            self.labelCorreoInvalido.isHidden = true
+            self.toastError(message: string, font: .systemFont(ofSize: 12.0))
             //let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
             //self.navigationController?.pushViewController(storyboard, animated: true)
-        }
+        
     }
+    
+    
+    
+    
 //TOAST ERROR
     func toastError(message : String, font: UIFont) {
-            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-100, width: 150, height: 35))
+            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 75, y: self.view.frame.size.height-130, width: 150, height: 35))
             toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.6)
             toastLabel.textColor = UIColor.white
             toastLabel.font = font
@@ -39,6 +44,9 @@ class ViewControllerLogin: UIViewController {
                 toastLabel.removeFromSuperview()
             })
     }
+    
+    //svw2404@gmail.com
+    //Olimpia_1819
 //TOAST ERROR
     
 //    var iconito = UIImageView()
@@ -46,7 +54,6 @@ class ViewControllerLogin: UIViewController {
     var isTextSecure = true
     var animationView: LottieAnimationView!
     var data_login: LoginResponse? = nil
-    var mostrarToast = true
     @IBOutlet weak var loginCorreo: UITextField!
     @IBOutlet weak var loginContra: UITextField!
     @IBOutlet weak var labelCorreoInvalido: UILabel!
@@ -72,10 +79,32 @@ class ViewControllerLogin: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
+        showToast(message: message)
         resetCampos()
         checkFormaValida()
         
-        
+        func showToast(message : String) {
+                toastLabel = UILabel()
+                toastLabel.translatesAutoresizingMaskIntoConstraints = false
+                toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.6)
+                toastLabel.textColor = UIColor.white
+                toastLabel.textAlignment = .center
+                toastLabel.font = UIFont(name: "Montserrat-Light", size: 12.0)
+                toastLabel.text = message
+                toastLabel.alpha = 1.0
+                toastLabel.layer.cornerRadius = 10;
+                toastLabel.clipsToBounds  =  true
+                self.view.addSubview(toastLabel)
+                
+                let centerX = NSLayoutConstraint(item: toastLabel, attribute: .centerX, relatedBy: .equal, toItem: self.view, attribute: .centerX, multiplier: 1.0, constant: 0)
+                let centerY = NSLayoutConstraint(item: toastLabel, attribute: .centerY, relatedBy: .equal, toItem: self.view, attribute: .centerY, multiplier: 1.0, constant: 0)
+                let width = NSLayoutConstraint(item: toastLabel, attribute: .width, relatedBy: .lessThanOrEqual, toItem: self.view, attribute: .width, multiplier: 0.8, constant: 0)
+                let height = NSLayoutConstraint(item: toastLabel, attribute: .height, relatedBy: .equal, toItem: nil, attribute: .notAnAttribute, multiplier: 1.0, constant: 35)
+                self.view.addConstraints([centerX, centerY, width, height])
+                
+            
+            
+            }
 //        INICIO OJITOS CERRADOS Y ABIERTOS CONTRASENA
 //        loginContra.isSecureTextEntry = true
 //        iconito.image = UIImage(named: "ojitocerrado")
@@ -131,7 +160,6 @@ class ViewControllerLogin: UIViewController {
         ApiServiceImplementation().enviarDatosLogin(login: login) { result in
             switch result {
             case .success(let response):
-                self.mostrarToast = false
                 self.data_login = response
                 self.token = self.data_login?.token
                 print(self.data_login!)
@@ -145,24 +173,16 @@ class ViewControllerLogin: UIViewController {
                     self.navigationController?.pushViewController(storyboard, animated: true)
                     }
                 }
-                else{
-                    self.toastError(message: "Datos incorrectos", font: .systemFont(ofSize: 12.0))
-                }
             case .failure(let error):
                 print("Error fetching data: \(error.localizedDescription)")
-                self.mostrarToast = true
+                self.contrasenaIncorrecta("Datos incorrectos")
+                
+                //self.contrasenaIncorrecta("Error de conexión")
                 self.btnLogin.isEnabled = true
             }
         }
-        
         setupAnimationView()
         
-        
-        if mostrarToast {
-            
-            contrasenaIncorrecta()
-            mostrarToast = false
-        }
 //fin cargar token
     }
 
