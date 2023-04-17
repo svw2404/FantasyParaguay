@@ -145,10 +145,12 @@ class ViewControllerBuscarJugadores: UIViewController {
         func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
             let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
             cell.lblNombreJugador.text = data[indexPath.row].nombre_abreviado
-            cell.lblEquipo.text = data[indexPath.row].equipo
+//            cell.lblEquipo.text = data[indexPath.row].equipo
             cell.lblPosicion.text = data[indexPath.row].posicion
             cell.lblPrecio.text = "0"
             cell.lblPuntos.text = "0"
+            cell.imageLogo.image = UIImage(named: hashmapLogo[data[indexPath.row].equipo!]!)
+            
             return cell
         }
         

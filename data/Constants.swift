@@ -27,12 +27,12 @@ var hashmapLogo = ["Ameliano":"logoAmeliano",
                    "Resistencia":"logoResistencia",
                    "Tacuary":"sinLogo",
                    "Trinidense":"logoTrinidense",
-                   "Guaireña":"logoGuareña",
+                   "Guaireña":"logoGuairena",
                    "Nacional":"logoNacional",
                    "Olimpia":"logoOlimpia",
                    "Cerro Porteño":"logoCerro",
                    "General Caballero":"logoGralCaballero",
                    "Guarani":"logoGuarani",
                    "Libertad":"logoLibertad",
-                   "Luqueño":"logoLuqueño"]
+                   "Luqueño":"logoLuqueno"]
                       
