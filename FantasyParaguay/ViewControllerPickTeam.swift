@@ -65,20 +65,37 @@ class ViewControllerPickTeam: UIViewController {
     var defenseCounter = 4
     var midfielderCounter = 3
     var strikerCounter = 3
-    
+//    @objc func stackViewTapped() {
+//               // Establece el color de fondo del UIStackView
+//               stackViewArqueroTitular.backgroundColor = UIColor.gray
+//
+//               // Deshabilita la interacción del UIStackView
+//               stackViewArqueroTitular.isUserInteractionEnabled = false
+//           }
+
     func disableGestureTitulares(){
         stackViewArqueroTitular.isUserInteractionEnabled = false
         stackViewDefensasTitulares.isUserInteractionEnabled = false
         stackViewMidfieldersTitulares.isUserInteractionEnabled = false
         stackViewStrikersTitulares.isUserInteractionEnabled = false
-    }
+        stackViewArqueroTitular.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        stackViewDefensasTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        stackViewMidfieldersTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        stackViewStrikersTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        stackViewSuplentes.isUserInteractionEnabled = true
+        }
     
     func enableGestureTitulares(){
         stackViewArqueroTitular.isUserInteractionEnabled = true
         stackViewDefensasTitulares.isUserInteractionEnabled = true
         stackViewMidfieldersTitulares.isUserInteractionEnabled = true
         stackViewStrikersTitulares.isUserInteractionEnabled = true
-    }
+        stackViewArqueroTitular.backgroundColor = UIColor .clear
+        stackViewDefensasTitulares.backgroundColor = UIColor .clear
+        stackViewMidfieldersTitulares.backgroundColor = UIColor .clear
+        stackViewStrikersTitulares.backgroundColor = UIColor .clear
+        stackViewSuplentes.isUserInteractionEnabled = false
+        }
     
     @IBAction func goalkeeperTitular(_ sender: Any) {
         print("gk titular")
