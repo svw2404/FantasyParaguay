@@ -12,7 +12,7 @@ class ViewControllerPickTeam: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
     }
     
     var flag = 0;
@@ -82,6 +82,7 @@ class ViewControllerPickTeam: UIViewController {
         stackViewDefensasTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
         stackViewMidfieldersTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
         stackViewStrikersTitulares.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        stackViewSuplentes.backgroundColor = UIColor .clear
         stackViewSuplentes.isUserInteractionEnabled = true
         }
     
@@ -94,6 +95,7 @@ class ViewControllerPickTeam: UIViewController {
         stackViewDefensasTitulares.backgroundColor = UIColor .clear
         stackViewMidfieldersTitulares.backgroundColor = UIColor .clear
         stackViewStrikersTitulares.backgroundColor = UIColor .clear
+        stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
         stackViewSuplentes.isUserInteractionEnabled = false
         }
     

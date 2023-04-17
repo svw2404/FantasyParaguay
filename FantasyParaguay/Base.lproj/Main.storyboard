@@ -1484,7 +1484,7 @@
                                     <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wbk-d0-blh">
                                         <rect key="frame" x="0.0" y="75.5" width="375" height="498.5"/>
                                         <subviews>
-                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
                                                 <rect key="frame" x="0.0" y="0.0" width="375" height="426"/>
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </imageView>
@@ -1507,9 +1507,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Olveira" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2FZ-TD-saL">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ozQ-nV-eJ6">
@@ -1548,9 +1547,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Pulpito" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MWi-bz-EW0">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ble-6f-zBA">
@@ -1561,6 +1559,10 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="1mc-AA-RIJ"/>
+                                                            <constraint firstAttribute="width" constant="80" id="Rx6-3H-AsH"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="2YC-pe-fNN" userLabel="StackViewDefTit2">
                                                         <rect key="frame" x="90" y="0.0" width="80" height="67"/>
@@ -1578,9 +1580,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Caceres" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zph-5i-1gf">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fTM-af-eRD">
@@ -1591,6 +1592,10 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="QQd-WG-DDV"/>
+                                                            <constraint firstAttribute="width" constant="80" id="meY-dm-d4Z"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="BIC-jw-al3" userLabel="StackViewDefTit3">
                                                         <rect key="frame" x="180" y="0.0" width="80" height="67"/>
@@ -1608,9 +1613,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Jacquet" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="04z-nU-zzK">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wPb-bx-Q1L">
@@ -1621,6 +1625,10 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="Q49-Un-NJM"/>
+                                                            <constraint firstAttribute="width" constant="80" id="SJp-VV-ByZ"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="HpV-V5-OvH" userLabel="StackViewDefTit4">
                                                         <rect key="frame" x="270" y="0.0" width="80" height="67"/>
@@ -1638,9 +1646,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cabral" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Msp-NQ-HZx">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bCz-Lw-wYh">
@@ -1651,69 +1658,80 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="dqf-WJ-tLx"/>
+                                                            <constraint firstAttribute="width" constant="80" id="zpd-bO-oKs"/>
+                                                        </constraints>
                                                     </stackView>
                                                 </subviews>
                                             </stackView>
-                                            <stackView autoresizesSubviews="NO" opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="cFg-fM-MBE" userLabel="StackViewMidTitulares">
-                                                <rect key="frame" x="16" y="194" width="346" height="79"/>
+                                            <stackView autoresizesSubviews="NO" opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="cFg-fM-MBE" userLabel="StackViewMidTitulares">
+                                                <rect key="frame" x="16" y="194" width="346" height="67"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="e2q-0u-xQf" userLabel="StackViewMidTit1">
-                                                        <rect key="frame" x="0.0" y="0.0" width="108.5" height="79"/>
+                                                        <rect key="frame" x="0.0" y="0.0" width="108.5" height="67"/>
                                                         <subviews>
-                                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="F2q-mN-JN3">
+                                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="YqC-fr-lHB">
                                                                 <rect key="frame" x="0.0" y="0.0" width="108.5" height="38"/>
                                                                 <gestureRecognizers/>
                                                                 <constraints>
-                                                                    <constraint firstAttribute="height" constant="38" id="dhd-b8-uDm"/>
-                                                                    <constraint firstAttribute="width" constant="80" id="h8b-oZ-sbP"/>
+                                                                    <constraint firstAttribute="height" constant="38" id="Kwh-vr-LyG"/>
+                                                                    <constraint firstAttribute="width" constant="80" id="iu8-AX-ULJ"/>
                                                                 </constraints>
-                                                                <connections>
-                                                                    <outletCollection property="gestureRecognizers" destination="W35-ro-qd6" appends="YES" id="NzE-T4-gPN"/>
-                                                                </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Silva" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uj2-yl-nrm">
-                                                                <rect key="frame" x="0.0" y="38" width="108.5" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Silva" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uj2-yl-nrm">
+                                                                <rect key="frame" x="0.0" y="38" width="108.5" height="14.5"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" constant="70" id="Bdt-zy-iaX"/>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="FV2-fI-mpu"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ejr-5m-7hw">
-                                                                <rect key="frame" x="0.0" y="64.5" width="108.5" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ejr-5m-7hw">
+                                                                <rect key="frame" x="0.0" y="52.5" width="108.5" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="HK1-3n-MLC"/>
+                                                                    <constraint firstAttribute="width" constant="70" id="ZTQ-GN-0Cq"/>
+                                                                </constraints>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                                 <nil key="textColor"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="width" constant="80" id="O8b-OZ-YEz"/>
-                                                            <constraint firstAttribute="height" constant="79" id="a3Y-Ra-8ox"/>
+                                                            <constraint firstAttribute="height" constant="67" id="GQX-3I-Lry"/>
+                                                            <constraint firstAttribute="width" constant="80" id="dwt-eb-RLJ"/>
                                                         </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="gdv-nE-cLU" userLabel="StackViewMidTit2">
-                                                        <rect key="frame" x="118.5" y="0.0" width="109" height="79"/>
+                                                        <rect key="frame" x="118.5" y="0.0" width="109" height="67"/>
                                                         <subviews>
                                                             <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="M8m-L8-iP3">
                                                                 <rect key="frame" x="0.0" y="0.0" width="109" height="38"/>
                                                                 <gestureRecognizers/>
                                                                 <constraints>
-                                                                    <constraint firstAttribute="width" constant="80" id="Ycd-6F-lhi"/>
+                                                                    <constraint firstAttribute="width" constant="70" id="Ycd-6F-lhi"/>
                                                                     <constraint firstAttribute="height" constant="38" id="tyU-e7-gmK"/>
                                                                 </constraints>
                                                                 <connections>
                                                                     <outletCollection property="gestureRecognizers" destination="lRg-Rr-99m" appends="YES" id="d3q-R2-GTU"/>
                                                                 </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Pachi" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ATX-6z-smI">
-                                                                <rect key="frame" x="0.0" y="38" width="109" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Pachi" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ATX-6z-smI">
+                                                                <rect key="frame" x="0.0" y="38" width="109" height="14.5"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" constant="70" id="6lc-5T-hZZ"/>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="9Ny-Zf-aTS"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Co1-Eq-GuD">
-                                                                <rect key="frame" x="0.0" y="64.5" width="109" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Co1-Eq-GuD">
+                                                                <rect key="frame" x="0.0" y="52.5" width="109" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                                 <nil key="textColor"/>
@@ -1721,33 +1739,36 @@
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="height" constant="79" id="LXa-OB-Sj8"/>
-                                                            <constraint firstAttribute="width" constant="80" id="eH8-TS-Xmw"/>
+                                                            <constraint firstAttribute="height" constant="67" id="BYc-90-UdL"/>
+                                                            <constraint firstAttribute="width" constant="80" id="CI3-X6-qqK"/>
                                                         </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7X9-Ct-K7j" userLabel="StackViewMidTit3">
-                                                        <rect key="frame" x="237.5" y="0.0" width="108.5" height="79"/>
+                                                        <rect key="frame" x="237.5" y="0.0" width="108.5" height="67"/>
                                                         <subviews>
                                                             <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="cFk-wP-371">
                                                                 <rect key="frame" x="0.0" y="0.0" width="108.5" height="38"/>
                                                                 <gestureRecognizers/>
                                                                 <constraints>
                                                                     <constraint firstAttribute="height" constant="38" id="npF-9j-ASc"/>
-                                                                    <constraint firstAttribute="width" constant="80" id="z1q-lf-5ic"/>
+                                                                    <constraint firstAttribute="width" constant="70" id="z1q-lf-5ic"/>
                                                                 </constraints>
                                                                 <connections>
                                                                     <outletCollection property="gestureRecognizers" destination="7IW-IH-S6P" appends="YES" id="R7l-Vs-XGf"/>
                                                                 </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Gomez" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EnB-qM-Io1">
-                                                                <rect key="frame" x="0.0" y="38" width="108.5" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gomez" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EnB-qM-Io1">
+                                                                <rect key="frame" x="0.0" y="38" width="108.5" height="14.5"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" constant="70" id="0QT-nO-gFt"/>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="nE4-OH-Zq7"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fLW-MD-4JY">
-                                                                <rect key="frame" x="0.0" y="64.5" width="108.5" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fLW-MD-4JY">
+                                                                <rect key="frame" x="0.0" y="52.5" width="108.5" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                                 <nil key="textColor"/>
@@ -1755,17 +1776,17 @@
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="height" constant="79" id="W1S-je-gee"/>
-                                                            <constraint firstAttribute="width" constant="80" id="wHr-uH-497"/>
+                                                            <constraint firstAttribute="height" constant="67" id="TuM-d0-yvV"/>
+                                                            <constraint firstAttribute="width" constant="80" id="tts-tZ-QRE"/>
                                                         </constraints>
                                                     </stackView>
                                                 </subviews>
                                             </stackView>
                                             <stackView autoresizesSubviews="NO" opaque="NO" contentMode="center" distribution="fillEqually" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Usi-26-k18" userLabel="StackViewStrTitulares">
-                                                <rect key="frame" x="54" y="302" width="260" height="79"/>
+                                                <rect key="frame" x="54" y="290" width="260" height="67"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="DMF-IC-gVn" userLabel="StackViewStrTit1">
-                                                        <rect key="frame" x="0.0" y="0.0" width="80" height="79"/>
+                                                        <rect key="frame" x="0.0" y="0.0" width="80" height="67"/>
                                                         <subviews>
                                                             <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="tlS-VK-vQt">
                                                                 <rect key="frame" x="0.0" y="0.0" width="80" height="38"/>
@@ -1778,28 +1799,33 @@
                                                                     <outletCollection property="gestureRecognizers" destination="tki-kX-MkL" appends="YES" id="q78-e7-Q8g"/>
                                                                 </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Roque" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ljg-Cc-r5K">
-                                                                <rect key="frame" x="0.0" y="38" width="80" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Roque" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ljg-Cc-r5K">
+                                                                <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="RtA-Ir-WJJ"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wyH-4Y-XJh">
-                                                                <rect key="frame" x="0.0" y="64.5" width="80" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wyH-4Y-XJh">
+                                                                <rect key="frame" x="0.0" y="52.5" width="80" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="oRS-UH-iLK"/>
+                                                                </constraints>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                                 <nil key="textColor"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="width" constant="80" id="TbQ-d1-Nfb"/>
-                                                            <constraint firstAttribute="height" constant="79" id="mKr-Lk-aT5"/>
+                                                            <constraint firstAttribute="width" constant="80" id="BnA-qx-ey7"/>
+                                                            <constraint firstAttribute="height" constant="67" id="jqG-sk-bBE"/>
                                                         </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="glx-L5-ocZ" userLabel="StackViewStrTit2">
-                                                        <rect key="frame" x="90" y="0.0" width="80" height="79"/>
+                                                        <rect key="frame" x="90" y="0.0" width="80" height="67"/>
                                                         <subviews>
                                                             <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="r1z-Z6-hs9">
                                                                 <rect key="frame" x="0.0" y="0.0" width="80" height="38"/>
@@ -1812,20 +1838,21 @@
                                                                     <outletCollection property="gestureRecognizers" destination="gfY-fe-pUX" appends="YES" id="yjE-J0-Zab"/>
                                                                 </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Derlis" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jJg-kU-fLB">
-                                                                <rect key="frame" x="0.0" y="38" width="80" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Derlis" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jJg-kU-fLB">
+                                                                <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
                                                                 <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="QQs-Tb-1ch"/>
                                                                     <constraint firstAttribute="width" constant="80" id="zWM-aq-f08"/>
                                                                 </constraints>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="thx-05-mdu">
-                                                                <rect key="frame" x="0.0" y="64.5" width="80" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="thx-05-mdu">
+                                                                <rect key="frame" x="0.0" y="52.5" width="80" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
                                                                 <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="1Hf-AF-HcZ"/>
                                                                     <constraint firstAttribute="width" constant="80" id="cDy-k7-woJ"/>
                                                                 </constraints>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
@@ -1834,13 +1861,12 @@
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="width" constant="80" id="Yl4-Ki-vJq"/>
-                                                            <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="80" id="kzz-ru-dPX"/>
-                                                            <constraint firstAttribute="height" constant="79" id="vGv-sH-NDh"/>
+                                                            <constraint firstAttribute="width" constant="80" id="RaI-GK-IXK"/>
+                                                            <constraint firstAttribute="height" constant="67" id="jaT-J6-CDv"/>
                                                         </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="hEx-3v-a0z" userLabel="StackViewStrTit3">
-                                                        <rect key="frame" x="180" y="0.0" width="80" height="79"/>
+                                                        <rect key="frame" x="180" y="0.0" width="80" height="67"/>
                                                         <subviews>
                                                             <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="png-transparent-chelsea-f-c-t-shirt-jersey-football-kit-t-shirt-tshirt-angle-jersey-removebg-preview" translatesAutoresizingMaskIntoConstraints="NO" id="66W-Jh-AXs">
                                                                 <rect key="frame" x="0.0" y="0.0" width="80" height="38"/>
@@ -1853,24 +1879,29 @@
                                                                     <outletCollection property="gestureRecognizers" destination="UPs-Zp-oZw" appends="YES" id="KzA-Yh-FLb"/>
                                                                 </connections>
                                                             </imageView>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Camacho" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eOh-7L-D6N">
-                                                                <rect key="frame" x="0.0" y="38" width="80" height="26.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Camacho" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eOh-7L-D6N">
+                                                                <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="akr-Tb-oWP"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
-                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ifp-sm-208">
-                                                                <rect key="frame" x="0.0" y="64.5" width="80" height="14.5"/>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ifp-sm-208">
+                                                                <rect key="frame" x="0.0" y="52.5" width="80" height="14.5"/>
                                                                 <color key="backgroundColor" systemColor="opaqueSeparatorColor"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="14.5" id="Glr-Dc-5c1"/>
+                                                                </constraints>
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12"/>
                                                                 <nil key="textColor"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
                                                         <constraints>
-                                                            <constraint firstAttribute="height" constant="79" id="3Nz-nM-Nqh"/>
-                                                            <constraint firstAttribute="width" constant="80" id="Y2G-Yj-d4G"/>
+                                                            <constraint firstAttribute="width" constant="80" id="ABD-ud-cnD"/>
+                                                            <constraint firstAttribute="height" constant="67" id="GwD-Qj-ykK"/>
                                                         </constraints>
                                                     </stackView>
                                                 </subviews>
@@ -1894,9 +1925,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Jean" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="27r-G4-IW1">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oKZ-7N-SE4">
@@ -1907,6 +1937,10 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="80" id="DDo-3r-W3d"/>
+                                                            <constraint firstAttribute="height" constant="67" id="M3M-Rh-7jk"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="cJE-rz-276" userLabel="StackViewDefSup5">
                                                         <rect key="frame" x="91" y="0.0" width="80" height="67"/>
@@ -1924,9 +1958,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tito" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4rV-2m-2VO">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EG4-mL-4G0">
@@ -1937,6 +1970,11 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <color key="tintColor" systemColor="systemGray6Color"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="9XL-pR-EEC"/>
+                                                            <constraint firstAttribute="width" constant="80" id="GDX-ME-C7O"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7pV-ug-nEQ" userLabel="StackViewMidSup4">
                                                         <rect key="frame" x="182" y="0.0" width="80" height="67"/>
@@ -1954,9 +1992,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cardozo" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Uzc-dq-2Xe">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1ct-iY-jT2">
@@ -1967,6 +2004,10 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="awz-aj-MrW"/>
+                                                            <constraint firstAttribute="width" constant="80" id="fWX-aK-a9r"/>
+                                                        </constraints>
                                                     </stackView>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="fAu-DP-tI9" userLabel="StackViewMidSup5">
                                                         <rect key="frame" x="273" y="0.0" width="80" height="67"/>
@@ -1984,9 +2025,8 @@
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Richard" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mG8-Xm-MUx">
                                                                 <rect key="frame" x="0.0" y="38" width="80" height="14.5"/>
-                                                                <color key="backgroundColor" systemColor="labelColor"/>
-                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                                                <color key="textColor" systemColor="systemBackgroundColor"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rival" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dXP-Bg-YqP">
@@ -1997,12 +2037,16 @@
                                                                 <nil key="highlightedColor"/>
                                                             </label>
                                                         </subviews>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="67" id="8Ka-ah-c8g"/>
+                                                            <constraint firstAttribute="width" constant="80" id="WlE-KE-UIh"/>
+                                                        </constraints>
                                                     </stackView>
                                                 </subviews>
-                                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                                <color key="backgroundColor" red="0.77498791881443296" green="0.77498791881443296" blue="0.77498791881443296" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </stackView>
                                         </subviews>
-                                        <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <color key="backgroundColor" systemColor="systemGray6Color"/>
                                         <constraints>
                                             <constraint firstItem="kW9-aX-Lvs" firstAttribute="leading" secondItem="NLY-CK-Vf6" secondAttribute="leading" constant="16" id="49A-O3-jjW"/>
                                             <constraint firstItem="NLY-CK-Vf6" firstAttribute="trailing" secondItem="cFg-fM-MBE" secondAttribute="trailing" constant="13" id="5xf-rm-y0U"/>
