@@ -35,22 +35,25 @@ struct ApiServiceImplementation {
         return Session(configuration: configuration)
     }()
     
-    func getJugadores(posicion: String, precio:String, completion: @escaping ([Jugadores]) -> Void) {
-        AF.request(baseUrl+"jugadores/?" + posicion + precio,headers: headers_dict).responseJSON { response in
-            switch response.result {
-            case .success(let data):
-                do {
-                    let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
-                    let parsingData = try JSONDecoder().decode([Jugadores].self, from: jsonData)
-                    completion(parsingData)
-                } catch {
-                    print("Parsing error: \(error)")
+    func getJugadores(posicion: String, precio:String, equipo__nombre: String, completion: @escaping ([Jugadores]) -> Void) {
+            AF.request(baseUrl+"jugadores/?" + posicion + precio + equipo__nombre,headers: headers_dict).responseJSON { response in
+                switch response.result {
+                case .success(let data):
+                    do {
+                        let jsonData = try JSONSerialization.data(withJSONObject: data, options: [])
+                        let parsingData = try JSONDecoder().decode([Jugadores].self, from: jsonData)
+                        completion(parsingData)
+                        
+                        
+                    } catch {
+                        print("Parsing error: \(error)")
+                    }
+                case .failure(let error):
+                    print("Error fetching data: \(error.localizedDescription)")
                 }
-            case .failure(let error):
-                print("Error fetching data: \(error.localizedDescription)")
             }
         }
-    }
+
     
     ///ASDASDASDASDASDASDASDASDASDASD
     
