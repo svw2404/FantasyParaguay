@@ -1158,7 +1158,7 @@
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </stackView>
                                             <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="4HV-Nx-I3E" userLabel="StackViewKeepers">
-                                                <rect key="frame" x="103" y="3.6666666666666572" width="168" height="91"/>
+                                                <rect key="frame" x="103" y="3.6666666666666643" width="168" height="91"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Sh3-qc-ody" userLabel="StackViewGoalie1">
                                                         <rect key="frame" x="0.0" y="0.0" width="80" height="91"/>
@@ -1402,11 +1402,11 @@
             <objects>
                 <viewController id="BEW-wm-g54" customClass="ViewControllerPickTeam" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="UId-Ej-Hz4">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Djg-Uz-Uut">
-                                <rect key="frame" x="0.0" y="0.0" width="375" height="598"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="S0F-Hb-3VU">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="75.5"/>
@@ -1495,10 +1495,10 @@
                                         </subviews>
                                     </stackView>
                                     <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wbk-d0-blh">
-                                        <rect key="frame" x="0.0" y="75.5" width="375" height="522.5"/>
+                                        <rect key="frame" x="0.0" y="75.5" width="375" height="498.5"/>
                                         <subviews>
                                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Captura de pantalla 2023-04-17 a la(s) 13.51.58" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
-                                                <rect key="frame" x="0.0" y="0.0" width="375" height="450"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="375" height="426"/>
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </imageView>
                                             <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="INk-u9-3Mn" userLabel="StackViewArqTitular">
@@ -1920,7 +1920,7 @@
                                                 </subviews>
                                             </stackView>
                                             <stackView opaque="NO" contentMode="scaleToFill" spacing="11" translatesAutoresizingMaskIntoConstraints="NO" id="Tde-DO-CKF" userLabel="StackViewSuplentes">
-                                                <rect key="frame" x="8" y="452.5" width="353" height="67"/>
+                                                <rect key="frame" x="8" y="428.5" width="353" height="67"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="5jG-wq-qU4" userLabel="StackViewArqSup1">
                                                         <rect key="frame" x="0.0" y="0.0" width="80" height="67"/>
@@ -4079,8 +4079,8 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                     </imageView>
                                 </subviews>
                             </stackView>
-                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="fWF-vw-UMd">
-                                <rect key="frame" x="29" y="128" width="317" height="36"/>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="fWF-vw-UMd">
+                                <rect key="frame" x="29" y="140" width="316" height="36"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Spvo. Trinidense" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lra-xl-psF">
                                         <rect key="frame" x="0.0" y="0.0" width="100" height="36"/>
@@ -4091,20 +4091,20 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="2" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8ro-uT-ga8">
-                                        <rect key="frame" x="130" y="0.0" width="13.5" height="36"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8ro-uT-ga8">
+                                        <rect key="frame" x="130" y="0.0" width="12.5" height="36"/>
                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="R9X-FI-9PD">
-                                        <rect key="frame" x="173.5" y="0.0" width="13.5" height="36"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="R9X-FI-9PD">
+                                        <rect key="frame" x="172.5" y="0.0" width="13.5" height="36"/>
                                         <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tacuary" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="opC-DD-zW8">
-                                        <rect key="frame" x="217" y="0.0" width="100" height="36"/>
+                                        <rect key="frame" x="216" y="0.0" width="100" height="36"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="100" id="iVE-eE-6kI"/>
                                         </constraints>
@@ -4115,7 +4115,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 </subviews>
                             </stackView>
                             <stackView opaque="NO" contentMode="scaleToFill" spacing="40" translatesAutoresizingMaskIntoConstraints="NO" id="bLY-2j-wfq">
-                                <rect key="frame" x="44" y="172" width="287.5" height="360"/>
+                                <rect key="frame" x="44" y="192" width="287.5" height="360"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="MbY-06-THk">
                                         <rect key="frame" x="0.0" y="0.0" width="30" height="360"/>
@@ -4318,14 +4318,15 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <viewLayoutGuide key="safeArea" id="PGS-RE-i8P"/>
                         <color key="backgroundColor" systemColor="systemGray6Color"/>
                         <constraints>
-                            <constraint firstItem="PGS-RE-i8P" firstAttribute="bottom" secondItem="bLY-2j-wfq" secondAttribute="bottom" constant="86" id="5yF-G3-lwX"/>
+                            <constraint firstItem="PGS-RE-i8P" firstAttribute="trailing" secondItem="fWF-vw-UMd" secondAttribute="trailing" constant="30" id="1AO-8s-hT7"/>
+                            <constraint firstItem="bLY-2j-wfq" firstAttribute="leading" secondItem="PGS-RE-i8P" secondAttribute="leading" constant="44" id="5yF-7d-GsR"/>
+                            <constraint firstItem="bLY-2j-wfq" firstAttribute="top" secondItem="fWF-vw-UMd" secondAttribute="bottom" constant="16" id="BJg-bi-gqB"/>
                             <constraint firstItem="VLb-Pk-SD1" firstAttribute="leading" secondItem="PGS-RE-i8P" secondAttribute="leading" constant="18" id="CBX-fS-Cwc"/>
-                            <constraint firstItem="bLY-2j-wfq" firstAttribute="leading" secondItem="PGS-RE-i8P" secondAttribute="leading" constant="44" id="MKj-pc-WfN"/>
+                            <constraint firstItem="PGS-RE-i8P" firstAttribute="trailing" secondItem="bLY-2j-wfq" secondAttribute="trailing" constant="43.5" id="TVm-un-jM0"/>
                             <constraint firstItem="PGS-RE-i8P" firstAttribute="trailing" secondItem="VLb-Pk-SD1" secondAttribute="trailing" constant="17.5" id="XCD-YO-fR6"/>
                             <constraint firstItem="VLb-Pk-SD1" firstAttribute="top" secondItem="PGS-RE-i8P" secondAttribute="top" constant="18" id="Zzj-BW-R1D"/>
-                            <constraint firstItem="fWF-vw-UMd" firstAttribute="leading" secondItem="PGS-RE-i8P" secondAttribute="leading" constant="29" id="jVH-B6-cba"/>
-                            <constraint firstItem="PGS-RE-i8P" firstAttribute="trailing" secondItem="fWF-vw-UMd" secondAttribute="trailing" constant="29" id="n8B-aT-tew"/>
-                            <constraint firstItem="PGS-RE-i8P" firstAttribute="trailing" secondItem="bLY-2j-wfq" secondAttribute="trailing" constant="43.5" id="wAS-XI-OIQ"/>
+                            <constraint firstItem="PGS-RE-i8P" firstAttribute="bottom" secondItem="bLY-2j-wfq" secondAttribute="bottom" constant="66" id="cXS-Jf-qUF"/>
+                            <constraint firstItem="fWF-vw-UMd" firstAttribute="leading" secondItem="PGS-RE-i8P" secondAttribute="leading" constant="29" id="wgV-1C-Ngb"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="S9r-Gs-uF8"/>
