@@ -9,6 +9,7 @@ import UIKit
 import DropDown
 
 class ViewControllerBuscarJugadores: UIViewController {
+    var counter: Int? = nil
     static var objeto_jugador: Jugadores? = nil
     static var index: Int? = nil
     @IBOutlet weak var vwDropDownPosicion: UIView!
@@ -22,7 +23,7 @@ class ViewControllerBuscarJugadores: UIViewController {
     @IBOutlet weak var btnPrecio: UIButton!
     @IBOutlet weak var btnClubes: UIButton!
     
-    
+    var filter: String? = nil
         // Do any additional setup after loading the view.
     
     
@@ -39,6 +40,7 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         override func viewDidLoad() {
             super.viewDidLoad()
+            counter = 0
             lblPosicion.layer.cornerRadius = 10
             btnPosicion.layer.borderWidth = 2
             btnPosicion.layer.cornerRadius = 5
@@ -54,7 +56,16 @@ class ViewControllerBuscarJugadores: UIViewController {
             btnClubes.layer.cornerRadius = 5
             btnClubes.layer.borderColor = UIColor.systemGreen.cgColor
             jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
-            ApiServiceImplementation().getJugadores(posicion: "", precio: "",equipo__nombre: ""){ Result in
+            
+            if counter == 0 {
+                filter = "&posicion=" + ViewControllerPickTeam.busqueda!
+                
+                lblPosicion.text = ViewControllerPickTeam.busqueda!
+            }
+            else{
+                filter = ""
+            }
+            ApiServiceImplementation().getJugadores(posicion: "" + filter!, precio: "",equipo__nombre: ""){ Result in
                 self.data = Result
                 DispatchQueue.main.async {
                     self.jugadoresTableView.reloadData()
@@ -67,6 +78,7 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         
         @IBAction func showPosicionesOptions (_ sender:Any){
+            counter=1
             dropDownPosicion.show()
         }
         @IBAction func showPrecioOptions (_ sender:Any){
@@ -85,14 +97,18 @@ class ViewControllerBuscarJugadores: UIViewController {
             dropDownPosicion.bottomOffset = CGPoint(x:0,y:(dropDownPosicion.anchorView?.plainView.bounds.height)!)
             dropDownPosicion.topOffset = CGPoint(x:0,y:-(dropDownPosicion.anchorView?.plainView.bounds.height)!)
             dropDownPosicion.direction = .bottom
+            
             dropDownPosicion.selectionAction = {[unowned self] (index:Int, item:String)in
                 print("Selected Item: \(item) at index: \(index)")
                 self.lblPosicion.text = posicionArray[index]
+                
+                
                 
                 if posicionArray.firstIndex(of: item)  == 0{
                     item_posicion = ""
                 }
                 else{item_posicion = item}
+                
                 ApiServiceImplementation().getJugadores(posicion: "&posicion=" + item_posicion, precio: "&precio=" + item_precio, equipo__nombre: "&equipo__nombre=" + item_equipo){ Result in
                         self.data = Result
                         DispatchQueue.main.async {

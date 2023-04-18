@@ -2116,6 +2116,8 @@
                         <outlet property="defense5Suplente" destination="cJE-rz-276" id="Lst-aQ-UtB"/>
                         <outlet property="goalkeeperSuplente" destination="5jG-wq-qU4" id="cXU-w8-riP"/>
                         <outlet property="goalkeeperTitular" destination="sQo-PI-ER2" id="vWM-8B-eJD"/>
+                        <outlet property="labelEquipo1" destination="ozQ-nV-eJ6" id="BWz-GJ-nzF"/>
+                        <outlet property="labelGoalKeeper1" destination="2FZ-TD-saL" id="BgS-Sh-RLP"/>
                         <outlet property="midfielder1Titular" destination="e2q-0u-xQf" id="V0a-p9-VS6"/>
                         <outlet property="midfielder2Titular" destination="gdv-nE-cLU" id="kCI-JW-4DX"/>
                         <outlet property="midfielder3Titular" destination="7X9-Ct-K7j" id="EBu-OU-Gvi"/>
