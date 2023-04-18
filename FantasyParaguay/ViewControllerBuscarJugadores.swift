@@ -189,8 +189,15 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
             let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
+            
+            
+            
             ViewControllerPickTeam.seleccion = true
-            ViewControllerBuscarJugadores.index = ViewControllerPickTeam.index
+            
+            ViewControllerBuscarJugadores.index =  ViewControllerPickTeam.index
+            
+            
+            
             ViewControllerBuscarJugadores.objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
                                            id: data[indexPath.row].id,
                                            id_api: data[indexPath.row].id_api,
@@ -207,6 +214,8 @@ class ViewControllerBuscarJugadores: UIViewController {
                                            precio: data[indexPath.row].precio,
                                            lesionado: data[indexPath.row].lesionado
             )
+            
+            ViewControllerPickTeam.listaOriginal[ViewControllerPickTeam.index!] = ViewControllerBuscarJugadores.objeto_jugador!
             
             /*
             "id": 1,
@@ -228,7 +237,7 @@ class ViewControllerBuscarJugadores: UIViewController {
             
             
             performSegue(withIdentifier: "irPlantilla", sender: self)
-            
+            //navigationController?.popViewController(animated: true)
         }
     }
 

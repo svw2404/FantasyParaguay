@@ -1691,6 +1691,9 @@
                                                                     <constraint firstAttribute="height" constant="38" id="Kwh-vr-LyG"/>
                                                                     <constraint firstAttribute="width" constant="80" id="iu8-AX-ULJ"/>
                                                                 </constraints>
+                                                                <connections>
+                                                                    <outletCollection property="gestureRecognizers" destination="W35-ro-qd6" appends="YES" id="DXd-aD-rvs"/>
+                                                                </connections>
                                                             </imageView>
                                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Silva" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uj2-yl-nrm">
                                                                 <rect key="frame" x="0.0" y="38" width="108.5" height="14.5"/>
@@ -2116,8 +2119,36 @@
                         <outlet property="defense5Suplente" destination="cJE-rz-276" id="Lst-aQ-UtB"/>
                         <outlet property="goalkeeperSuplente" destination="5jG-wq-qU4" id="cXU-w8-riP"/>
                         <outlet property="goalkeeperTitular" destination="sQo-PI-ER2" id="vWM-8B-eJD"/>
+                        <outlet property="labelDef1" destination="MWi-bz-EW0" id="l7E-Gm-AQR"/>
+                        <outlet property="labelDef2" destination="Zph-5i-1gf" id="Xb0-eH-KOj"/>
+                        <outlet property="labelDef3" destination="04z-nU-zzK" id="oBw-Ne-XlZ"/>
+                        <outlet property="labelDef4" destination="Msp-NQ-HZx" id="bsA-w5-d1S"/>
+                        <outlet property="labelDelant1" destination="Ljg-Cc-r5K" id="mX4-dV-P5p"/>
+                        <outlet property="labelDelant2" destination="jJg-kU-fLB" id="9Cy-8p-LRy"/>
+                        <outlet property="labelDelant3" destination="eOh-7L-D6N" id="sdb-Ya-nEf"/>
                         <outlet property="labelEquipo1" destination="ozQ-nV-eJ6" id="BWz-GJ-nzF"/>
+                        <outlet property="labelEquipo10" destination="thx-05-mdu" id="TIY-16-ghv"/>
+                        <outlet property="labelEquipo11" destination="Ifp-sm-208" id="SYZ-gS-Fws"/>
+                        <outlet property="labelEquipo12" destination="oKZ-7N-SE4" id="2ba-VN-ycZ"/>
+                        <outlet property="labelEquipo13" destination="EG4-mL-4G0" id="zM4-r1-rnc"/>
+                        <outlet property="labelEquipo14" destination="1ct-iY-jT2" id="XOP-7n-HS9"/>
+                        <outlet property="labelEquipo15" destination="dXP-Bg-YqP" id="jVf-Xu-vYN"/>
+                        <outlet property="labelEquipo2" destination="Ble-6f-zBA" id="jlv-tO-tXe"/>
+                        <outlet property="labelEquipo3" destination="fTM-af-eRD" id="F27-Td-o9g"/>
+                        <outlet property="labelEquipo4" destination="wPb-bx-Q1L" id="OjR-9P-69x"/>
+                        <outlet property="labelEquipo5" destination="bCz-Lw-wYh" id="eNd-iF-4xb"/>
+                        <outlet property="labelEquipo6" destination="ejr-5m-7hw" id="cLr-I9-7tO"/>
+                        <outlet property="labelEquipo7" destination="Co1-Eq-GuD" id="zRk-g8-34S"/>
+                        <outlet property="labelEquipo8" destination="fLW-MD-4JY" id="IOs-PM-BqT"/>
+                        <outlet property="labelEquipo9" destination="wyH-4Y-XJh" id="YpN-sI-833"/>
                         <outlet property="labelGoalKeeper1" destination="2FZ-TD-saL" id="BgS-Sh-RLP"/>
+                        <outlet property="labelMid1" destination="uj2-yl-nrm" id="ldh-Ek-S0F"/>
+                        <outlet property="labelMid2" destination="ATX-6z-smI" id="TX9-ZV-zN8"/>
+                        <outlet property="labelMid3" destination="EnB-qM-Io1" id="8UY-Ga-gac"/>
+                        <outlet property="labelSup1" destination="27r-G4-IW1" id="8E4-8a-uCs"/>
+                        <outlet property="labelSup2" destination="4rV-2m-2VO" id="nhX-P2-fcE"/>
+                        <outlet property="labelSup3" destination="Uzc-dq-2Xe" id="p2C-0W-oFh"/>
+                        <outlet property="labelSup4" destination="mG8-Xm-MUx" id="MP0-wI-lPV"/>
                         <outlet property="midfielder1Titular" destination="e2q-0u-xQf" id="V0a-p9-VS6"/>
                         <outlet property="midfielder2Titular" destination="gdv-nE-cLU" id="kCI-JW-4DX"/>
                         <outlet property="midfielder3Titular" destination="7X9-Ct-K7j" id="EBu-OU-Gvi"/>

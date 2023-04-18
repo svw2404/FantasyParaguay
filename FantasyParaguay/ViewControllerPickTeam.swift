@@ -10,24 +10,41 @@ import UIKit
 
 class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     
-        var jugador1 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador2 = Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "Serg", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador3 = Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "Cam", nombre: "Nestor", apellido: "Caceres", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador4 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador5 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador6 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador7 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador8 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador9 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador10 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador11 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador12 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador13 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador14 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
-        var jugador15 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+    var jugador1 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador2 = Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "S.Pulpito", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador3 = Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "L.Abelardo", nombre: "Luis", apellido: "Abelardo", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador4 = Jugadores(equipo: "Libertad", id: 1, id_api: 1, nombre_abreviado: "I.Don", nombre: "Ignacio", apellido: "Don", posicion: "POR", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador5 = Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Rodriguez", nombre: "Rodolfo", apellido: "Rodriguez", posicion: "POR", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador6 = Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "J.Santacruz", nombre: "Juan", apellido: "Santacruz", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador7 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "L.Caceres", nombre: "Luis", apellido: "Caceres", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador8 = Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "A.Benitez", nombre: "ALcides", apellido: "Benitez", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador9 = Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "R.ROdriguez", nombre: "Rene", apellido: "Rodriguez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador10 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "A.Balbuena", nombre: "Andres", apellido: "Balbuena", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador11 = Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "W.Ortiz", nombre: "Walter", apellido: "Ortiz", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador12 = Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Garcia", nombre: "Rolando", apellido: "Garcia", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador13 = Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "D.Gonzalez", nombre: "Digno", apellido: "Gonzalez", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador14 = Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "M.Medina", nombre: "Marcelo", apellido: "Medina", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador15 = Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "J.Caceres", nombre: "Juan", apellido: "Caceres", posicion: "MMED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
     
     
-        var listaJugadores = [Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "Serg", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)]
+        static var listaOriginal = [Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "S.Olveira", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "S.Pulpito", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "L.Abelardo", nombre: "Luis", apellido: "Abelardo", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Libertad", id: 1, id_api: 1, nombre_abreviado: "I.Don", nombre: "Ignacio", apellido: "Don", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Rodriguez", nombre: "Rodolfo", apellido: "Rodriguez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "J.Santacruz", nombre: "Juan", apellido: "Santacruz", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "L.Caceres", nombre: "Luis", apellido: "Caceres", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "A.Benitez", nombre: "ALcides", apellido: "Benitez", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "R.Rodriguez", nombre: "Rene", apellido: "Rodriguez", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "A.Balbuena", nombre: "Andres", apellido: "Balbuena", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "W.Ortiz", nombre: "Walter", apellido: "Ortiz", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Garcia", nombre: "Rolando", apellido: "Garcia", posicion: "POR", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "D.Gonzalez", nombre: "Digno", apellido: "Gonzalez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "M.Medina", nombre: "Marcelo", apellido: "Medina", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "J.Caceres", nombre: "Juan", apellido: "Caceres", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+                                   
+             ]
+    var listaJugadores = ViewControllerPickTeam.listaOriginal
     
 //    var tag0 = 0
 //    var tag1 = 1
@@ -65,8 +82,55 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
             }
         }
         
-        labelGoalKeeper1.text = listaJugadores[0].nombre_abreviado
-        labelEquipo1.text = listaJugadores[1].equipo
+        labelGoalKeeper1.text = listaJugadores[0].apellido
+        labelEquipo1.text = listaJugadores[0].equipo
+        
+        
+        labelDef1.text = listaJugadores[1].apellido
+        labelEquipo2.text = listaJugadores[1].equipo
+        
+        labelDef2.text = listaJugadores[2].apellido
+        labelEquipo3.text = listaJugadores[2].equipo
+        
+        labelDef3.text = listaJugadores[3].apellido
+        labelEquipo4.text = listaJugadores[3].equipo
+        
+        labelDef4.text = listaJugadores[4].apellido
+        labelEquipo5.text = listaJugadores[4].equipo
+        
+        labelMid1.text = listaJugadores[5].apellido
+        labelEquipo6.text = listaJugadores[5].equipo
+        
+        labelMid2.text = listaJugadores[6].apellido
+        labelEquipo7.text = listaJugadores[6].equipo
+        
+        labelMid3.text = listaJugadores[7].apellido
+        labelEquipo8.text = listaJugadores[7].equipo
+        
+        labelDelant1.text = listaJugadores[8].apellido
+        labelEquipo9.text = listaJugadores[8].equipo
+        
+        labelDelant2.text = listaJugadores[9].apellido
+        labelEquipo10.text = listaJugadores[9].equipo
+        
+        labelDelant3.text = listaJugadores[10].apellido
+        labelEquipo11.text = listaJugadores[10].equipo
+        
+        labelSup1.text = listaJugadores[11].apellido
+        labelEquipo12.text = listaJugadores[11].equipo
+        
+        labelSup2.text = listaJugadores[12].apellido
+        labelEquipo13.text = listaJugadores[12].equipo
+        
+        labelSup3.text = listaJugadores[13].apellido
+        labelEquipo14.text = listaJugadores[13].equipo
+        
+        labelSup4.text = listaJugadores[14].apellido
+        labelEquipo15.text = listaJugadores[14].equipo
+        
+        
+        
+        
         
         self.goalkeeperTitular.tag = tag[0]
         
@@ -246,6 +310,64 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     @IBOutlet weak var labelGoalKeeper1: UILabel!
     
     @IBOutlet weak var labelEquipo1: UILabel!
+    
+    
+    @IBOutlet weak var labelDef1: UILabel!
+    
+    @IBOutlet weak var labelEquipo2: UILabel!
+    
+    @IBOutlet weak var labelDef2: UILabel!
+    
+    @IBOutlet weak var labelEquipo3: UILabel!
+    
+    
+    @IBOutlet weak var labelDef3: UILabel!
+    
+    @IBOutlet weak var labelEquipo4: UILabel!
+    
+    @IBOutlet weak var labelDef4: UILabel!
+    
+    @IBOutlet weak var labelEquipo5: UILabel!
+    
+    @IBOutlet weak var labelMid1: UILabel!
+    
+    @IBOutlet weak var labelEquipo6: UILabel!
+    
+    
+    @IBOutlet weak var labelMid2: UILabel!
+    
+    @IBOutlet weak var labelEquipo7: UILabel!
+    
+    @IBOutlet weak var labelMid3: UILabel!
+    
+    @IBOutlet weak var labelEquipo8: UILabel!
+    
+    @IBOutlet weak var labelDelant1: UILabel!
+    
+    @IBOutlet weak var labelEquipo9: UILabel!
+    @IBOutlet weak var labelDelant2: UILabel!
+    
+    @IBOutlet weak var labelEquipo10: UILabel!
+    @IBOutlet weak var labelDelant3: UILabel!
+    
+    @IBOutlet weak var labelEquipo11: UILabel!
+    
+    @IBOutlet weak var labelSup1: UILabel!
+    
+    @IBOutlet weak var labelEquipo12: UILabel!
+    
+    @IBOutlet weak var labelSup2: UILabel!
+    
+    @IBOutlet weak var labelEquipo13: UILabel!
+    @IBOutlet weak var labelSup3: UILabel!
+    
+    @IBOutlet weak var labelEquipo14: UILabel!
+    @IBOutlet weak var labelSup4: UILabel!
+    
+    @IBOutlet weak var labelEquipo15: UILabel!
+    
+    
+    
     
     func toastError(message : String, font: UIFont) {
             let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 135, y: self.view.frame.size.height-130, width: 260, height: 35))
@@ -863,7 +985,7 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
             print("nada")
         }
         
-        
+        self.viewDidLoad()
     }
     
     
