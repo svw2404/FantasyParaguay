@@ -17,15 +17,9 @@ class ViewControllerPerfil: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         ViewControllerPerfil.itembar = tabBarController?.tabBar.items
-        if UserDefaultManager.getToken() == ""{
-              // Deshabilitar el Navigation Item
-            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = false
-            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = false
-        }
-        else{
-            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = true
-            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = true
-            
+        if UserDefaultManager.getToken() != ""{
+            let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+            self.navigationController?.pushViewController(storyboard, animated: true)
         }
     }
     

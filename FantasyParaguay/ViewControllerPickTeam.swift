@@ -12,10 +12,6 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     static var index: Int? = nil
     override func viewDidLoad() {
         super.viewDidLoad()
-        if UserDefaultManager.getToken() == "" {
-
-            self.performSegue(withIdentifier: "irPerfil", sender: self)
-        }
         
         objetoTraido = ViewControllerBuscarJugadores.objeto_jugador
         
