@@ -28,8 +28,8 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     
     
         static var listaOriginal = [Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "S.Olveira", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
-                                   Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "S.Pulpito", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
-                                   Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "L.Abelardo", nombre: "Luis", apellido: "Abelardo", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Cerro Porteño", id: 1, id_api: 1, nombre_abreviado: "S.Pulpito", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Cerro Porteño", id: 1, id_api: 1, nombre_abreviado: "L.Abelardo", nombre: "Luis", apellido: "Abelardo", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Libertad", id: 1, id_api: 1, nombre_abreviado: "I.Don", nombre: "Ignacio", apellido: "Don", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Rodriguez", nombre: "Rodolfo", apellido: "Rodriguez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "J.Santacruz", nombre: "Juan", apellido: "Santacruz", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
@@ -39,8 +39,8 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
                                    Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "A.Balbuena", nombre: "Andres", apellido: "Balbuena", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "W.Ortiz", nombre: "Walter", apellido: "Ortiz", posicion: "DEL", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Nacional", id: 1, id_api: 1, nombre_abreviado: "R.Garcia", nombre: "Rolando", apellido: "Garcia", posicion: "POR", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
-                                   Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "D.Gonzalez", nombre: "Digno", apellido: "Gonzalez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
-                                   Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "M.Medina", nombre: "Marcelo", apellido: "Medina", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Luqueño", id: 1, id_api: 1, nombre_abreviado: "D.Gonzalez", nombre: "Digno", apellido: "Gonzalez", posicion: "DEF", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
+                                   Jugadores(equipo: "Luqueño", id: 1, id_api: 1, nombre_abreviado: "M.Medina", nombre: "Marcelo", apellido: "Medina", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),
                                    Jugadores(equipo: "Guarani", id: 1, id_api: 1, nombre_abreviado: "J.Caceres", nombre: "Juan", apellido: "Caceres", posicion: "MED", peso: "80", altura: "1,81", foto: nil, foto_image: nil, nacionalidad: "Uruguay", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
                                    
              ]
@@ -84,49 +84,64 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
         
         labelGoalKeeper1.text = listaJugadores[0].apellido
         labelEquipo1.text = listaJugadores[0].equipo
+        remera1.image = UIImage(named: hashmapRemeras[listaJugadores[0].equipo!]!)
         
-        
+
         labelDef1.text = listaJugadores[1].apellido
         labelEquipo2.text = listaJugadores[1].equipo
+        remera2.image = UIImage(named: hashmapRemeras[listaJugadores[1].equipo!]!)
         
         labelDef2.text = listaJugadores[2].apellido
         labelEquipo3.text = listaJugadores[2].equipo
+        remera3.image = UIImage(named: hashmapRemeras[listaJugadores[2].equipo!]!)
         
         labelDef3.text = listaJugadores[3].apellido
         labelEquipo4.text = listaJugadores[3].equipo
+        remera4.image = UIImage(named: hashmapRemeras[listaJugadores[3].equipo!]!)
         
         labelDef4.text = listaJugadores[4].apellido
         labelEquipo5.text = listaJugadores[4].equipo
+        remera5.image = UIImage(named: hashmapRemeras[listaJugadores[4].equipo!]!)
         
         labelMid1.text = listaJugadores[5].apellido
         labelEquipo6.text = listaJugadores[5].equipo
+        remera6.image = UIImage(named: hashmapRemeras[listaJugadores[5].equipo!]!)
         
         labelMid2.text = listaJugadores[6].apellido
         labelEquipo7.text = listaJugadores[6].equipo
+        remera7.image = UIImage(named: hashmapRemeras[listaJugadores[6].equipo!]!)
         
         labelMid3.text = listaJugadores[7].apellido
         labelEquipo8.text = listaJugadores[7].equipo
+        remera8.image = UIImage(named: hashmapRemeras[listaJugadores[7].equipo!]!)
         
         labelDelant1.text = listaJugadores[8].apellido
         labelEquipo9.text = listaJugadores[8].equipo
+        remera9.image = UIImage(named: hashmapRemeras[listaJugadores[8].equipo!]!)
         
         labelDelant2.text = listaJugadores[9].apellido
         labelEquipo10.text = listaJugadores[9].equipo
+        remera10.image = UIImage(named: hashmapRemeras[listaJugadores[9].equipo!]!)
         
         labelDelant3.text = listaJugadores[10].apellido
         labelEquipo11.text = listaJugadores[10].equipo
+        remera11.image = UIImage(named: hashmapRemeras[listaJugadores[10].equipo!]!)
         
         labelSup1.text = listaJugadores[11].apellido
         labelEquipo12.text = listaJugadores[11].equipo
+        remera12.image = UIImage(named: hashmapRemeras[listaJugadores[11].equipo!]!)
         
         labelSup2.text = listaJugadores[12].apellido
         labelEquipo13.text = listaJugadores[12].equipo
+        remera13.image = UIImage(named: hashmapRemeras[listaJugadores[12].equipo!]!)
         
         labelSup3.text = listaJugadores[13].apellido
         labelEquipo14.text = listaJugadores[13].equipo
+        remera14.image = UIImage(named: hashmapRemeras[listaJugadores[13].equipo!]!)
         
         labelSup4.text = listaJugadores[14].apellido
         labelEquipo15.text = listaJugadores[14].equipo
+        remera15.image = UIImage(named: hashmapRemeras[listaJugadores[14].equipo!]!)
         
         
         
@@ -365,6 +380,40 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     @IBOutlet weak var labelSup4: UILabel!
     
     @IBOutlet weak var labelEquipo15: UILabel!
+    
+    
+    @IBOutlet weak var remera1: UIImageView!
+    
+    
+    @IBOutlet weak var remera2: UIImageView!
+    
+    
+    @IBOutlet weak var remera3: UIImageView!
+    
+    
+    @IBOutlet weak var remera4: UIImageView!
+    
+    @IBOutlet weak var remera5: UIImageView!
+    
+    @IBOutlet weak var remera6: UIImageView!
+    
+    @IBOutlet weak var remera7: UIImageView!
+    
+    @IBOutlet weak var remera8: UIImageView!
+    
+    @IBOutlet weak var remera9: UIImageView!
+    
+    @IBOutlet weak var remera10: UIImageView!
+    
+    @IBOutlet weak var remera11: UIImageView!
+    
+    @IBOutlet weak var remera12: UIImageView!
+    
+    @IBOutlet weak var remera13: UIImageView!
+    
+    @IBOutlet weak var remera14: UIImageView!
+    
+    @IBOutlet weak var remera15: UIImageView!
     
     
     
@@ -985,7 +1034,7 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
             print("nada")
         }
         
-        self.viewDidLoad()
+        
     }
     
     

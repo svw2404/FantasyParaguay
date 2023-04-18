@@ -2154,6 +2154,21 @@
                         <outlet property="midfielder3Titular" destination="7X9-Ct-K7j" id="EBu-OU-Gvi"/>
                         <outlet property="midfielder4Suplente" destination="7pV-ug-nEQ" id="YdS-li-GDg"/>
                         <outlet property="midfielder5Suplente" destination="fAu-DP-tI9" id="RtC-SV-jlg"/>
+                        <outlet property="remera1" destination="NKb-PE-d6e" id="axt-4Q-Ggh"/>
+                        <outlet property="remera10" destination="r1z-Z6-hs9" id="ifP-CX-xwa"/>
+                        <outlet property="remera11" destination="66W-Jh-AXs" id="tzG-de-URq"/>
+                        <outlet property="remera12" destination="01I-bz-3x8" id="cOD-oW-V1d"/>
+                        <outlet property="remera13" destination="WWF-SZ-MNO" id="M9Z-J6-UTi"/>
+                        <outlet property="remera14" destination="2id-Xa-9ZG" id="zkY-HZ-uMQ"/>
+                        <outlet property="remera15" destination="Xgg-la-0ms" id="wKd-Qa-x49"/>
+                        <outlet property="remera2" destination="wQg-Ms-1vF" id="jli-0D-ZW3"/>
+                        <outlet property="remera3" destination="lry-cF-tv4" id="win-fu-kpM"/>
+                        <outlet property="remera4" destination="uat-as-yMF" id="ahu-Iq-0ww"/>
+                        <outlet property="remera5" destination="K0R-ID-gUo" id="kAr-t5-Wcj"/>
+                        <outlet property="remera6" destination="YqC-fr-lHB" id="Lkt-UQ-6f1"/>
+                        <outlet property="remera7" destination="M8m-L8-iP3" id="YFw-Ox-cHC"/>
+                        <outlet property="remera8" destination="cFk-wP-371" id="DoR-wy-YSc"/>
+                        <outlet property="remera9" destination="tlS-VK-vQt" id="qt5-nh-0Mu"/>
                         <outlet property="stackInfo" destination="S0F-Hb-3VU" id="xq7-N6-4La"/>
                         <outlet property="stackViewArqueroTitular" destination="INk-u9-3Mn" id="58J-Or-Pjb"/>
                         <outlet property="stackViewDefensasTitulares" destination="kW9-aX-Lvs" id="EV6-LJ-1kh"/>
