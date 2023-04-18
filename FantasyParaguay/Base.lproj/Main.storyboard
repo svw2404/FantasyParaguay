@@ -3619,7 +3619,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <outlet property="vwDropDownClubes" destination="Zay-7V-o4I" id="ptl-a7-TOx"/>
                         <outlet property="vwDropDownPosicion" destination="lfm-3w-Cij" id="Ino-Rc-VXL"/>
                         <outlet property="vwDropDownPrecio" destination="2dL-6n-wul" id="fno-tL-X5J"/>
-                        <segue destination="BEW-wm-g54" kind="show" identifier="irPlantilla" id="nmT-Dt-PQi"/>
+                        <segue destination="BEW-wm-g54" kind="show" id="nmT-Dt-PQi"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6We-HB-mmk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>

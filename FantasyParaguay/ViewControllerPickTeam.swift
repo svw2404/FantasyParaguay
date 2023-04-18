@@ -45,27 +45,77 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
         longPressGesture.minimumPressDuration = 1
         longPressGesture.delegate = self
         
-        
         let longPressGesture2 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
         longPressGesture2.minimumPressDuration = 1
         longPressGesture2.delegate = self
        
+        let longPressGesture3 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture3.minimumPressDuration = 1
+        longPressGesture3.delegate = self
+        
+        let longPressGesture4 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture4.minimumPressDuration = 1
+        longPressGesture4.delegate = self
+        
+        let longPressGesture5 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture5.minimumPressDuration = 1
+        longPressGesture5.delegate = self
+        
+        let longPressGesture6 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture6.minimumPressDuration = 1
+        longPressGesture6.delegate = self
+        
+        let longPressGesture7 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture7.minimumPressDuration = 1
+        longPressGesture7.delegate = self
+        
+        let longPressGesture8 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture8.minimumPressDuration = 1
+        longPressGesture8.delegate = self
+        
+        let longPressGesture9 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture9.minimumPressDuration = 1
+        longPressGesture9.delegate = self
+        
+        let longPressGesture10 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture10.minimumPressDuration = 1
+        longPressGesture10.delegate = self
+        
+        let longPressGesture11 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture11.minimumPressDuration = 1
+        longPressGesture11.delegate = self
+        
+        let longPressGesture12 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture12.minimumPressDuration = 1
+        longPressGesture12.delegate = self
+        
+        let longPressGesture13 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture13.minimumPressDuration = 1
+        longPressGesture13.delegate = self
+        
+        let longPressGesture14 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture14.minimumPressDuration = 1
+        longPressGesture14.delegate = self
+        
+        let longPressGesture15 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture15.minimumPressDuration = 1
+        longPressGesture15.delegate = self
         
         self.goalkeeperTitular.addGestureRecognizer(longPressGesture)
         self.defense1Titular.addGestureRecognizer(longPressGesture2)
-//        self.defense1Titular.addGestureRecognizer(longPressGesture)
-//        self.defense2Titular.addGestureRecognizer(longPressGesture)
-//        self.defense3Titular.addGestureRecognizer(longPressGesture)
-//        self.defense4Titular.addGestureRecognizer(longPressGesture)
-//        self.defense5Suplente.addGestureRecognizer(longPressGesture)
-//        self.midfielder1Titular.addGestureRecognizer(longPressGesture)
-//        self.midfielder2Titular.addGestureRecognizer(longPressGesture)
-//        self.midfielder3Titular.addGestureRecognizer(longPressGesture)
-//        self.midfielder4Suplente.addGestureRecognizer(longPressGesture)
-//        self.midfielder5Suplente.addGestureRecognizer(longPressGesture)
-//        self.striker1Titular.addGestureRecognizer(longPressGesture)
-//        self.striker2Titular.addGestureRecognizer(longPressGesture)
-//        self.striker3Titular.addGestureRecognizer(longPressGesture)
+        self.defense1Titular.addGestureRecognizer(longPressGesture3)
+        self.defense2Titular.addGestureRecognizer(longPressGesture4)
+        self.defense3Titular.addGestureRecognizer(longPressGesture5)
+        self.defense4Titular.addGestureRecognizer(longPressGesture6)
+        self.defense5Suplente.addGestureRecognizer(longPressGesture7)
+        self.midfielder1Titular.addGestureRecognizer(longPressGesture8)
+        self.midfielder2Titular.addGestureRecognizer(longPressGesture9)
+        self.midfielder3Titular.addGestureRecognizer(longPressGesture10)
+        self.midfielder4Suplente.addGestureRecognizer(longPressGesture11)
+        self.midfielder5Suplente.addGestureRecognizer(longPressGesture12)
+        self.striker1Titular.addGestureRecognizer(longPressGesture13)
+        self.striker2Titular.addGestureRecognizer(longPressGesture14)
+        self.striker3Titular.addGestureRecognizer(longPressGesture15)
         
     }
     var listaJugadores = [Jugadores]()
