@@ -205,37 +205,21 @@ struct ApiServiceImplementation {
             }.resume()
         }
     
-    func unirseLiga(liga: Unirse, token:String?, completion: @escaping (Result<UnirsePost, Error>) -> Void) {
-            let url = URL(string: baseUrl+"ligas/unirme/")!
-            var request = URLRequest(url: url)
-            request.httpMethod = "POST"
-            var headers_token = headers
-            if token != nil{
-            
-            headers_token["Authorization"] = "Token " + token!
-            }
-            request.allHTTPHeaderFields = headers_token
-            let jsonData = try! JSONEncoder().encode(liga)
-            request.httpBody = jsonData
-
-            URLSession.shared.dataTask(with: request) { data, response, error in
-                if let error = error {
-                    completion(.failure(error))
-                    return
-                }
-                let httpResponse = response as! HTTPURLResponse
-                let statusCode = httpResponse.statusCode
-                if (200...299).contains(statusCode) {
-                    let data = data!
-                    let decodedResponse = try! JSONDecoder().decode(UnirsePost.self, from: data)
-                    completion(.success(decodedResponse))
-                } else {
-                    let error = NSError(domain: "", code: statusCode, userInfo: [NSLocalizedDescriptionKey: "HTTP error"])
-                    print(error)
-                    completion(.failure(error))
-                }
-            }.resume()
+    func unirseLiga(liga: Unirse, token: String?, completion: @escaping (Result<UnirsePost, Error>) -> Void) {
+        let url = URL(string: baseUrl+"ligas/unirme/")!
+        var headers_token = headers_dict
+        if let token = token {
+            headers_token["Authorization"] = "Token " + token
         }
+        AF.request(url, method: .post, parameters: liga, encoder: JSONParameterEncoder.default, headers: headers_token).validate(statusCode: 200..<300).responseDecodable(of: UnirsePost.self) { response in
+            switch response.result {
+            case .success(let decodedResponse):
+                completion(.success(decodedResponse))
+            case .failure(let error):
+                completion(.failure(error))
+            }
+        }
+    }
     
     
     

@@ -3075,7 +3075,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="kDV-AT-f5i" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1164" y="2928"/>
+            <point key="canvasLocation" x="-1188" y="2983"/>
         </scene>
         <!--View Controller Buscar Jugadores-->
         <scene sceneID="P8O-AI-1e4">
@@ -3895,24 +3895,6 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <tableView clipsSubviews="YES" contentMode="scaleToFill" fixedFrame="YES" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="OXQ-oB-Qmd">
-                                <rect key="frame" x="0.0" y="142" width="375" height="688"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <color key="backgroundColor" systemColor="systemGray6Color"/>
-                                <color key="sectionIndexBackgroundColor" systemColor="systemGray6Color"/>
-                                <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="item4" rowHeight="70" id="Fbk-82-qDR" customClass="TableViewCellMiLiga" customModule="FantasyParaguay" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="50" width="375" height="70"/>
-                                        <autoresizingMask key="autoresizingMask"/>
-                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Fbk-82-qDR" id="MQt-nH-Qdh">
-                                            <rect key="frame" x="0.0" y="0.0" width="375" height="70"/>
-                                            <autoresizingMask key="autoresizingMask"/>
-                                            <color key="backgroundColor" systemColor="systemGray6Color"/>
-                                        </tableViewCellContentView>
-                                        <color key="backgroundColor" systemColor="systemGray6Color"/>
-                                    </tableViewCell>
-                                </prototypes>
-                            </tableView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2TN-s2-1lq">
                                 <rect key="frame" x="9" y="58" width="70" height="20.5"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -3920,19 +3902,37 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Puntos" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zg0-jP-gzU">
-                                <rect key="frame" x="305" y="58" width="54" height="21"/>
+                                <rect key="frame" x="315" y="57" width="54" height="21"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
                             </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" fixedFrame="YES" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="OXQ-oB-Qmd">
+                                <rect key="frame" x="0.0" y="115" width="375" height="705"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <color key="sectionIndexBackgroundColor" systemColor="systemGray6Color"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="item4" rowHeight="88" id="Fbk-82-qDR" customClass="TableViewCellMiLiga" customModule="FantasyParaguay" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="375" height="88"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Fbk-82-qDR" id="MQt-nH-Qdh">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="88"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="cNe-pe-Gn9"/>
                         <color key="backgroundColor" systemColor="systemGray6Color"/>
                         <constraints>
-                            <constraint firstItem="Zg0-jP-gzU" firstAttribute="leading" secondItem="hHg-JD-hcf" secondAttribute="leadingMargin" constant="289" id="7nY-5z-Jte"/>
+                            <constraint firstItem="Zg0-jP-gzU" firstAttribute="leading" secondItem="2TN-s2-1lq" secondAttribute="trailing" constant="236" id="BQk-2t-xZz"/>
                             <constraint firstItem="2TN-s2-1lq" firstAttribute="top" secondItem="cNe-pe-Gn9" secondAttribute="top" constant="14" id="OEh-7H-oPj"/>
-                            <constraint firstItem="Zg0-jP-gzU" firstAttribute="top" secondItem="cNe-pe-Gn9" secondAttribute="top" constant="14" id="cz5-8O-xGO"/>
-                            <constraint firstItem="cNe-pe-Gn9" firstAttribute="trailing" secondItem="Zg0-jP-gzU" secondAttribute="trailing" constant="16" id="sF7-2X-ZkP"/>
+                            <constraint firstItem="cNe-pe-Gn9" firstAttribute="trailing" secondItem="Zg0-jP-gzU" secondAttribute="trailing" constant="6" id="eII-DX-5mO"/>
+                            <constraint firstItem="Zg0-jP-gzU" firstAttribute="top" secondItem="cNe-pe-Gn9" secondAttribute="top" constant="13" id="kcX-Jo-2gj"/>
                             <constraint firstAttribute="trailing" secondItem="2TN-s2-1lq" secondAttribute="trailing" constant="296" id="yTV-Lb-3be"/>
                             <constraint firstItem="2TN-s2-1lq" firstAttribute="leading" secondItem="cNe-pe-Gn9" secondAttribute="leading" constant="9" id="zA6-vg-rlr"/>
                         </constraints>
@@ -3944,7 +3944,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Mti-0u-olM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-780" y="2113"/>
+            <point key="canvasLocation" x="-780" y="2112.5937031484259"/>
         </scene>
         <!--Liga Global-->
         <scene sceneID="yag-Ky-rqs">
@@ -3955,16 +3955,16 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <tableView clipsSubviews="YES" contentMode="scaleToFill" fixedFrame="YES" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Ikn-CP-XjB">
-                                <rect key="frame" x="0.0" y="134" width="390" height="687"/>
+                                <rect key="frame" x="0.0" y="110" width="386" height="711"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <color key="backgroundColor" systemColor="systemGray6Color"/>
                                 <color key="sectionIndexBackgroundColor" systemColor="systemGray6Color"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="item2" rowHeight="84" id="y42-97-dKM" customClass="TableViewCellGlobal" customModule="FantasyParaguay" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="50" width="390" height="84"/>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="item2" rowHeight="88" id="y42-97-dKM" customClass="TableViewCellGlobal" customModule="FantasyParaguay" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="386" height="88"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="y42-97-dKM" id="gRo-b1-skr">
-                                            <rect key="frame" x="0.0" y="0.0" width="390" height="84"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="386" height="88"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                         </tableViewCellContentView>
                                         <color key="backgroundColor" systemColor="systemGray6Color"/>
@@ -4001,7 +4001,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="szJ-p6-Ito" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-95" y="2114"/>
+            <point key="canvasLocation" x="-95.200000000000003" y="2113.4932533733136"/>
         </scene>
         <!--Resultados -->
         <scene sceneID="25d-36-GdD">
