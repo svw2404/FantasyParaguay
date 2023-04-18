@@ -589,6 +589,11 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     func switchPlayers(_ jugador: inout UIStackView, _ jugador2: inout UIStackView, _ posicion: String) {
         //var jugadorCopia = jugador
         //var jugadorCopia2 = jugador2
+        
+        var temp2 = jugador.tag
+        jugador.tag = jugador2.tag
+        jugador2.tag = temp2
+        
         print("Posicion primer jugador presionado:", getPosicion(), "Posicion segundo jugador presionado:", posicion)
         if posicion == "arq" && getPosicion() == "arq"{
             stackViewArqueroTitular.removeArrangedSubview(jugador)
