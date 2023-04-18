@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ViewControllerPlantilla: UIViewController {
+class ViewControllerPlantilla: UIViewController, UIGestureRecognizerDelegate {
     
     @IBOutlet weak var goalkeeper1Name: UILabel!
     @IBOutlet weak var goalkeeper1Cost: UILabel!

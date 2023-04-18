@@ -9,7 +9,8 @@ import UIKit
 import DropDown
 
 class ViewControllerBuscarJugadores: UIViewController {
-    var objeto_jugador: Jugadores? = nil
+    static var objeto_jugador: Jugadores? = nil
+    static var index: Int? = nil
     @IBOutlet weak var vwDropDownPosicion: UIView!
     @IBOutlet weak var lblPosicion: UILabel!
     @IBOutlet weak var btnPosicion: UIButton!
@@ -18,6 +19,8 @@ class ViewControllerBuscarJugadores: UIViewController {
     @IBOutlet weak var vwDropDownClubes: UIView!
     @IBOutlet weak var lblClubes: UILabel!
     @IBOutlet weak var jugadoresTableView: UITableView!
+    @IBOutlet weak var btnPrecio: UIButton!
+    @IBOutlet weak var btnClubes: UIButton!
     
     
         // Do any additional setup after loading the view.
@@ -36,6 +39,20 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         override func viewDidLoad() {
             super.viewDidLoad()
+            lblPosicion.layer.cornerRadius = 10
+            btnPosicion.layer.borderWidth = 2
+            btnPosicion.layer.cornerRadius = 5
+            btnPosicion.layer.borderColor = UIColor.systemGreen.cgColor
+            
+            lblPrecio.layer.cornerRadius = 10
+            btnPrecio.layer.borderWidth = 2
+            btnPrecio.layer.cornerRadius = 5
+            btnPrecio.layer.borderColor = UIColor.systemGreen.cgColor
+            
+            lblClubes.layer.cornerRadius = 10
+            btnClubes.layer.borderWidth = 2
+            btnClubes.layer.cornerRadius = 5
+            btnClubes.layer.borderColor = UIColor.systemGreen.cgColor
             jugadoresTableView.register(UINib(nibName: "TableViewCellBuscarJugadores", bundle: nil), forCellReuseIdentifier: "celdaJugador")
             ApiServiceImplementation().getJugadores(posicion: "", precio: "",equipo__nombre: ""){ Result in
                 self.data = Result
@@ -145,17 +162,20 @@ class ViewControllerBuscarJugadores: UIViewController {
         func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
             let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
             cell.lblNombreJugador.text = data[indexPath.row].nombre_abreviado
-            cell.lblEquipo.text = data[indexPath.row].equipo
+//            cell.lblEquipo.text = data[indexPath.row].equipo
             cell.lblPosicion.text = data[indexPath.row].posicion
             cell.lblPrecio.text = "0"
             cell.lblPuntos.text = "0"
+            cell.imageLogo.image = UIImage(named: hashmapLogo[data[indexPath.row].equipo!]!)
+            
             return cell
         }
         
         func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
             let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
-            
-            objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
+            ViewControllerPickTeam.seleccion = true
+            ViewControllerBuscarJugadores.index = ViewControllerPickTeam.index
+            ViewControllerBuscarJugadores.objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
                                            id: data[indexPath.row].id,
                                            id_api: data[indexPath.row].id_api,
                                            nombre_abreviado: data[indexPath.row].nombre_abreviado,
@@ -191,7 +211,7 @@ class ViewControllerBuscarJugadores: UIViewController {
             */
             
             
-            //performSegue(withIdentifier: "irPlantilla", sender: self)
+            performSegue(withIdentifier: "irPlantilla", sender: self)
             
         }
     }

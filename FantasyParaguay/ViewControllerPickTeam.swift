@@ -8,14 +8,132 @@
 import Foundation
 import UIKit
 
-class ViewControllerPickTeam: UIViewController {
-    
+class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
+    static var index: Int? = nil
     override func viewDidLoad() {
         super.viewDidLoad()
-        stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        objetoTraido = ViewControllerBuscarJugadores.objeto_jugador
         
+        if ViewControllerPickTeam.seleccion {
+            listaJugadores[ViewControllerBuscarJugadores.index!] = objetoTraido!
+        }
+        
+        self.goalkeeperTitular.tag = 0
+        
+        self.defense1Titular.tag = 1
+        self.defense2Titular.tag = 2
+        self.defense3Titular.tag = 3
+        self.defense4Titular.tag = 4
+        
+        self.midfielder1Titular.tag = 5
+        self.midfielder2Titular.tag = 6
+        self.midfielder3Titular.tag = 7
+
+        
+        self.striker1Titular.tag = 8
+        self.striker2Titular.tag = 9
+        self.striker3Titular.tag = 10
+        
+        self.goalkeeperSuplente.tag = 11
+        self.defense5Suplente.tag = 12
+        self.midfielder4Suplente.tag = 13
+        self.midfielder5Suplente.tag = 14
+        
+        
+        stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        let longPressGesture = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture.minimumPressDuration = 1
+        longPressGesture.delegate = self
+        
+        let longPressGesture2 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture2.minimumPressDuration = 1
+        longPressGesture2.delegate = self
+       
+        let longPressGesture3 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture3.minimumPressDuration = 1
+        longPressGesture3.delegate = self
+        
+        let longPressGesture4 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture4.minimumPressDuration = 1
+        longPressGesture4.delegate = self
+        
+        let longPressGesture5 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture5.minimumPressDuration = 1
+        longPressGesture5.delegate = self
+        
+        let longPressGesture6 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture6.minimumPressDuration = 1
+        longPressGesture6.delegate = self
+        
+        let longPressGesture7 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture7.minimumPressDuration = 1
+        longPressGesture7.delegate = self
+        
+        let longPressGesture8 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture8.minimumPressDuration = 1
+        longPressGesture8.delegate = self
+        
+        let longPressGesture9 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture9.minimumPressDuration = 1
+        longPressGesture9.delegate = self
+        
+        let longPressGesture10 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture10.minimumPressDuration = 1
+        longPressGesture10.delegate = self
+        
+        let longPressGesture11 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture11.minimumPressDuration = 1
+        longPressGesture11.delegate = self
+        
+        let longPressGesture12 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture12.minimumPressDuration = 1
+        longPressGesture12.delegate = self
+        
+        let longPressGesture13 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture13.minimumPressDuration = 1
+        longPressGesture13.delegate = self
+        
+        let longPressGesture14 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture14.minimumPressDuration = 1
+        longPressGesture14.delegate = self
+        
+        let longPressGesture15 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture15.minimumPressDuration = 1
+        longPressGesture15.delegate = self
+        
+        self.goalkeeperTitular.addGestureRecognizer(longPressGesture)
+        self.defense1Titular.addGestureRecognizer(longPressGesture2)
+        self.defense1Titular.addGestureRecognizer(longPressGesture3)
+        self.defense2Titular.addGestureRecognizer(longPressGesture4)
+        self.defense3Titular.addGestureRecognizer(longPressGesture5)
+        self.defense4Titular.addGestureRecognizer(longPressGesture6)
+        self.defense5Suplente.addGestureRecognizer(longPressGesture7)
+        self.midfielder1Titular.addGestureRecognizer(longPressGesture8)
+        self.midfielder2Titular.addGestureRecognizer(longPressGesture9)
+        self.midfielder3Titular.addGestureRecognizer(longPressGesture10)
+        self.midfielder4Suplente.addGestureRecognizer(longPressGesture11)
+        self.midfielder5Suplente.addGestureRecognizer(longPressGesture12)
+        self.striker1Titular.addGestureRecognizer(longPressGesture13)
+        self.striker2Titular.addGestureRecognizer(longPressGesture14)
+        self.striker3Titular.addGestureRecognizer(longPressGesture15)
         
     }
+    var listaJugadores = [Jugadores]()
+    @objc func longpressed (gestureRecognizer: UILongPressGestureRecognizer) {
+        if gestureRecognizer.state == .began{
+            ViewControllerPickTeam.index = gestureRecognizer.view?.tag
+            
+            
+            
+        print("Sebas putazooo")
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerBuscarJugadores") as! ViewControllerBuscarJugadores
+            self.navigationController?.pushViewController(storyboard, animated: true)
+            
+        }
+    }
+    static var seleccion = false
+    
+    var objetoTraido: Jugadores? = nil
     
     var flag = 0;
     // Constraints para actualizar programaticamente
@@ -68,6 +186,10 @@ class ViewControllerPickTeam: UIViewController {
     var defenseCounter = 4
     var midfielderCounter = 3
     var strikerCounter = 3
+    
+    
+    
+    
 //    @objc func stackViewTapped() {
 //               // Establece el color de fondo del UIStackView
 //               stackViewArqueroTitular.backgroundColor = UIColor.gray
