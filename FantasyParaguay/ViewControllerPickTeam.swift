@@ -47,7 +47,6 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     
     var tag = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
     
-    
     static var index: Int? = nil
     static var busqueda: String? = nil
     override func viewDidLoad() {
@@ -659,7 +658,7 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
             enableGestureTitulares()
         }
 
-
+        
     }
     
     func switchPlayers(_ jugador: inout UIStackView, _ jugador2: inout UIStackView, _ posicion: String) {
@@ -669,17 +668,21 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
 //        var temp2 = jugador.tag
 //        jugador.tag = jugador2.tag
 //        jugador2.tag = temp2
-  
+        var tag2 = tag
         var temp2: Int? = nil
         
         for i in tag {
             if i == jugador.tag{
-                temp2 = i
+                temp2 = jugador.tag
             }
         }
-        tag[tag.firstIndex(of: temp2!)!] = jugador2.tag
-        tag[tag.firstIndex(of: jugador2.tag)!] = temp2!
         
+        
+        tag2[tag.firstIndex(of: temp2!)!] = jugador2.tag
+        
+        tag2[tag.firstIndex(of: jugador2.tag)!] = temp2!
+        
+        tag = tag2
         
         
         print("Posicion primer jugador presionado:", getPosicion(), "Posicion segundo jugador presionado:", posicion)
