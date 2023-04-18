@@ -3431,7 +3431,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
         <!--View Controller Buscar Jugadores-->
         <scene sceneID="P8O-AI-1e4">
             <objects>
-                <viewController id="7JP-xd-LK8" customClass="ViewControllerBuscarJugadores" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="ViewControllerBuscarJugadores" useStoryboardIdentifierAsRestorationIdentifier="YES" id="7JP-xd-LK8" customClass="ViewControllerBuscarJugadores" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="AUN-Jr-cVo">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -3623,7 +3623,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6We-HB-mmk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-2489" y="2913"/>
+            <point key="canvasLocation" x="-2263" y="1581"/>
         </scene>
         <!--Registro-->
         <scene sceneID="AUL-iv-pGe">

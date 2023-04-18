@@ -8,13 +8,44 @@
 import Foundation
 import UIKit
 
-class ViewControllerPickTeam: UIViewController {
+class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     
     override func viewDidLoad() {
         super.viewDidLoad()
         stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
+        let longPressGesture = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture.minimumPressDuration = 1
+        longPressGesture.delegate = self
         
+        let longPressGesture2 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
+        longPressGesture2.minimumPressDuration = 1
+        longPressGesture2.delegate = self
         
+        self.goalkeeperTitular.addGestureRecognizer(longPressGesture)
+        self.goalkeeperSuplente.addGestureRecognizer(longPressGesture2)
+//        self.defense1Titular.addGestureRecognizer(longPressGesture)
+//        self.defense2Titular.addGestureRecognizer(longPressGesture)
+//        self.defense3Titular.addGestureRecognizer(longPressGesture)
+//        self.defense4Titular.addGestureRecognizer(longPressGesture)
+//        self.defense5Suplente.addGestureRecognizer(longPressGesture)
+//        self.midfielder1Titular.addGestureRecognizer(longPressGesture)
+//        self.midfielder2Titular.addGestureRecognizer(longPressGesture)
+//        self.midfielder3Titular.addGestureRecognizer(longPressGesture)
+//        self.midfielder4Suplente.addGestureRecognizer(longPressGesture)
+//        self.midfielder5Suplente.addGestureRecognizer(longPressGesture)
+//        self.striker1Titular.addGestureRecognizer(longPressGesture)
+//        self.striker2Titular.addGestureRecognizer(longPressGesture)
+//        self.striker3Titular.addGestureRecognizer(longPressGesture)
+        
+    }
+    
+    @objc func longpressed (gestureRecognizer: UILongPressGestureRecognizer) {
+        if gestureRecognizer.state == .began{
+        print("Sebas putazooo")
+        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerBuscarJugadores") as! ViewControllerBuscarJugadores
+            self.navigationController?.pushViewController(storyboard, animated: true)
+            
+        }
     }
     
     var flag = 0;

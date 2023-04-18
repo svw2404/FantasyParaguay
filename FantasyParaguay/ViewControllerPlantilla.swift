@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ViewControllerPlantilla: UIViewController {
+class ViewControllerPlantilla: UIViewController, UIGestureRecognizerDelegate {
     
     @IBOutlet weak var goalkeeper1Name: UILabel!
     @IBOutlet weak var goalkeeper1Cost: UILabel!
@@ -77,7 +77,6 @@ class ViewControllerPlantilla: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         print("hola2")
-        
         //self.view.backgroundColor = UIColor(patternImage: UIImage(named: "Image.png")!)
 
         //let screenSize: CGRect = UIScreen.main.bounds
@@ -85,7 +84,6 @@ class ViewControllerPlantilla: UIViewController {
         //popUpView.layer.cornerRadius = 24
         //popUpView.isHidden = true
     }
-    
     
     @IBAction func goalkeeper1(_ sender: Any) {
         print("gk1 tapped")
