@@ -16,7 +16,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         try! FileManager.default.removeItem(atPath: NSHomeDirectory()+"/Library/SplashBoard")
 
             do {
-                sleep(2)
+                 sleep(2)
             }
         // Override point for customization after application launch.
         return true
