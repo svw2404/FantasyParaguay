@@ -86,7 +86,7 @@ extension ViewControllerUnirseLiga: UITableViewDelegate, UITableViewDataSource{
     
     @objc func unirseAction(sender: UIButton){
         // hacer el post sacando el id del label
-        UserDefaultManager.setToken("e373673b9af1c38358643c6041e0f5c20641901a")
+        
         sender.tag // id
         
         let liga = Unirse(liga: sender.tag)

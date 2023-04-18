@@ -23,7 +23,9 @@ class ViewControllerAreaPersonal: UIViewController {
     }
 
     @IBAction func actionCerrarSes(_ sender: Any) {
-        UserDefaultManager.setToken(nil)
+        UserDefaultManager.setToken("")
+        ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = false
+        ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = false
         let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerLogin") as! ViewControllerLogin
         self.navigationController?.pushViewController(storyboard, animated: true)
     }
