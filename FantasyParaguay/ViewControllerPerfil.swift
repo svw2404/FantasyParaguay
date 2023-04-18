@@ -8,12 +8,25 @@
 import UIKit
 
 class ViewControllerPerfil: UIViewController {
-
+    // Índice del Navigation Item a deshabilitar
+    static var itemPlantilla = 1
+    static var itemLigas = 2
+    static var itembar: [UITabBarItem]? = nil
     @IBOutlet weak var btnRegistrarse: UIButton!
     @IBOutlet weak var btnLogin: UIButton!
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        ViewControllerPerfil.itembar = tabBarController?.tabBar.items
+        if UserDefaultManager.getToken() == ""{
+              // Deshabilitar el Navigation Item
+            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = false
+            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = false
+        }
+        else{
+            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = true
+            ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = true
+            
+        }
     }
     
     @IBAction func actionBtnRegistrarse(_ sender: Any) {

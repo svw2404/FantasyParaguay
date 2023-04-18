@@ -59,8 +59,6 @@ class ViewControllerCrearLiga: UIViewController {
         let liga = Liga(nombre: nombredelaliga, privado: ligaprivada)
         
         
-        
-        UserDefaultManager.setToken("e373673b9af1c38358643c6041e0f5c20641901a")
 
 
         ApiServiceImplementation().enviarLiga(liga: liga, token: UserDefaultManager.getToken()){ result in

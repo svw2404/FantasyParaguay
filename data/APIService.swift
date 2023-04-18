@@ -174,7 +174,7 @@ struct ApiServiceImplementation {
             var request = URLRequest(url: url)
             request.httpMethod = "POST"
             var headers_token = headers
-            if token != nil{
+            if token != "" {
                 
                 headers_token["Authorization"] = "Token " + token!
             }

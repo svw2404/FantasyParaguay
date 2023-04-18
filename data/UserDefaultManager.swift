@@ -64,6 +64,7 @@ class UserDefaultManager{
             if let token = msg {
                 set("TOKEN", value: token)
             }
+        
         }
 
         static func getToken() -> String? {

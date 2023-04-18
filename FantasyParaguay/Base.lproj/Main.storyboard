@@ -2130,6 +2130,7 @@
                         <outlet property="striker1Titular" destination="DMF-IC-gVn" id="toh-yL-BMr"/>
                         <outlet property="striker2Titular" destination="glx-L5-ocZ" id="s4x-cz-dkQ"/>
                         <outlet property="striker3Titular" destination="hEx-3v-a0z" id="8Dz-4g-NzX"/>
+                        <segue destination="1Cj-CP-36g" kind="show" identifier="irPerfil" id="7h5-lK-MlY"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="EEX-th-pKr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -2489,7 +2490,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
         <!--View Controller Perfil-->
         <scene sceneID="fUn-DK-0PU">
             <objects>
-                <viewController id="1Cj-CP-36g" customClass="ViewControllerPerfil" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="ViewControllerPerfil" id="1Cj-CP-36g" customClass="ViewControllerPerfil" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Dbs-67-VAF">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -3688,6 +3689,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <outlet property="tituloligaglobal" destination="VSq-94-MmC" id="Upq-iA-q4s"/>
                         <outlet property="titulomiliga" destination="40V-dy-nS9" id="02T-aK-gPJ"/>
                         <outlet property="unirsebtn" destination="APL-jF-gW1" id="Qcn-dv-BTt"/>
+                        <segue destination="1Cj-CP-36g" kind="show" identifier="irPerfil2" id="RGj-ae-9tD"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iMs-me-GhU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -4342,7 +4344,8 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
         </scene>
     </scenes>
     <inferredMetricsTieBreakers>
-        <segue reference="nmT-Dt-PQi"/>
+        <segue reference="nYV-RP-Th6"/>
+        <segue reference="VXw-4X-wHu"/>
     </inferredMetricsTieBreakers>
     <color key="tintColor" systemColor="systemGreenColor"/>
     <resources>

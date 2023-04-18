@@ -50,7 +50,7 @@ class ViewControllerRegistro: UIViewController {
         }
     
     var data_registro: RegistroResponse? = nil
-    var token: String? = nil
+    var token: String? = ""
     private var animationView: LottieAnimationView!
     
     @IBOutlet weak var nombreTextField: UITextField!
@@ -394,7 +394,7 @@ class ViewControllerRegistro: UIViewController {
                     self.token = self.data_registro?.token
                     print(self.data_registro!)
                     print(self.token)
-                    if self.token != nil{
+                    if self.token != "" {
                         UserDefaultManager.setToken(self.token)
                         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
                         self.resetForm()

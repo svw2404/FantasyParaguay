@@ -17,6 +17,10 @@ class ViewControllerLigas: UIViewController {
     @IBOutlet weak var crearbtn: UIButton!
     override func viewDidLoad() {
         super.viewDidLoad()
+        if UserDefaultManager.getToken() == ""{
+
+            self.performSegue(withIdentifier: "irPerfil2", sender: self)
+        }
         irmiliga.layer.borderWidth = 2
         irligaglobal.layer.borderWidth = 2
         irmiliga.layer.borderColor = UIColor.systemGreen.cgColor
