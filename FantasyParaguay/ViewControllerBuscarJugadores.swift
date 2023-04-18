@@ -9,7 +9,8 @@ import UIKit
 import DropDown
 
 class ViewControllerBuscarJugadores: UIViewController {
-    var objeto_jugador: Jugadores? = nil
+    static var objeto_jugador: Jugadores? = nil
+    static var index: Int? = nil
     @IBOutlet weak var vwDropDownPosicion: UIView!
     @IBOutlet weak var lblPosicion: UILabel!
     @IBOutlet weak var btnPosicion: UIButton!
@@ -172,8 +173,9 @@ class ViewControllerBuscarJugadores: UIViewController {
         
         func tableView(_ tableview: UITableView, didSelectRowAt indexPath: IndexPath){
             let cell = jugadoresTableView.dequeueReusableCell(withIdentifier: "celdaJugador", for: indexPath) as! TableViewCellBuscarJugadores
-            
-            objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
+            ViewControllerPickTeam.seleccion = true
+            ViewControllerBuscarJugadores.index = ViewControllerPickTeam.index
+            ViewControllerBuscarJugadores.objeto_jugador = Jugadores(equipo:data[indexPath.row].equipo,
                                            id: data[indexPath.row].id,
                                            id_api: data[indexPath.row].id_api,
                                            nombre_abreviado: data[indexPath.row].nombre_abreviado,
@@ -209,7 +211,7 @@ class ViewControllerBuscarJugadores: UIViewController {
             */
             
             
-            //performSegue(withIdentifier: "irPlantilla", sender: self)
+            performSegue(withIdentifier: "irPlantilla", sender: self)
             
         }
     }

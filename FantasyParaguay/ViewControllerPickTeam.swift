@@ -9,20 +9,50 @@ import Foundation
 import UIKit
 
 class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
-    
+    static var index: Int? = nil
     override func viewDidLoad() {
         super.viewDidLoad()
+        objetoTraido = ViewControllerBuscarJugadores.objeto_jugador
+        
+        if ViewControllerPickTeam.seleccion {
+            listaJugadores[ViewControllerBuscarJugadores.index!] = objetoTraido!
+        }
+        
+        self.goalkeeperTitular.tag = 0
+        
+        self.defense1Titular.tag = 1
+        self.defense2Titular.tag = 2
+        self.defense3Titular.tag = 3
+        self.defense4Titular.tag = 4
+        
+        self.midfielder1Titular.tag = 5
+        self.midfielder2Titular.tag = 6
+        self.midfielder3Titular.tag = 7
+
+        
+        self.striker1Titular.tag = 8
+        self.striker2Titular.tag = 9
+        self.striker3Titular.tag = 10
+        
+        self.goalkeeperSuplente.tag = 11
+        self.defense5Suplente.tag = 12
+        self.midfielder4Suplente.tag = 13
+        self.midfielder5Suplente.tag = 14
+        
+        
         stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
         let longPressGesture = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
         longPressGesture.minimumPressDuration = 1
         longPressGesture.delegate = self
         
+        
         let longPressGesture2 = UILongPressGestureRecognizer(target: self, action: #selector(longpressed))
         longPressGesture2.minimumPressDuration = 1
         longPressGesture2.delegate = self
+       
         
         self.goalkeeperTitular.addGestureRecognizer(longPressGesture)
-        self.goalkeeperSuplente.addGestureRecognizer(longPressGesture2)
+        self.defense1Titular.addGestureRecognizer(longPressGesture2)
 //        self.defense1Titular.addGestureRecognizer(longPressGesture)
 //        self.defense2Titular.addGestureRecognizer(longPressGesture)
 //        self.defense3Titular.addGestureRecognizer(longPressGesture)
@@ -38,15 +68,22 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
 //        self.striker3Titular.addGestureRecognizer(longPressGesture)
         
     }
-    
+    var listaJugadores = [Jugadores]()
     @objc func longpressed (gestureRecognizer: UILongPressGestureRecognizer) {
         if gestureRecognizer.state == .began{
+            ViewControllerPickTeam.index = gestureRecognizer.view?.tag
+            
+            
+            
         print("Sebas putazooo")
         let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerBuscarJugadores") as! ViewControllerBuscarJugadores
             self.navigationController?.pushViewController(storyboard, animated: true)
             
         }
     }
+    static var seleccion = false
+    
+    var objetoTraido: Jugadores? = nil
     
     var flag = 0;
     // Constraints para actualizar programaticamente
@@ -99,6 +136,10 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     var defenseCounter = 4
     var midfielderCounter = 3
     var strikerCounter = 3
+    
+    
+    
+    
 //    @objc func stackViewTapped() {
 //               // Establece el color de fondo del UIStackView
 //               stackViewArqueroTitular.backgroundColor = UIColor.gray
