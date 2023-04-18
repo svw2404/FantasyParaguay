@@ -44,12 +44,12 @@
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <connections>
-                        <segue destination="1Cj-CP-36g" kind="relationship" relationship="rootViewController" id="i7w-ID-MOp"/>
+                        <segue destination="ASq-Dg-tdq" kind="relationship" relationship="rootViewController" id="gXp-Wg-7KP"/>
                     </connections>
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="o4o-kP-Kjb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4809" y="599"/>
+            <point key="canvasLocation" x="-5524" y="562"/>
         </scene>
         <!--View Controller Plantilla-->
         <scene sceneID="i45-jr-QF9">
@@ -618,12 +618,11 @@
                     <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
                     <connections>
                         <outlet property="fondo" destination="UkR-xz-D0W" id="PGY-cL-hEG"/>
-                        <segue destination="rai-Yr-WqX" kind="show" identifier="info" id="3lc-kr-jqb"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6n3-Xm-eUH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-3209" y="2798"/>
+            <point key="canvasLocation" x="-1890" y="4412"/>
         </scene>
         <!--View Controller Plantilla-->
         <scene sceneID="U6d-KF-acR">
@@ -1396,18 +1395,18 @@
                     </connections>
                 </tapGestureRecognizer>
             </objects>
-            <point key="canvasLocation" x="-3105" y="2116"/>
+            <point key="canvasLocation" x="-1890" y="3707"/>
         </scene>
         <!--Plantilla-->
         <scene sceneID="ZWi-PS-Idf">
             <objects>
                 <viewController id="BEW-wm-g54" customClass="ViewControllerPickTeam" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="UId-Ej-Hz4">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Djg-Uz-Uut">
-                                <rect key="frame" x="0.0" y="0.0" width="375" height="598"/>
+                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="S0F-Hb-3VU">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="75.5"/>
@@ -1496,10 +1495,10 @@
                                         </subviews>
                                     </stackView>
                                     <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wbk-d0-blh">
-                                        <rect key="frame" x="0.0" y="75.5" width="375" height="522.5"/>
+                                        <rect key="frame" x="0.0" y="75.5" width="375" height="498.5"/>
                                         <subviews>
                                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Captura de pantalla 2023-04-17 a la(s) 13.51.58" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
-                                                <rect key="frame" x="0.0" y="0.0" width="375" height="450"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="375" height="426"/>
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </imageView>
                                             <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="INk-u9-3Mn" userLabel="StackViewArqTitular">
@@ -1921,7 +1920,7 @@
                                                 </subviews>
                                             </stackView>
                                             <stackView opaque="NO" contentMode="scaleToFill" spacing="11" translatesAutoresizingMaskIntoConstraints="NO" id="Tde-DO-CKF" userLabel="StackViewSuplentes">
-                                                <rect key="frame" x="8" y="452.5" width="353" height="67"/>
+                                                <rect key="frame" x="8" y="428.5" width="353" height="67"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="5jG-wq-qU4" userLabel="StackViewArqSup1">
                                                         <rect key="frame" x="0.0" y="0.0" width="80" height="67"/>
@@ -2210,7 +2209,7 @@
                     </connections>
                 </tapGestureRecognizer>
             </objects>
-            <point key="canvasLocation" x="-3106.4000000000001" y="1417.2413793103449"/>
+            <point key="canvasLocation" x="-3916" y="1342"/>
         </scene>
         <!--Plantilla-->
         <scene sceneID="XFe-yi-GUr">
@@ -2229,7 +2228,7 @@
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="B7N-E6-jCx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-3063" y="599"/>
+            <point key="canvasLocation" x="-3916" y="562"/>
         </scene>
         <!--Perfil-->
         <scene sceneID="QLP-Kv-pJH">
@@ -2243,12 +2242,12 @@
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <connections>
-                        <segue destination="ASq-Dg-tdq" kind="relationship" relationship="rootViewController" id="AX7-9M-QBJ"/>
+                        <segue destination="1Cj-CP-36g" kind="relationship" relationship="rootViewController" id="nYV-RP-Th6"/>
                     </connections>
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="NbM-mN-ICR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1343" y="599"/>
+            <point key="canvasLocation" x="-2097" y="562"/>
         </scene>
         <!--Ligas-->
         <scene sceneID="m7p-KT-fN6">
@@ -2265,7 +2264,7 @@
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="mtY-VM-DIe" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-343" y="599"/>
+            <point key="canvasLocation" x="-385" y="562"/>
         </scene>
         <!--Info del Juego-->
         <scene sceneID="vVo-dR-DXL">
@@ -2276,7 +2275,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KmX-vk-efW">
-                                <rect key="frame" x="0.0" y="0.0" width="393" height="2851"/>
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="2900"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Zhv-rh-smM">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="2601.5"/>
@@ -2485,7 +2484,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="wt3-ce-Ktf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-3223" y="4494"/>
+            <point key="canvasLocation" x="-3673" y="3118"/>
         </scene>
         <!--View Controller Perfil-->
         <scene sceneID="fUn-DK-0PU">
@@ -2597,7 +2596,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dst-QP-xKo" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4810" y="1456"/>
+            <point key="canvasLocation" x="-2098" y="1342"/>
         </scene>
         <!--Log in-->
         <scene sceneID="Nn5-sx-uPw">
@@ -2745,7 +2744,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="A57-6a-e5C" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4090" y="2358"/>
+            <point key="canvasLocation" x="-1559" y="2114"/>
         </scene>
         <!--View Controller Area Personal-->
         <scene sceneID="UPh-kL-N6h">
@@ -2895,7 +2894,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="L5h-mf-2vd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4850" y="3195"/>
+            <point key="canvasLocation" x="-1962" y="2928"/>
         </scene>
         <!--Recuperar contraseña-->
         <scene sceneID="GXS-9d-c7O">
@@ -3076,7 +3075,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="kDV-AT-f5i" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4034" y="3195"/>
+            <point key="canvasLocation" x="-1164" y="2928"/>
         </scene>
         <!--View Controller Buscar Jugadores-->
         <scene sceneID="P8O-AI-1e4">
@@ -3274,7 +3273,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6We-HB-mmk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-2263" y="1581"/>
+            <point key="canvasLocation" x="-4650" y="2115"/>
         </scene>
         <!--Registro-->
         <scene sceneID="AUL-iv-pGe">
@@ -3524,7 +3523,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="ymI-gr-WKe" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-4849" y="2359"/>
+            <point key="canvasLocation" x="-2487" y="2114"/>
         </scene>
         <!--View Controller Ligas-->
         <scene sceneID="fbw-6Y-VWy">
@@ -3705,7 +3704,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iMs-me-GhU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-343" y="1456"/>
+            <point key="canvasLocation" x="-386" y="1342"/>
         </scene>
         <!--Ligas-->
         <scene sceneID="bLZ-C3-rwZ">
@@ -3755,7 +3754,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iSg-r5-ez7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-706.39999999999998" y="2229.5352323838083"/>
+            <point key="canvasLocation" x="1257" y="2114"/>
         </scene>
         <!--View Controller Crear Liga-->
         <scene sceneID="utb-7q-084">
@@ -3886,7 +3885,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="XSL-Iv-ngD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="121" y="2230"/>
+            <point key="canvasLocation" x="588" y="2114"/>
         </scene>
         <!--Mi Liga -->
         <scene sceneID="kOt-FP-Xxl">
@@ -3945,7 +3944,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Mti-0u-olM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-706" y="2981"/>
+            <point key="canvasLocation" x="-780" y="2113"/>
         </scene>
         <!--Liga Global-->
         <scene sceneID="yag-Ky-rqs">
@@ -4002,7 +4001,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="szJ-p6-Ito" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="121" y="3005"/>
+            <point key="canvasLocation" x="-95" y="2114"/>
         </scene>
         <!--Resultados -->
         <scene sceneID="25d-36-GdD">
@@ -4044,7 +4043,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lTf-lg-AqI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1343" y="1456"/>
+            <point key="canvasLocation" x="-5524" y="1342"/>
         </scene>
         <!--View Controller Info Partido-->
         <scene sceneID="3P4-Ej-GTP">
@@ -4352,11 +4351,11 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="VVj-cz-MWO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1630" y="2380"/>
+            <point key="canvasLocation" x="-5524" y="2115"/>
         </scene>
     </scenes>
     <inferredMetricsTieBreakers>
-        <segue reference="nmT-Dt-PQi"/>
+        <segue reference="VXw-4X-wHu"/>
     </inferredMetricsTieBreakers>
     <color key="tintColor" systemColor="systemGreenColor"/>
     <resources>

@@ -16,6 +16,7 @@ class ViewControllerUnirseLiga: UIViewController {
     var texto : String = " "
     var data = [InfoLigas]()
     var data2 = [InfoLigas]()
+    var ban: Int = 0
 //    var puntos = [3000.0, 2200, 1500,400]
     var puntosordenados: [Double] = []
     override func viewDidLoad() {
@@ -83,13 +84,6 @@ extension ViewControllerUnirseLiga: UITableViewDelegate, UITableViewDataSource{
         return cell
     }
     
-    
-    
-//    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
-//        let model = data[indexPath.row]
-//        print("CELL: \(model.nombre)")
-//    }
-    
     @objc func unirseAction(sender: UIButton){
         // hacer el post sacando el id del label
         UserDefaultManager.setToken("e373673b9af1c38358643c6041e0f5c20641901a")
@@ -106,7 +100,16 @@ extension ViewControllerUnirseLiga: UITableViewDelegate, UITableViewDataSource{
                 print("Error fetching data: \(error.localizedDescription)")
             }
         }
-        
+            let alertController = UIAlertController(title: "EXITO!", message: "te uniste a la liga", preferredStyle: .alert)
+            // Agregar acciones al alert
+            let okAction = UIAlertAction(title: "OK", style: .default) { (_) in
+                // Lógica cuando el usuario toca el botón OK
+            }
+            alertController.addAction(okAction)
+            // Personalizar el alert
+            alertController.view.tintColor = UIColor.black // Cambia el color del botón de acciones
+            self.present(alertController, animated: true, completion: nil)
     }
+    
 
 }

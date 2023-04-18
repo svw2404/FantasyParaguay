@@ -49,12 +49,6 @@ class ViewControllerCrearLiga: UIViewController {
                             // Lógica cuando el usuario toca el botón OK
                         }
                         alertController.addAction(okAction)
-                        
-                        let cancelAction = UIAlertAction(title: "Cancelar", style: .cancel) { (_) in
-                            // Lógica cuando el usuario toca el botón Cancelar
-                        }
-                        alertController.addAction(cancelAction)
-                        
                         // Personalizar el alert
                         alertController.view.tintColor = UIColor.black // Cambia el color del botón de acciones
                         

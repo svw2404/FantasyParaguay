@@ -18,6 +18,7 @@ class TableViewCell: UITableViewCell {
         super.awakeFromNib()
         unirse.layer.borderWidth = 2
         unirse.layer.cornerRadius = 10
+        unirse.layer.borderColor = UIColor.systemGreen.cgColor
         ID.isHidden = true
     }
 
