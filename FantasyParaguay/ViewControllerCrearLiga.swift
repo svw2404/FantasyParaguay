@@ -21,6 +21,8 @@ class ViewControllerCrearLiga: UIViewController {
         crearligabtn.layer.cornerRadius = 10
         checkbton.clipsToBounds = true
         check.isHidden = true
+        crearligabtn.layer.borderWidth = 2
+        crearligabtn.layer.borderColor = UIColor.systemGreen.cgColor
         
     }
     
