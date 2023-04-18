@@ -18,10 +18,23 @@ class ViewControllerResultados: UIViewController, UITableViewDelegate, UITableVi
     
     
     
-    
+    static var itemPlantilla = 1
+    static var itemLigas = 2
+    static var itembar: [UITabBarItem]? = nil
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        ViewControllerResultados.itembar = tabBarController?.tabBar.items
+        if UserDefaultManager.getToken() == ""{
+              // Deshabilitar el Navigation Item
+            ViewControllerResultados.itembar?[ViewControllerResultados.itemPlantilla].isEnabled = false
+            ViewControllerResultados.itembar?[ViewControllerResultados.itemLigas].isEnabled = false
+        }
+        else{
+            ViewControllerResultados.itembar?[ViewControllerResultados.itemPlantilla].isEnabled = true
+            ViewControllerResultados.itembar?[ViewControllerResultados.itemLigas].isEnabled = true
+            
+        }
         tableVieww.register(UINib(nibName: "TableViewCellResultados", bundle: nil), forCellReuseIdentifier: "TableViewCell")
         //DELEGATES
         tableVieww.delegate = self
