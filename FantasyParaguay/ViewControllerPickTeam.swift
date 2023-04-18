@@ -9,7 +9,47 @@ import Foundation
 import UIKit
 
 class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
+    
+        var jugador1 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador2 = Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "Serg", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador3 = Jugadores(equipo: "Luque", id: 1, id_api: 1, nombre_abreviado: "Cam", nombre: "Nestor", apellido: "Caceres", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador4 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador5 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador6 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador7 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador8 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador9 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador10 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador11 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador12 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador13 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador14 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+        var jugador15 = Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)
+    
+    
+        var listaJugadores = [Jugadores(equipo: "Olimpia", id: 1, id_api: 1, nombre_abreviado: "Olv", nombre: "Gaston", apellido: "Olveira", posicion: "POR", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false),Jugadores(equipo: "Cerro", id: 1, id_api: 1, nombre_abreviado: "Serg", nombre: "Sergio", apellido: "Pulpito", posicion: "DEF", peso: "80", altura: "1.81", foto: nil, foto_image: nil, nacionalidad: "uruguayo", fecha_nacimiento: "6/10/83", precio: 500, lesionado: false)]
+    
+//    var tag0 = 0
+//    var tag1 = 1
+//    var tag2 = 2
+//    var tag3 = 3
+//    var tag4 = 4
+//    var tag5 = 5
+//    var tag6 = 6
+//    var tag7 = 7
+//    var tag8 = 8
+//    var tag9 = 9
+//    var tag10 = 10
+//    var tag11 = 11
+//    var tag12 = 12
+//    var tag13 = 13
+//    var tag14 = 14
+    
+    var tag = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+    
+    
     static var index: Int? = nil
+    static var busqueda: String? = nil
     override func viewDidLoad() {
         super.viewDidLoad()
         if UserDefaultManager.getToken() == "" {
@@ -20,29 +60,41 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
         objetoTraido = ViewControllerBuscarJugadores.objeto_jugador
         
         if ViewControllerPickTeam.seleccion {
-            listaJugadores[ViewControllerBuscarJugadores.index!] = objetoTraido!
+            if String((objetoTraido?.posicion)!) == String(listaJugadores[ViewControllerBuscarJugadores.index!].posicion){
+                listaJugadores[ViewControllerBuscarJugadores.index!] = objetoTraido!
+                loadView()
+            }
+            else{
+                self.toastError(message: "No puedes cambiar a un \(listaJugadores[ViewControllerBuscarJugadores.index!].posicion) por un \(objetoTraido?.posicion ?? "")", font: .systemFont(ofSize: 12.0))
+                
+            }
         }
         
-        self.goalkeeperTitular.tag = 0
+        labelGoalKeeper1.text = listaJugadores[0].nombre_abreviado
+        labelEquipo1.text = listaJugadores[1].equipo
         
-        self.defense1Titular.tag = 1
-        self.defense2Titular.tag = 2
-        self.defense3Titular.tag = 3
-        self.defense4Titular.tag = 4
+        self.goalkeeperTitular.tag = tag[0]
         
-        self.midfielder1Titular.tag = 5
-        self.midfielder2Titular.tag = 6
-        self.midfielder3Titular.tag = 7
+        self.defense1Titular.tag = tag[1]
+        self.defense2Titular.tag = tag[2]
+        self.defense3Titular.tag = tag[3]
+        self.defense4Titular.tag = tag[4]
+        
+        self.midfielder1Titular.tag = tag[5]
+        self.midfielder2Titular.tag = tag[6]
+        self.midfielder3Titular.tag = tag[7]
 
         
-        self.striker1Titular.tag = 8
-        self.striker2Titular.tag = 9
-        self.striker3Titular.tag = 10
+        self.striker1Titular.tag = tag[8]
+        self.striker2Titular.tag = tag[9]
+        self.striker3Titular.tag = tag[10]
         
-        self.goalkeeperSuplente.tag = 11
-        self.defense5Suplente.tag = 12
-        self.midfielder4Suplente.tag = 13
-        self.midfielder5Suplente.tag = 14
+        self.goalkeeperSuplente.tag = tag[11]
+        self.defense5Suplente.tag = tag[12]
+        self.midfielder4Suplente.tag = tag[13]
+        self.midfielder5Suplente.tag = tag[14]
+        
+        
         
         
         stackViewSuplentes.backgroundColor = UIColor (red: 0.5, green: 0.5, blue: 0.5, alpha: 0.7)
@@ -123,20 +175,23 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
         self.striker3Titular.addGestureRecognizer(longPressGesture15)
         
     }
-    var listaJugadores = [Jugadores]()
+    
+    
+    
+    
     @objc func longpressed (gestureRecognizer: UILongPressGestureRecognizer) {
-        if gestureRecognizer.state == .began{
+        if gestureRecognizer.state == .began {
             ViewControllerPickTeam.index = gestureRecognizer.view?.tag
+            ViewControllerPickTeam.busqueda = listaJugadores[gestureRecognizer.view!.tag].posicion
             
-            
-            
-        print("Sebas putazooo")
+        
         let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerBuscarJugadores") as! ViewControllerBuscarJugadores
             self.navigationController?.pushViewController(storyboard, animated: true)
             
         }
     }
     static var seleccion = false
+    
     
     var objetoTraido: Jugadores? = nil
     
@@ -193,7 +248,27 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     var strikerCounter = 3
     
     
+    @IBOutlet weak var labelGoalKeeper1: UILabel!
     
+    @IBOutlet weak var labelEquipo1: UILabel!
+    
+    func toastError(message : String, font: UIFont) {
+            let toastLabel = UILabel(frame: CGRect(x: self.view.frame.size.width/2 - 135, y: self.view.frame.size.height-130, width: 260, height: 35))
+            toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.6)
+            toastLabel.textColor = UIColor.white
+            toastLabel.font = font
+            toastLabel.textAlignment = .center;
+            toastLabel.text = message
+            toastLabel.alpha = 1.0
+            toastLabel.layer.cornerRadius = 10;
+            toastLabel.clipsToBounds  =  true
+            self.view.addSubview(toastLabel)
+            UIView.animate(withDuration: 3, delay: 1, options: .curveEaseOut, animations: {
+                 toastLabel.alpha = 0.0
+            }, completion: {(isCompleted) in
+                toastLabel.removeFromSuperview()
+            })
+    }
     
 //    @objc func stackViewTapped() {
 //               // Establece el color de fondo del UIStackView
@@ -594,6 +669,23 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
     func switchPlayers(_ jugador: inout UIStackView, _ jugador2: inout UIStackView, _ posicion: String) {
         //var jugadorCopia = jugador
         //var jugadorCopia2 = jugador2
+        
+//        var temp2 = jugador.tag
+//        jugador.tag = jugador2.tag
+//        jugador2.tag = temp2
+  
+        var temp2: Int? = nil
+        
+        for i in tag {
+            if i == jugador.tag{
+                temp2 = i
+            }
+        }
+        tag[tag.firstIndex(of: temp2!)!] = jugador2.tag
+        tag[tag.firstIndex(of: jugador2.tag)!] = temp2!
+        
+        
+        
         print("Posicion primer jugador presionado:", getPosicion(), "Posicion segundo jugador presionado:", posicion)
         if posicion == "arq" && getPosicion() == "arq"{
             stackViewArqueroTitular.removeArrangedSubview(jugador)
@@ -771,6 +863,7 @@ class ViewControllerPickTeam: UIViewController, UIGestureRecognizerDelegate {
         } else{
             print("nada")
         }
+        
         
     }
     

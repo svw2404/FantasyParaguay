@@ -1402,11 +1402,11 @@
             <objects>
                 <viewController id="BEW-wm-g54" customClass="ViewControllerPickTeam" customModule="FantasyParaguay" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="UId-Ej-Hz4">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Djg-Uz-Uut">
-                                <rect key="frame" x="0.0" y="44" width="375" height="574"/>
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="598"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="S0F-Hb-3VU">
                                         <rect key="frame" x="0.0" y="0.0" width="375" height="75.5"/>
@@ -1495,10 +1495,10 @@
                                         </subviews>
                                     </stackView>
                                     <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Wbk-d0-blh">
-                                        <rect key="frame" x="0.0" y="75.5" width="375" height="498.5"/>
+                                        <rect key="frame" x="0.0" y="75.5" width="375" height="522.5"/>
                                         <subviews>
                                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Captura de pantalla 2023-04-17 a la(s) 13.51.58" translatesAutoresizingMaskIntoConstraints="NO" id="VpQ-HB-opj">
-                                                <rect key="frame" x="0.0" y="0.0" width="375" height="426"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="375" height="450"/>
                                                 <color key="backgroundColor" red="0.4648748211" green="0.78039215689999997" blue="0.37491166440000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                             </imageView>
                                             <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="INk-u9-3Mn" userLabel="StackViewArqTitular">
@@ -1920,7 +1920,7 @@
                                                 </subviews>
                                             </stackView>
                                             <stackView opaque="NO" contentMode="scaleToFill" spacing="11" translatesAutoresizingMaskIntoConstraints="NO" id="Tde-DO-CKF" userLabel="StackViewSuplentes">
-                                                <rect key="frame" x="8" y="428.5" width="353" height="67"/>
+                                                <rect key="frame" x="8" y="452.5" width="353" height="67"/>
                                                 <subviews>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="5jG-wq-qU4" userLabel="StackViewArqSup1">
                                                         <rect key="frame" x="0.0" y="0.0" width="80" height="67"/>
@@ -2116,6 +2116,8 @@
                         <outlet property="defense5Suplente" destination="cJE-rz-276" id="Lst-aQ-UtB"/>
                         <outlet property="goalkeeperSuplente" destination="5jG-wq-qU4" id="cXU-w8-riP"/>
                         <outlet property="goalkeeperTitular" destination="sQo-PI-ER2" id="vWM-8B-eJD"/>
+                        <outlet property="labelEquipo1" destination="ozQ-nV-eJ6" id="BWz-GJ-nzF"/>
+                        <outlet property="labelGoalKeeper1" destination="2FZ-TD-saL" id="BgS-Sh-RLP"/>
                         <outlet property="midfielder1Titular" destination="e2q-0u-xQf" id="V0a-p9-VS6"/>
                         <outlet property="midfielder2Titular" destination="gdv-nE-cLU" id="kCI-JW-4DX"/>
                         <outlet property="midfielder3Titular" destination="7X9-Ct-K7j" id="EBu-OU-Gvi"/>
@@ -3262,7 +3264,7 @@ Una liga para los que comienzan la misma semana de juego que tú.</string>
                         <outlet property="vwDropDownClubes" destination="Zay-7V-o4I" id="ptl-a7-TOx"/>
                         <outlet property="vwDropDownPosicion" destination="lfm-3w-Cij" id="Ino-Rc-VXL"/>
                         <outlet property="vwDropDownPrecio" destination="2dL-6n-wul" id="fno-tL-X5J"/>
-                        <segue destination="BEW-wm-g54" kind="show" id="nmT-Dt-PQi"/>
+                        <segue destination="BEW-wm-g54" kind="show" identifier="irPlantilla" id="nmT-Dt-PQi"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="6We-HB-mmk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
