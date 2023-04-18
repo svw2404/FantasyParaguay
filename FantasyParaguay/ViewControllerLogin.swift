@@ -9,7 +9,7 @@ import UIKit
 import Lottie
 
 class ViewControllerLogin: UIViewController {
-    var token: String? = nil
+    var token: String? = ""
     var message = ""
     var toastLabel: UILabel!
     func contrasenaIncorrecta(_ string: String){
@@ -164,14 +164,19 @@ class ViewControllerLogin: UIViewController {
                 self.token = self.data_login?.token
                 print(self.data_login!)
                 print(self.token)
-                if self.token != nil {
+                if self.token != ""  {
                     UserDefaultManager.setToken(self.token)
                     DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
-                    self.resetCampos()
-                    //      self.checkFormaValida()
-                    let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
-                    self.navigationController?.pushViewController(storyboard, animated: true)
+                        self.resetCampos()
+                        //      self.checkFormaValida()
+                        let storyboard = self.storyboard?.instantiateViewController(withIdentifier: "ViewControllerAreaPersonal") as! ViewControllerAreaPersonal
+                        self.navigationController?.pushViewController(storyboard, animated: true)
+                        ViewControllerPerfil.itembar?[ViewControllerPerfil.itemPlantilla].isEnabled = true
+                        ViewControllerPerfil.itembar?[ViewControllerPerfil.itemLigas].isEnabled = true
                     }
+                    
+                
+                
                 }
             case .failure(let error):
                 print("Error fetching data: \(error.localizedDescription)")

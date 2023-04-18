@@ -58,9 +58,6 @@ class ViewControllerRecuperarContra: UIViewController {
     }
 
     @IBAction func actionBtnConfirmar(_ sender: Any) {
-        
-        UserDefaultManager.setToken("e1e82863eef5f3bca8dd0eb8d7a84734e103a6b6")
-        
         password = Password(old_password: "" /* aca tendria que ir la contraseña vieja */, password: textFieldContraNueva.text!)
         
         ApiServiceImplementation().postCambiarPass(password: password!, token: UserDefaultManager.getToken()) { result in

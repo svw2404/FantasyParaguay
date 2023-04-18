@@ -11,7 +11,8 @@ class ViewControllerMiLiga: UIViewController {
 
     
     @IBOutlet weak var miligatableview: UITableView!
-    let data2 = ["Mauri","Santi","Sebas","Alan","Fede","Oscar","Carlos"]
+    let data2 = ["Oscar","Santi","Sebas","Alan","Carlos","Fede","Mauri"]
+    let data3 = ["1000","950","742","584","400","403","200"]
     override func viewDidLoad() {
         super.viewDidLoad()
         miligatableview.register(UINib(nibName: "TableViewCellMiLiga", bundle: nil), forCellReuseIdentifier: "item4")
@@ -51,6 +52,7 @@ extension ViewControllerMiLiga: UITableViewDataSource, UITableViewDelegate{
         TableViewCellMiLiga
         cell.nombreuser.text = data2[indexPath.row]
         cell.posicion.text = String(indexPath.row+1)
+        cell.puntosuser.text = data3[indexPath.row]
         return cell
     }
 }
